@@ -1,12 +1,12 @@
-<!-- Isco | revision 2026-11-21T19:34:51Z -->
+<!-- Isco | revision 2026-11-30T15:47:57Z -->
 {{short description|Spanish footballer (born 1992)}}
 {{Other uses|ISCO (disambiguation){{!}}ISCO}}
 {{family name hatnote|Alarcón|Suárez|lang=Spanish}}
 {{Use dmy dates|date=September 2020}}
 {{Infobox football biography
 | name = Isco
-| image = Isco 2018.jpg
-| caption = Isco with [[Real Madrid]] in 2018
+| image = File:Liver-RM (5) (cropped).jpg
+| caption = Isco with [[Real Madrid CF|Real Madrid]] in 2018
 | full_name = Francisco Román Alarcón Suárez<ref>{{cite web |url=http://actas.rfef.es/actas/RFEF_CmpActa1?cod_primaria=1000144&CodActa=21826 |archive-url=https://archive.today/20190615190335/http://actas.rfef.es/actas/RFEF_CmpActa1?cod_primaria=1000144&CodActa=21826 |url-status=dead |archive-date=15 June 2019 |title=Acta del Partido celebrado el 14 de diciembre de 2013, en Pamplona |trans-title=Minutes of the Match held on 14 December 2013, in Pamplona |publisher=Royal Spanish Football Federation |access-date=15 June 2019 |language=es }}</ref>
 | birth_date = {{birth date and age|1992|4|21|df=y}}<ref>{{cite web |url=http://www.fifadata.com/documents/FCWC/2017/pdf/FCWC_2017_Squadlists.pdf |title=FIFA Club World Cup UAE 2017: List of players: Real Madrid CF |publisher=FIFA |page=5 |date=29 November 2017 |access-date=23 December 2017 |archive-url=https://web.archive.org/web/20171201043355/http://www.fifadata.com/documents/FCWC/2017/pdf/FCWC_2017_Squadlists.pdf |archive-date=1 December 2017}}</ref>
 | birth_place = [[Benalmádena]], Spain
@@ -42,7 +42,7 @@
 | goals5 = 0
 | years6 = 2023–
 | clubs6 = [[Real Betis|Betis]]
-| caps6 = 71
+| caps6 = 72
 | goals6 = 20
 | national_years1 = 2008
 | national_team1 = [[Spain national under-16 football team|Spain U16]]
@@ -84,7 +84,7 @@
 {{Medal|3rd|[[2009 FIFA U-17 World Cup|2009 Nigeria]]|[[2009 FIFA U-17 World Cup squads#Spain|Team]]}}
 {{MedalCompetition|[[UEFA European Under-21 Championship]]}}
 {{Medal|W|[[2013 UEFA European Under-21 Championship|2013 Israel]]| [[2013 UEFA European Under-21 Championship squads#Spain|Team]]}}
-| club_update = 23:49, 21 November 2026 (UTC)
+| club_update = 23:49, 28 November 2026 (UTC)
 | national_team_update = 8 June 2025 (UTC)
 }}
 '''Francisco Román Alarcón Suárez''' ({{IPA|es|fɾanˈθisk roˈman alaɾˈkon ˈswaɾeθ}}; born 21 April 1992), commonly known as '''Isco''' ({{IPA|es|ˈisko|}}), is a Spanish professional [[Association football|footballer]] who plays as an [[Midfielder|attacking midfielder]] or [[left winger]] for [[La Liga]] club [[Real Betis]], which he [[Captain (association football)|captains]], and the [[Spain national football team|Spain national team]].
@@ -167,7 +167,7 @@ Isco dated Victoria Calderon; the couple had a son.<ref>{{cite journal |title=Is
 
 ==Career statistics==
 ===Club===
-{{updated|match played 21 November 2026}}<ref>{{Soccerway|access-date=7 February 2014}}</ref><ref name= "Espn FC Profile" />
+{{updated|match played 28 November 2026}}<ref>{{Soccerway|access-date=7 February 2014}}</ref><ref name= "Espn FC Profile" />
 
 {| class="wikitable" style="text-align:center"
 |+ Appearances and goals by club, season and competition
@@ -270,13 +270,13 @@ Isco dated Victoria Calderon; the couple had a son.<ref>{{cite journal |title=Is
 |-
 |[[2026–27 Real Betis season|2026–27]]
 |La Liga
-|12||2||1||0||4{{efn|name=UCL}}||2||colspan="2"|—||17||4
+|13||2||1||0||5{{efn|name=UCL}}||2||colspan="2"|—||19||4
 |-
 !colspan="2"|Total
-!71!!20!!4!!1!!20!!5!!colspan="2"|—!!95!!26
+!72!!20!!4!!1!!21!!5!!colspan="2"|—!!97!!26
 |-
 !colspan="3"|Career total
-!454!!87!!40!!10!!100!!15!!16!!3!!610!!115
+!455!!87!!40!!10!!101!!15!!16!!3!!612!!115
 |}
 {{notelist}}
 

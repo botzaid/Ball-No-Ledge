@@ -1,27 +1,27 @@
-<!-- 2015–16 Real Madrid CF season | revision 2026-09-23T04:39:30Z -->
+<!-- 2015–16 Real Madrid CF season | revision 2026-11-27T14:17:34Z -->
 {{Short description|112th season in existence of Real Madrid CF}}
 {{Use dmy dates|date=June 2021}}
 {{Infobox football club season
 | club               = [[Real Madrid CF|Real Madrid]]
 | season             = 2015–16
 | manager            = [[Rafael Benítez]]<br>{{nowrap|(until 4 January 2016)}}<br>[[Zinedine Zidane]]<br>{{nowrap|(from 4 January 2016)}}
-| mgrtitle           = Head coach
-| chrtitle           = President
+| manager_title      = Head coach
+| chairman_title     = President
 | chairman           = [[Florentino Pérez]]
 | stadium            = [[Santiago Bernabéu Stadium|Santiago Bernabéu]]
 | league             = [[La Liga]]
-| league result      = [[2015–16 La Liga|2nd]]
+| league_result      = [[2015–16 La Liga|2nd]]
 | cup1               = [[Copa del Rey]]
-| cup1 result        = [[2015–16 Copa del Rey#Round of 32|Round of 32]] ''(disqualified)''
+| cup1_result        = [[2015–16 Copa del Rey#Round of 32|Round of 32]] ''(disqualified)''
 | cup2               = [[UEFA Champions League]]
-| cup2 result        = '''[[2016 UEFA Champions League Final|Winners]]'''
-| league topscorer   = <br>[[Cristiano Ronaldo]] (35)
-| season topscorer   = <br>Cristiano Ronaldo (51)
-| highest attendance = 80,148 {{Nowrap|(vs [[FC Barcelona|Barcelona]], 21 November 2015)}}
-| lowest attendance  = 60,663 {{Nowrap|(vs [[Malmö FF]], 8 December 2015)}}
-| average attendance = 68,929
-| largest win        = {{nowrap|Real Madrid 10–2 [[Rayo Vallecano]]}}
-| largest loss       = {{nowrap|[[FC Barcelona|Barcelona]] 4–0 Real Madrid}}
+| cup2_result        = '''[[2016 UEFA Champions League Final|Winners]]'''
+| league_top_scorer  = <br>[[Cristiano Ronaldo]] (35)
+| season_top_scorer  = <br>Cristiano Ronaldo (51)
+| highest_attendance = 80,148 {{Nowrap|(vs [[FC Barcelona|Barcelona]], 21 November 2015)}}
+| lowest_attendance  = 60,663 {{Nowrap|(vs [[Malmö FF]], 8 December 2015)}}
+| average_attendance = 68,929
+| biggest_win        = {{nowrap|Real Madrid 10–2 [[Rayo Vallecano]]}}
+| biggest_defeat     = {{nowrap|[[FC Barcelona|Barcelona]] 4–0 Real Madrid}}
 | pattern_la1        = _realmadrid1516h
 | pattern_b1         = _RealMadrid1516h
 | pattern_ra1        = _realmadrid1516h
@@ -52,8 +52,8 @@
 | rightarm3          = 
 | shorts3            = 
 | socks3             = 000033
-| prevseason         = [[2014–15 Real Madrid CF season|2014–15]]
-| nextseason         = [[2016–17 Real Madrid CF season|2016–17]]
+| prev_season        = [[2014–15 Real Madrid CF season|2014–15]]
+| next_season        = [[2016–17 Real Madrid CF season|2016–17]]
 | image              = Ramos y Zidane con la Undécima Copa de Europa.jpg
 | caption            = [[Sergio Ramos]] (left) and [[Zinedine Zidane]] (right) with the [[2015–16 UEFA Champions League|UEFA Champions League]] trophy, 29 May 2016
 |image_size          = 250px

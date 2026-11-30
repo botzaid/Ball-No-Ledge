@@ -1,4 +1,4 @@
-<!-- Antonio Rüdiger | revision 2026-11-12T06:39:35Z -->
+<!-- Antonio Rüdiger | revision 2026-11-25T18:19:51Z -->
 {{Short description|German footballer (born 1993)}}
 {{Use dmy dates|date=April 2025}}
 {{Infobox football biography
@@ -142,7 +142,7 @@ Former editor-in-chief of the  [[Bild|''Bild Zeitung'']], a German tabloid, [[Ju
 
 ==Career statistics==
 ===Club===
-{{updated|match played 4 November 2026}}<ref name="SW">{{Soccerway|new_id=rudiger-antonio/rZHXvTho}}</ref>
+{{updated|match played 24 November 2026}}<ref name="SW">{{Soccerway|new_id=rudiger-antonio/rZHXvTho}}</ref>
 
 {| class="wikitable" style="text-align: center;"
 |+ Appearances and goals by club, season and competition
@@ -249,13 +249,13 @@ Former editor-in-chief of the  [[Bild|''Bild Zeitung'']], a German tabloid, [[Ju
 |-
 |[[2026–27 Real Madrid CF season|2026–27]]
 |La Liga
-|4||1||0||0||colspan="2"|—||3{{efn|name=UCL}}||1||0||0||7||2
+|4||1||0||0||colspan="2"|—||4{{efn|name=UCL}}||1||0||0||8||2
 |-
 !colspan="2"|Total
-!117!!4!!10!!1!!colspan="2"|—!!45!!4!!17!!1!!189!!10
+!117!!4!!10!!1!!colspan="2"|—!!46!!4!!17!!1!!190!!10
 |-
 !colspan="3"|Career total
-!394!!20!!42!!1!!12!!2!!96!!5!!22!!1!!566!!29
+!394!!20!!42!!1!!12!!2!!97!!5!!22!!1!!567!!29
 |}
 {{notelist}}
 

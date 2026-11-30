@@ -1,4 +1,4 @@
-<!-- Dean Huijsen | revision 2026-11-21T22:05:15Z -->
+<!-- Dean Huijsen | revision 2026-11-29T10:45:46Z -->
 {{Short description|Footballer (born 2005)}}
 {{Redirect|Huijsen|the historian|Coos Huijsen}}
 {{family name hatnote|Huijsen|lang=Spanish|Wijsmuller}}
@@ -38,7 +38,7 @@
 | goals4 = 3
 | years5 = 2025–
 | clubs5 = [[Real Madrid CF|Real Madrid]]
-| caps5 = 39<!-- Only league matches -->
+| caps5 = 40<!-- Only league matches -->
 | goals5 = 2
 | national_years1 = 2021–2022
 | national_team1 = [[Netherlands national under-17 football team|Netherlands U17]]
@@ -68,7 +68,7 @@
 {{Medal|Country|{{fb|ESP}}}}
 {{Medal|Comp|[[UEFA Nations League]]}}
 {{Medal|RU|[[2025 UEFA Nations League Finals|2025 Germany]]|}}
-| club_update = 22:05, 21 November 2026 (UTC)
+| club_update = 09:42, 29 November 2026 (UTC)
 | national_team_update = 22:15, 15 November 2026 (UTC)
 }}
 '''Dean Donny Huijsen Wijsmuller''' ({{IPA|es|ˈdiŋ ˈxawsen|lang}},<ref>{{cite tweet|user=RMadridInfo|author=Real Madrid Info|number=1922791884058996970|title=Dean Huijsen about how he prefers his name to be pronounced|accessdate=16 May 2025|language=es}}</ref><ref>{{Cite web |date=10 April 2025 |title=LOS AMIGOS DE EDU {{!}} DEAN HUIJSEN {{!}} ENTREVISTA COMPLETA |trans-title=EDU'S FRIENDS {{!}} DEAN HUIJSEN {{!}} FULL INTERVIEW |url=https://www.youtube.com/watch?v=oEuiYYrJm8M&t=33s |access-date=21 September 2026 |website=[[YouTube]] |language=es|publisher=Chiringuito Inside}}</ref> {{IPA|nl|ˈdiːn ˈɦœy.sə(n)|lang}}; born 14 April 2005) is a professional [[association football|footballer]] who plays as a [[centre-back]] for {{Spanish football updater|Real Madrid}} club [[Real Madrid CF|Real Madrid]]. Born in the Netherlands, he plays for the [[Spain national football team|Spain national team]].
@@ -76,7 +76,7 @@
 Huijsen made his senior debut for [[Juventus FC|Juventus]]'s reserve team [[Juventus Next Gen]] in January 2023, and made his [[Serie A]] debut with the first team the following October. Following a loan spell at [[AS Roma|Roma]], Huijsen signed for [[Premier League]] side [[AFC Bournemouth|Bournemouth]] in July 2024. One year later in May 2025, he moved to La Liga club Real Madrid.
 
 ==Early life==
-Huijsen was born in [[Amsterdam]] to {{interlanguage link|Donny Huijsen|nl}} and Macha Wijsmuller.<ref name=":0" /><ref name=":2">{{Cite web |date=26 August 2021 |title=Dean Huijsen treedt in de voetsporen van De Ligt: 'Het ging tussen Real en Juve' |url=https://www.voetbalzone.nl/doc.asp?uid=392842 |access-date=7 January 2023 |website=Voetbalzone |language=nl}}</ref> Donny played for [[Jong Ajax]] and had a professional career in the [[Eredivisie]] and the [[Eerste Divisie]].<ref name=":3" /><ref>{{Cite web |date=25 August 2021 |title=Nu blijkt dat zijn zoon Dean een supertalent is, moet ex-prof 'Maradonny' Huijsen zijn leven weer omgooien. Huijsen junior stapt over naar Juventus, het land van de topverdedigers [video] |url=https://www.noordhollandsdagblad.nl/cnt/dmf20210825_1663726 |access-date=7 January 2023 |website=www.noordhollandsdagblad.nl |language=nl-BE}}</ref><ref>{{Cite AV media |url=https://www.youtube.com/watch?si=bWnvXhXbJqByYWE0&t=742&v=vLR6xlTt9Vs&feature=youtu.be |title=The Best is Yet to Come {{!}} Kenan Yildiz & Dean Huijsen {{!}} Juventus Creator Lab |date=19 December 2023 |last=Juventus |access-date=23 December 2024 |via=YouTube}}</ref> Dean can speak Dutch, Spanish, Italian and English.<ref>{{Cite AV media |url=https://www.youtube.com/watch?si=C9tVxniXWHQOr9Jq&t=231&v=1PpUszFc1FM&feature=youtu.be |title="I can't wait to help the club progress!" {{!}} Dean Huijsen' first interview as an AFC Bournemouth man |date=31 July 2024 |last=AFC Bournemouth |access-date=26 December 2024 |via=YouTube}}</ref> The family relocated to [[Marbella]], Andalusia, Spain, when he was five years old; he became a Spanish citizen in February 2024.<ref name=":0" /><ref name=":1" /><ref name=":2" /><ref>{{cite web |url=https://www.gazzetta.it/Calcio/Serie-A/Roma/21-02-2024/huijsen-e-diventato-spagnolo-ora-puo-essere-convocato-dalla-roja.shtml |publisher=La Gazzetta dello Sport |language=it |date=21 February 2024 |accessdate=21 February 2024 |title=Huijsen è diventato spagnolo: ora può essere convocato dalla Roja}}</ref> Huijsen's idol growing up was [[Sergio Ramos]].<ref>{{Cite AV media |url=https://www.youtube.com/watch?si=3HcHda0pDNkWSwir&t=1278&v=alGsCojBbWI&feature=youtu.be |title=Talkin' Ballshit w/ Dean Huijsen |date=26 March 2025 |last=Papa Pincus |access-date=14 May 2025 |via=YouTube}}</ref>
+Huijsen was born in [[Amsterdam]] to {{interlanguage link|Donny Huijsen|nl}} and Macha Wijsmuller.<ref name=":0" /><ref name=":2">{{Cite web |date=26 August 2021 |title=Dean Huijsen treedt in de voetsporen van De Ligt: 'Het ging tussen Real en Juve' |url=https://www.voetbalzone.nl/doc.asp?uid=392842 |access-date=7 January 2023 |website=Voetbalzone |language=nl}}</ref> Donny played for [[Jong Ajax]] and had a professional career in the [[Eredivisie]] and the [[Eerste Divisie]].<ref name=":3" /><ref>{{Cite web |date=25 August 2021 |title=Nu blijkt dat zijn zoon Dean een supertalent is, moet ex-prof 'Maradonny' Huijsen zijn leven weer omgooien. Huijsen junior stapt over naar Juventus, het land van de topverdedigers [video] |url=https://www.noordhollandsdagblad.nl/cnt/dmf20210825_1663726 |access-date=7 January 2023 |website=www.noordhollandsdagblad.nl |language=nl-BE}}</ref><ref>{{Cite AV media |url=https://www.youtube.com/watch?si=bWnvXhXbJqByYWE0&t=742&v=vLR6xlTt9Vs&feature=youtu.be |title=The Best is Yet to Come {{!}} Kenan Yildiz & Dean Huijsen {{!}} Juventus Creator Lab |date=19 December 2023 |last=Juventus |access-date=23 December 2024 |via=YouTube}}</ref> Dean speaks Dutch, Spanish, Italian and English.<ref>{{Cite AV media |url=https://www.youtube.com/watch?si=C9tVxniXWHQOr9Jq&t=231&v=1PpUszFc1FM&feature=youtu.be |title="I can't wait to help the club progress!" {{!}} Dean Huijsen' first interview as an AFC Bournemouth man |date=31 July 2024 |last=AFC Bournemouth |access-date=26 December 2024 |via=YouTube}}</ref> The family relocated to [[Marbella]], Andalusia, Spain, when he was five years old; he became a Spanish citizen in February 2024.<ref name=":0" /><ref name=":1" /><ref name=":2" /><ref>{{cite web |url=https://www.gazzetta.it/Calcio/Serie-A/Roma/21-02-2024/huijsen-e-diventato-spagnolo-ora-puo-essere-convocato-dalla-roja.shtml |publisher=La Gazzetta dello Sport |language=it |date=21 February 2024 |accessdate=21 February 2024 |title=Huijsen è diventato spagnolo: ora può essere convocato dalla Roja}}</ref> Huijsen's idol growing up was [[Sergio Ramos]].<ref>{{Cite AV media |url=https://www.youtube.com/watch?si=3HcHda0pDNkWSwir&t=1278&v=alGsCojBbWI&feature=youtu.be |title=Talkin' Ballshit w/ Dean Huijsen |date=26 March 2025 |last=Papa Pincus |access-date=14 May 2025 |via=YouTube}}</ref>
 
 ==Club career==
 ===Early career===
@@ -120,7 +120,7 @@ Huijsen is a physical 1.96 m-tall centre-back.<ref>{{Cite web |date=22 December 
 
 ==Career statistics==
 ===Club===
-{{updated|match played 21 November 2026}}<ref name=SW>{{Soccerway|new_id=huijsen-dean/2V3qUZAd|id=803116|access-date=14 March 2026}}</ref><ref>{{BeSoccer|id=dean-huijsen-3192199}}</ref>
+{{updated|match played 28 November 2026}}<ref name=SW>{{Soccerway|new_id=huijsen-dean/2V3qUZAd|id=803116|access-date=14 March 2026}}</ref><ref>{{BeSoccer|id=dean-huijsen-3192199}}</ref>
 
 {| class="wikitable" style="text-align:center"
 |+ Appearances and goals by club, season and competition
@@ -173,13 +173,13 @@ Huijsen is a physical 1.96 m-tall centre-back.<ref>{{Cite web |date=22 December 
 |-
 |[[2026–27 Real Madrid CF season|2026–27]]<ref>{{soccerbase season|171180|2026|access-date=9 August 2026}}</ref>
 |La Liga
-|11||0||0||0||colspan="2"|—||2{{efn|name=UCL}}||0||0||0||13||0
+|12||0||0||0||colspan="2"|—||3{{efn|name=UCL}}||0||0||0||15||0
 |-
 !colspan="2"|Total
-!39!!2!!2!!0!!colspan="2"|—!!11!!0!!6!!0!!58!!2
+!40!!2!!2!!0!!colspan="2"|—!!12!!0!!6!!0!!60!!2
 |-
 !colspan="3"|Career total
-!112!!8!!6!!0!!1!!0!!11!!0!!9!!2!!139!!10
+!113!!8!!6!!0!!1!!0!!12!!0!!9!!2!!141!!10
 |}
 {{notelist}}
 

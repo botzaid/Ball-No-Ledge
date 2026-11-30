@@ -1,35 +1,35 @@
-<!-- 2024–25 Real Madrid CF season | revision 2026-11-08T23:41:03Z -->
+<!-- 2024–25 Real Madrid CF season | revision 2026-11-28T13:43:35Z -->
 {{short description|121st season of Real Madrid CF}}
 {{Use dmy dates|date=March 2025}}
 {{Infobox football club season
 | club = [[Real Madrid CF|Real Madrid]]
 | season = [[2024–25 in Spanish football|2024–25]]
-| chrtitle = [[List of Real Madrid CF presidents|President]]
+| chairman_title = [[List of Real Madrid CF presidents|President]]
 | chairman = [[Florentino Pérez]]
-| mgrtitle = Head coach
+| manager_title = Head coach
 | manager = [[Carlo Ancelotti]]<br>''(until 25 May)''<br>[[Xabi Alonso]]<br>''(from 1 June)''
 | stadium = {{nowrap|[[Santiago Bernabéu Stadium|Santiago Bernabéu]]}}
 | league = [[La Liga]]
-| league result = [[2024–25 La Liga|2nd]]
+| league_result = [[2024–25 La Liga|2nd]]
 | cup1 = [[Copa del Rey]]
-| cup1 result = [[2024–25 Copa del Rey|Runners-up]]
+| cup1_result = [[2024–25 Copa del Rey|Runners-up]]
 | cup2 = [[Supercopa de España]]
-| cup2 result = [[2025 Supercopa de España|Runners-up]]
+| cup2_result = [[2025 Supercopa de España|Runners-up]]
 | cup3 = [[UEFA Champions League]]
-| cup3 result = [[2024–25 UEFA Champions League|Quarter-finals]]
+| cup3_result = [[2024–25 UEFA Champions League|Quarter-finals]]
 | cup4 = [[UEFA Super Cup]]
-| cup4 result = '''[[2024 UEFA Super Cup|Winners]]'''
+| cup4_result = '''[[2024 UEFA Super Cup|Winners]]'''
 | cup5 = [[FIFA Intercontinental Cup]]
-| cup5 result = '''[[2024 FIFA Intercontinental Cup|Winners]]'''
+| cup5_result = '''[[2024 FIFA Intercontinental Cup|Winners]]'''
 | cup6 = [[FIFA Club World Cup]]
-| cup6 result = [[2025 FIFA Club World Cup|Semi-finals]]
-| league topscorer = <br>[[Kylian Mbappé]] (31)
-| season topscorer = <br>Kylian Mbappé (44)
-| highest attendance = {{nowrap|81,044 vs [[Real Sociedad]]}}
-| lowest attendance = {{nowrap|60,753 vs [[RCD Mallorca|Mallorca]]}}
-| average attendance = {{Round|{{Average|70178|73072|72284|67480|73842|78192|72462|74341|75227|74808|78082|74028|74170|73641|75382|67661|60753|73186}}|0}}
-| largest win = 5–0 vs [[CD Minera|Minera]]
-| largest loss = {{nowrap|0–4 vs [[FC Barcelona|Barcelona]]<br>0–4 vs [[Paris Saint-Germain FC|Paris Saint-Germain]]}}
+| cup6_result = [[2025 FIFA Club World Cup|Semi-finals]]
+| league_top_scorer = <br>[[Kylian Mbappé]] (31)
+| season_top_scorer = <br>Kylian Mbappé (44)
+| highest_attendance = {{nowrap|81,044 vs [[Real Sociedad]]}}
+| lowest_attendance = {{nowrap|60,753 vs [[RCD Mallorca|Mallorca]]}}
+| average_attendance = {{Round|{{Average|70178|73072|72284|67480|73842|78192|72462|74341|75227|74808|78082|74028|74170|73641|75382|67661|60753|73186}}|0}}
+| biggest_win = 5–0 vs [[CD Minera|Minera]]
+| biggest_defeat = {{nowrap|0–4 vs [[FC Barcelona|Barcelona]]<br>0–4 vs [[Paris Saint-Germain FC|Paris Saint-Germain]]}}
 | pattern_la1 = _realmadrid2425h
 | pattern_b1 = _realmadrid2425h
 | pattern_ra1 = _realmadrid2425h
@@ -60,8 +60,8 @@
 | rightarm3 = 4b4848
 | shorts3 = 4b4848
 | socks3 = 4b4848
-| prevseason = [[2023–24 Real Madrid CF season|2023–24]]
-| nextseason = [[2025–26 Real Madrid CF season|2025–26]]
+| prev_season = [[2023–24 Real Madrid CF season|2023–24]]
+| next_season = [[2025–26 Real Madrid CF season|2025–26]]
 }}
 
 The '''2024–25 season''' was [[Real Madrid CF|Real Madrid Club de Fútbol]]'s [[List of Real Madrid CF seasons|121st season in existence]] and the club's [[La Liga records and statistics#All-time table|94th consecutive season]] in the top flight of [[Football in Spain|Spanish football]]. In addition to the [[2024–25 La Liga|domestic league]], Real Madrid participated in this season's editions of the [[2024–25 Copa del Rey|Copa del Rey]], the [[2025 Supercopa de España|Supercopa de España]] and the [[2024–25 UEFA Champions League|UEFA Champions League]].
@@ -1665,7 +1665,7 @@ Madrid qualified for the tournament by winning the [[2023–24 UEFA Champions Le
 *[[Federico Valverde|Valverde]] {{goal|59}}
 *[[Kylian Mbappé|Mbappé]] {{goal|68}}
 |goals2     = 
-|stadium    = [[Kazimierz Górski National Stadium|PGE Narodowy]]
+|stadium    = [[Stadion Narodowy]]
 |location   = [[Warsaw]], Poland
 |attendance = 56,402
 |referee    = [[Sandro Schärer]] ([[Swiss Football Association|Switzerland]])

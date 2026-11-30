@@ -1,26 +1,26 @@
-<!-- 2008–09 Real Madrid CF season | revision 2026-11-10T16:48:50Z -->
+<!-- 2008–09 Real Madrid CF season | revision 2026-11-27T06:40:20Z -->
 {{Infobox football club season
   | club               = [[Real Madrid C.F.|Real Madrid]]
   | season             = 2008–09
   | manager            = [[Bernd Schuster]]<br />(until 9 December 2008)<br />[[Juande Ramos]]<br />(from 9 December 2008)
-  | mgrtitle           = Head coach
+  | manager_title      = Head coach
   | chairman           = [[Vicente Boluda]]
-  | chrtitle           = President
+  | chairman_title     = President
   | stadium            = [[Santiago Bernabéu Stadium|Santiago Bernabéu]]
   | league             = [[La Liga]]
-  | league result      = [[2008–09 La Liga|2nd]]
+  | league_result      = [[2008–09 La Liga|2nd]]
   | cup1               = [[Copa del Rey]]
-  | cup1 result        = [[2008–09 Copa del Rey#Round of 32|Round of 32]]
+  | cup1_result        = [[2008–09 Copa del Rey#Round of 32|Round of 32]]
   | cup2               = [[Supercopa de España]]
-  | cup2 result        = '''[[2008 Supercopa de España|Winners]]'''
+  | cup2_result        = '''[[2008 Supercopa de España|Winners]]'''
   | cup3               = [[UEFA Champions League]]
-  | cup3 result        = [[2008–09 UEFA Champions League knockout phase#Round of 16|Round of 16]]
-  | league topscorer   = <br>[[Gonzalo Higuaín]] (22 goals)
-  | season topscorer   = <br>Gonzalo Higuaín<br />[[Raúl (footballer)|Raúl]] (24 each)
-  | highest attendance = 
-  | lowest attendance  = 
-  | largest win        = {{nowrap|Real Madrid 7–1 Sporting Gijón}}
-  | largest loss       = {{nowrap|Real Madrid 2–6 [[FC Barcelona|Barcelona]]}}<br>{{nowrap|[[Liverpool FC|Liverpool]] 4–0 Real Madrid}}
+  | cup3_result        = [[2008–09 UEFA Champions League knockout phase#Round of 16|Round of 16]]
+  | league_top_scorer  = <br>[[Gonzalo Higuaín]] (22 goals)
+  | season_top_scorer  = <br>Gonzalo Higuaín<br />[[Raúl (footballer)|Raúl]] (24 each)
+  | highest_attendance = 
+  | lowest_attendance  = 
+  | biggest_win        = {{nowrap|Real Madrid 7–1 Sporting Gijón}}
+  | biggest_defeat     = {{nowrap|Real Madrid 2–6 [[FC Barcelona|Barcelona]]}}<br>{{nowrap|[[Liverpool FC|Liverpool]] 4–0 Real Madrid}}
   | pattern_la1=_rmcf0809h
   | pattern_b1=_realmadrid0809h
   | pattern_ra1=_rmcf0809h
@@ -51,8 +51,8 @@
   | rightarm3=FFFFFF
   | shorts3=000000
   | socks3=000000
-  | prevseason         = [[2007–08 Real Madrid CF season|2007–08]]
-  | nextseason         = [[2009–10 Real Madrid CF season|2009–10]]
+  | prev_season        = [[2007–08 Real Madrid CF season|2007–08]]
+  | next_season        = [[2009–10 Real Madrid CF season|2009–10]]
 }}
 The '''2008–09 season''' was '''[[Real Madrid C.F.|Real Madrid Club de Fútbol]]''''s 78th season in [[La Liga]]. This article lists all matches that the club played in the 2008–09 season and shows statistics of the club's players.
 

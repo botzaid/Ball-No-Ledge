@@ -1,4 +1,4 @@
-<!-- Ruud van Nistelrooy | revision 2026-11-22T01:11:19Z -->
+<!-- Ruud van Nistelrooy | revision 2026-11-24T21:23:03Z -->
 {{short description|Dutch professional footballer and manager}}
 {{family name hatnote|lang=Dutch|van Nistelrooy|wrong=Nistelrooy|Nistelrooy}}
 {{Redirect2|van Nistelrooy|van Nistelrooij|the politician|Lambert van Nistelrooij}}
@@ -246,19 +246,16 @@ During the 2014 World Cup, Van Nistelrooy worked as a [[Sports analyst|studio an
 |-
 |rowspan="5"|[[FC Den Bosch|Den Bosch]]
 |{{nowrap|[[1993–94 Eerste Divisie|1993–94]]}}
-|[[Eerste Divisie]]
+|rowspan="4"|[[Eerste Divisie]]
 |2||0||0||0||colspan="2"|—||colspan="2"|—||colspan="2"|—||2||0
 |-
 |[[1994–95 Eerste Divisie|1994–95]]
-|Eerste Divisie
 |15||3||2||3||colspan="2"|—||colspan="2"|—||colspan="2"|–||17||6
 |-
 |[[1995–96 Eerste Divisie|1995–96]]
-|Eerste Divisie
 |21||2||0||0||colspan="2"|—||colspan="2"|—||colspan="2"|—||21||2
 |-
 |[[1996–97 Eerste Divisie|1996–97]]
-|Eerste Divisie
 |31||12||0||0||colspan="2"|—||colspan="2"|—||colspan="2"|—||31||12
 |-
 !colspan="2"|Total
@@ -271,15 +268,13 @@ During the 2014 World Cup, Van Nistelrooy worked as a [[Sports analyst|studio an
 |-
 |rowspan="4"|[[PSV Eindhoven|PSV]]
 |[[1998–99 PSV Eindhoven season|1998–99]]
-|Eredivisie
+|rowspan="3"|Eredivisie
 |34||31||4||4||colspan="2"|—||7{{efn|name=UCL|Appearances in [[UEFA Champions League]]}}||6||1{{efn|Appearance in [[Johan Cruyff Shield]]}}||0||46||41
 |-
 |[[1999–2000 PSV Eindhoven season|1999–2000]]
-|Eredivisie
 |23||29||1||0||colspan="2"|—||8{{efn|name=UCL}}||3||colspan="2"|—||32||32
 |-
 |[[2000–01 PSV Eindhoven season|2000–01]]
-|Eredivisie
 |10||2||2||2||colspan="2"|—||colspan="2"|—||colspan="2"|—||12||4
 |-
 !colspan="2"|Total
@@ -287,23 +282,19 @@ During the 2014 World Cup, Van Nistelrooy worked as a [[Sports analyst|studio an
 |-
 |rowspan="6"|[[Manchester United F.C.|Manchester United]]
 |[[2001–02 Manchester United F.C. season|2001–02]]
-|[[Premier League]]
+|rowspan="5"|[[Premier League]]
 |32||23||2||2||0||0||14{{efn|name=UCL}}||10||1{{efn|name=FCS|Appearance in [[FA Community Shield]]}}||1||49||36
 |-
 |[[2002–03 Manchester United F.C. season|2002–03]]
-|Premier League
 |34||25||3||4||4||1||11{{efn|name=UCL}}||14||0||0||52||44
 |-
 |[[2003–04 Manchester United F.C. season|2003–04]]
-|Premier League
 |32||20||4||6||0||0||7{{efn|name=UCL}}||4||1{{efn|name=FCS}}|||0||44||30
 |-
 |[[2004–05 Manchester United F.C. season|2004–05]]
-|Premier League
 |17||6||3||2||0||0||7{{efn|name=UCL}}||8||0||0||27||16
 |-
 |[[2005–06 Manchester United F.C. season|2005–06]]
-|Premier League
 |35||21||2||0||2||1||8{{efn|name=UCL}}||2||0||0||47||24
 |-
 !colspan="2"|Total
@@ -311,19 +302,16 @@ During the 2014 World Cup, Van Nistelrooy worked as a [[Sports analyst|studio an
 |-
 |rowspan="5"|[[Real Madrid CF|Real Madrid]]
 |[[2006–07 Real Madrid CF season|2006–07]]
-|[[La Liga]]
+|rowspan="4"|[[La Liga]]
 |37||25||3||2||colspan="2"|—||7{{efn|name=UCL}}||6||0||0||47||33
 |-
 |[[2007–08 Real Madrid CF season|2007–08]]
-|La Liga
 |24||16||1||0||colspan="2"|—||7{{efn|name=UCL}}||4||1{{efn|name=SDE|Appearances in [[Supercopa de España]]}}||0||33||20
 |-
 |[[2008–09 Real Madrid CF season|2008–09]]
-|La Liga
 |6||4||0||0||colspan="2"|—||4{{efn|name=UCL}}||3||2{{efn|name=SDE}}||3||12||10
 |-
 |[[2009–10 Real Madrid CF season|2009–10]]
-|La Liga
 |1||1||2||0||colspan="2"|—||1{{efn|name=UCL}}||0||0||0||4||1
 |-
 !colspan="2"|Total
@@ -331,11 +319,10 @@ During the 2014 World Cup, Van Nistelrooy worked as a [[Sports analyst|studio an
 |-
 |rowspan="3"|[[Hamburger SV]]
 |[[2009–10 Hamburger SV season|2009–10]]
-|[[Bundesliga]]
+|rowspan="2"|[[Bundesliga]]
 |11||5||0||0||colspan="2"|—||7{{efn|Appearances in [[UEFA Europa League]]}}||2||0||0||18||7
 |-
 |[[2010–11 Hamburger SV season|2010–11]]
-|Bundesliga
 |25||7||1||3||colspan="2"|—||colspan="2"|—||colspan="2"|—||26||10
 |-
 !colspan="2"|Total

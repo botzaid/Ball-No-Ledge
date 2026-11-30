@@ -1,28 +1,28 @@
-<!-- 2020–21 Real Madrid CF season | revision 2026-11-12T22:48:56Z -->
+<!-- 2020–21 Real Madrid CF season | revision 2026-11-28T09:22:51Z -->
 {{Short description|117th season in existence of Real Madrid CF}}
 {{Infobox football club season
 |club               = [[Real Madrid CF|Real Madrid]]
 |season             = [[2020–21 in Spanish football|2020–21]]
-|chrtitle           = [[List of Real Madrid CF presidents|President]]
+|chairman_title     = [[List of Real Madrid CF presidents|President]]
 |chairman           = [[Florentino Pérez]]
-|mgrtitle           = Head coach
+|manager_title      = Head coach
 |manager            = [[Zinedine Zidane]]
 |stadium            = [[Alfredo Di Stéfano Stadium|Alfredo Di Stéfano]]
 |league             = [[La Liga]]
-|league result      = [[2020–21 La Liga|2nd]]
+|league_result      = [[2020–21 La Liga|2nd]]
 |cup1               = [[Copa del Rey]]
-|cup1 result        = [[2020–21 Copa del Rey#Round of 32|Round of 32]]
+|cup1_result        = [[2020–21 Copa del Rey#Round of 32|Round of 32]]
 |cup2               = [[Supercopa de España]]
-|cup2 result        = [[2020–21 Supercopa de España#Semi-finals|Semi-finals]]
+|cup2_result        = [[2020–21 Supercopa de España#Semi-finals|Semi-finals]]
 |cup3               = [[UEFA Champions League]]
-|cup3 result        = [[2020–21 UEFA Champions League knockout phase#Semi-finals|Semi-finals]]
-|league topscorer   = <br>[[Karim Benzema]] (23)
-|season topscorer   = <br>Karim Benzema (30)
-|highest attendance = 
-|lowest attendance  = 
-|average attendance = 0{{refn|group=note|All matches were played [[Behind closed doors (sport)|behind closed doors]] due to the [[COVID-19 pandemic in Europe|COVID-19 pandemic]].}}
-|largest win        = {{Nowrap|Real Madrid 4–1 [[SD Huesca|Huesca]]<br>[[Deportivo Alavés|Alavés]] 1–4 Real Madrid<br>[[Cádiz CF|Cádiz]] 0–3 Real Madrid<br>[[Granada CF|Granada]] 1–4 Real Madrid}}
-|largest loss       = {{Nowrap|[[Valencia CF|Valencia]] 4–1 Real Madrid}}
+|cup3_result        = [[2020–21 UEFA Champions League knockout phase#Semi-finals|Semi-finals]]
+|league_top_scorer  = <br>[[Karim Benzema]] (23)
+|season_top_scorer  = <br>Karim Benzema (30)
+|highest_attendance = 
+|lowest_attendance  = 
+|average_attendance = 0{{refn|group=note|All matches were played [[Behind closed doors (sport)|behind closed doors]] due to the [[COVID-19 pandemic in Europe|COVID-19 pandemic]].}}
+|biggest_win        = {{Nowrap|Real Madrid 4–1 [[SD Huesca|Huesca]]<br>[[Deportivo Alavés|Alavés]] 1–4 Real Madrid<br>[[Cádiz CF|Cádiz]] 0–3 Real Madrid<br>[[Granada CF|Granada]] 1–4 Real Madrid}}
+|biggest_defeat     = {{Nowrap|[[Valencia CF|Valencia]] 4–1 Real Madrid}}
 |pattern_la1        = _realmadrid2021h
 |pattern_b1         = _realmadrid2021h
 |pattern_ra1        = _realmadrid2021h
@@ -53,8 +53,8 @@
 |rightarm3          = 0F0F0F
 |shorts3            = 0F0F0F
 |socks3             = 0F0F0F
-|prevseason         = [[2019–20 Real Madrid CF season|2019–20]]
-|nextseason         = [[2021–22 Real Madrid CF season|2021–22]]
+|prev_season        = [[2019–20 Real Madrid CF season|2019–20]]
+|next_season        = [[2021–22 Real Madrid CF season|2021–22]]
 }}
 The '''2020–21 [[Real Madrid CF|Real Madrid Club de Fútbol]] season''' was the club's [[List of Real Madrid CF seasons|117th season]] in existence and the [[La Liga records and statistics#All-time table|90th consecutive season]] in the top flight of [[Football in Spain|Spanish football]]. In addition to the [[2020–21 La Liga|domestic league]], Real Madrid participated in this season's editions of the [[2020–21 Copa del Rey|Copa del Rey]], the [[2020–21 Supercopa de España|Supercopa de España]], and the [[2020–21 UEFA Champions League|UEFA Champions League]]. The season covered the period from 8 August 2020 to 30 June 2021.
 

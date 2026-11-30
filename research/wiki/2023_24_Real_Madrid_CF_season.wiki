@@ -1,29 +1,29 @@
-<!-- 2023–24 Real Madrid CF season | revision 2026-11-11T10:47:50Z -->
+<!-- 2023–24 Real Madrid CF season | revision 2026-11-28T12:32:37Z -->
 {{Use dmy dates|date=July 2023}}
 {{Infobox football club season
 | club = [[Real Madrid CF|Real Madrid]]
 | season = [[2023–24 in Spanish football|2023–24]]
 | image =
-| chrtitle = [[List of Real Madrid CF presidents|President]]
+| chairman_title = [[List of Real Madrid CF presidents|President]]
 | chairman = [[Florentino Pérez]]
-| mgrtitle = Head coach
+| manager_title = Head coach
 | manager = [[Carlo Ancelotti]]
 | stadium = {{nowrap|[[Santiago Bernabéu Stadium|Santiago Bernabéu]]}}
 | league = [[La Liga]]
-| league result = '''[[2023–24 La Liga|1st]]'''
+| league_result = '''[[2023–24 La Liga|1st]]'''
 | cup1 = [[Copa del Rey]]
-| cup1 result = [[2023–24 Copa del Rey|Round of 16]]
+| cup1_result = [[2023–24 Copa del Rey|Round of 16]]
 | cup2 = [[Supercopa de España]]
-| cup2 result = '''[[2024 Supercopa de España|Winners]]'''
+| cup2_result = '''[[2024 Supercopa de España|Winners]]'''
 | cup3 = [[UEFA Champions League]]
-| cup3 result = '''[[2023–24 UEFA Champions League|Winners]]'''
-| league topscorer = <br>[[Jude Bellingham]] (19)
-| season topscorer = <br>[[Vinícius Júnior]] (24)
-| highest attendance = {{nowrap|77,981 vs [[FC Barcelona|Barcelona]]}}
-| lowest attendance = {{nowrap|65,017 vs [[UD Las Palmas|Las Palmas]]}}
-| average attendance = {{Round|{{Average|66747|70092|65017|70864|70220|72475|70685|70500|72394|72044|76732|76585|74969|73644|72991|77981|72654|68954|73614}}|0}}
-| largest win = {{nowrap|5–0 vs [[Deportivo Alavés|Alavés]]}}
-| largest loss = {{nowrap|2–4 vs [[Atlético Madrid]]}}<br>{{nowrap|1–3 vs Atlético Madrid}}
+| cup3_result = '''[[2023–24 UEFA Champions League|Winners]]'''
+| league_top_scorer = <br>[[Jude Bellingham]] (19)
+| season_top_scorer = <br>[[Vinícius Júnior]] (24)
+| highest_attendance = {{nowrap|77,981 vs [[FC Barcelona|Barcelona]]}}
+| lowest_attendance = {{nowrap|65,017 vs [[UD Las Palmas|Las Palmas]]}}
+| average_attendance = {{Round|{{Average|66747|70092|65017|70864|70220|72475|70685|70500|72394|72044|76732|76585|74969|73644|72991|77981|72654|68954|73614}}|0}}
+| biggest_win = {{nowrap|5–0 vs [[Deportivo Alavés|Alavés]]}}
+| biggest_defeat = {{nowrap|2–4 vs [[Atlético Madrid]]}}<br>{{nowrap|1–3 vs Atlético Madrid}}
 | pattern_la1 = _realmadridcf2324h
 | pattern_b1 = _realmadridcf2324h
 | pattern_ra1 = _realmadridcf2324h
@@ -54,8 +54,8 @@
 | rightarm3 = 000000
 | shorts3 = 000000
 | socks3 = 000000
-| prevseason = [[2022–23 Real Madrid CF season|2022–23]]
-| nextseason = [[2024–25 Real Madrid CF season|2024–25]]
+| prev_season = [[2022–23 Real Madrid CF season|2022–23]]
+| next_season = [[2024–25 Real Madrid CF season|2024–25]]
 }}
 
 The '''2023–24 season''' was [[Real Madrid CF|Real Madrid Club de Fútbol]]'s [[List of Real Madrid CF seasons|120th season in existence]] and the club's [[La Liga records and statistics#All-time table|93rd consecutive season]] in the top flight of [[Football in Spain|Spanish football]]. In addition to the [[2023–24 La Liga|domestic league]], Real Madrid participated in this season's editions of the [[2023–24 Copa del Rey|Copa del Rey]], the [[2024 Supercopa de España|Supercopa de España]] and the [[2023–24 UEFA Champions League|UEFA Champions League]].

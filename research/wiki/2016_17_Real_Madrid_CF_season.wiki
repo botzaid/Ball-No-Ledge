@@ -1,31 +1,31 @@
-<!-- 2016–17 Real Madrid CF season | revision 2026-10-29T21:53:23Z -->
+<!-- 2016–17 Real Madrid CF season | revision 2026-11-29T14:38:21Z -->
 {{Short description|113th season in existence of Real Madrid CF}}
 {{Use dmy dates|date=June 2021}}
 {{Infobox football club season
 | club               = [[Real Madrid CF|Real Madrid]]
 | season             = 2016–17
-| chrtitle           = President
+| chairman_title     = President
 | chairman           = [[Florentino Pérez]]
 | manager            = [[Zinedine Zidane]]
-| mgrtitle           = Head coach
+| manager_title      = Head coach
 | stadium            = [[Santiago Bernabéu Stadium|Santiago Bernabéu]]
 | league             = [[La Liga]]
-| league result      = '''[[2016–17 La Liga|1st]]'''
+| league_result      = '''[[2016–17 La Liga|1st]]'''
 | cup1               = [[Copa del Rey]]
-| cup1 result        = [[2016–17 Copa del Rey#Quarter-finals|Quarter-finals]]
+| cup1_result        = [[2016–17 Copa del Rey#Quarter-finals|Quarter-finals]]
 | cup2               = [[UEFA Champions League]]
-| cup2 result        = '''[[2017 UEFA Champions League Final|Winners]]'''
+| cup2_result        = '''[[2017 UEFA Champions League Final|Winners]]'''
 | cup3               = [[UEFA Super Cup]]
-| cup3 result        = '''[[2016 UEFA Super Cup|Winners]]'''
+| cup3_result        = '''[[2016 UEFA Super Cup|Winners]]'''
 | cup4               = [[FIFA Club World Cup]]
-| cup4 result        = '''[[2016 FIFA Club World Cup Final|Winners]]'''
-| league topscorer   = <br>[[Cristiano Ronaldo]] (25)
-| season topscorer   = <br>Cristiano Ronaldo (42)
-| highest attendance = 82,297 vs [[FC Barcelona|Barcelona]]<br>{{Nowrap|(23 April 2017)}}
-| lowest attendance  = 59,575 vs [[UD Las Palmas|Las Palmas]]<br>{{Nowrap|(1 March 2017)}}
-| average attendance = 68,562
-| largest win        = {{nowrap|[[Cultural Leonesa]] 1–7 Real Madrid}}
-| largest loss       = {{nowrap|Real Madrid 2–3 [[FC Barcelona|Barcelona]]}}
+| cup4_result        = '''[[2016 FIFA Club World Cup Final|Winners]]'''
+| league_top_scorer  = <br>[[Cristiano Ronaldo]] (25)
+| season_top_scorer  = <br>Cristiano Ronaldo (42)
+| highest_attendance = 82,297 vs [[FC Barcelona|Barcelona]]<br>{{Nowrap|(23 April 2017)}}
+| lowest_attendance  = 59,575 vs [[UD Las Palmas|Las Palmas]]<br>{{Nowrap|(1 March 2017)}}
+| average_attendance = 68,562
+| biggest_win        = {{nowrap|[[Cultural Leonesa]] 1–7 Real Madrid}}
+| biggest_defeat     = {{nowrap|Real Madrid 2–3 [[FC Barcelona|Barcelona]]}}
 | pattern_la1        = _rmcf1617h
 | pattern_b1         = _rmcf1617h
 | pattern_ra1        = _rmcf1617h
@@ -56,8 +56,8 @@
 | rightarm3          =
 | shorts3            =
 | socks3             = 000000
-| prevseason         = [[2015–16 Real Madrid CF season|2015–16]]
-| nextseason         = [[2017–18 Real Madrid CF season|2017–18]]
+| prev_season        = [[2015–16 Real Madrid CF season|2015–16]]
+| next_season        = [[2017–18 Real Madrid CF season|2017–18]]
 | image              = Felicidades al Real Madrid, campeón de liga (34824732435).jpg
 |image_size          = 270px
 |caption             = [[Sergio Ramos]] (left) and former [[President of the Community of Madrid]], [[Cristina Cifuentes]] (right), with the La Liga trophy

@@ -1,29 +1,29 @@
-<!-- 2019–20 Real Madrid CF season | revision 2026-11-11T10:17:52Z -->
+<!-- 2019–20 Real Madrid CF season | revision 2026-11-28T08:34:57Z -->
 {{Short description|116th season in existence of Real Madrid CF}}
 {{Use dmy dates|date=June 2021}}
 {{Infobox football club season
 | club               = [[Real Madrid CF|Real Madrid]]
 | season             = [[2019–20 in Spanish football|2019–20]]
-| chrtitle           = President
+| chairman_title     = President
 | chairman           = [[Florentino Pérez]]
-| mgrtitle           = Head coach
+| manager_title      = Head coach
 | manager            = [[Zinedine Zidane]]
 | stadium            = [[Santiago Bernabéu Stadium|Santiago Bernabéu]]<br>(until March)<br>[[Alfredo Di Stéfano Stadium|Alfredo Di Stéfano]]<br>{{nowrap|(from 14 June)}}
 | league             = [[La Liga]]
-| league result      = '''[[2019–20 La Liga|1st]]'''
+| league_result      = '''[[2019–20 La Liga|1st]]'''
 | cup1               = [[Copa del Rey]]
-| cup1 result        = [[2019–20 Copa del Rey|Quarter-finals]]
+| cup1_result        = [[2019–20 Copa del Rey|Quarter-finals]]
 | cup2               = [[Supercopa de España]]
-| cup2 result        = '''[[2019–20 Supercopa de España|Winners]]'''
+| cup2_result        = '''[[2019–20 Supercopa de España|Winners]]'''
 | cup3               = [[UEFA Champions League]]
-| cup3 result        = [[2019–20 UEFA Champions League|Round of 16]]
-| league topscorer   = <br>[[Karim Benzema]] (21)
-| season topscorer   = <br>Karim Benzema (27)
-| highest attendance = {{nowrap|78,237 vs [[FC Barcelona|Barcelona]]<br>(1 March 2020)}}
-| lowest attendance  = {{nowrap|53,870 vs [[CD Leganés|Leganés]]<br>(30 October 2019)}}
-| average attendance = {{formatnum:{{#expr: (62444 + 60726 + 57589 + 70101 + 53870 + 70209 + 67362 + 64125 + 71219 + 72512 + 76955 + 62221 + 78237) / 13 round 0}}}}
-| largest win        = {{nowrap|Real Madrid 6–0 [[Galatasaray S.K. (football)|Galatasaray]]}}
-| largest loss       = {{nowrap|[[Paris Saint-Germain F.C.|Paris Saint-Germain]] 3–0 Real Madrid}}
+| cup3_result        = [[2019–20 UEFA Champions League|Round of 16]]
+| league_top_scorer  = <br>[[Karim Benzema]] (21)
+| season_top_scorer  = <br>Karim Benzema (27)
+| highest_attendance = {{nowrap|78,237 vs [[FC Barcelona|Barcelona]]<br>(1 March 2020)}}
+| lowest_attendance  = {{nowrap|53,870 vs [[CD Leganés|Leganés]]<br>(30 October 2019)}}
+| average_attendance = {{formatnum:{{#expr: (62444 + 60726 + 57589 + 70101 + 53870 + 70209 + 67362 + 64125 + 71219 + 72512 + 76955 + 62221 + 78237) / 13 round 0}}}}
+| biggest_win        = {{nowrap|Real Madrid 6–0 [[Galatasaray S.K. (football)|Galatasaray]]}}
+| biggest_defeat     = {{nowrap|[[Paris Saint-Germain F.C.|Paris Saint-Germain]] 3–0 Real Madrid}}
 | pattern_la1        = _realmadrid1920h
 | pattern_b1         = _realmadrid1920h
 | pattern_ra1        = _realmadrid1920h
@@ -54,8 +54,8 @@
 | rightarm3          = 00CC99
 | shorts3            = 00CC99
 | socks3             = 00CC99
-| prevseason         = [[2018–19 Real Madrid CF season|2018–19]]
-| nextseason         = [[2020–21 Real Madrid CF season|2020–21]]
+| prev_season        = [[2018–19 Real Madrid CF season|2018–19]]
+| next_season        = [[2020–21 Real Madrid CF season|2020–21]]
 }}
 The '''2019–20 [[Real Madrid CF|Real Madrid Club de Fútbol]] season''' was the club's [[List of Real Madrid CF seasons|116th season]] in existence and its [[La Liga records and statistics#All-time table|89th consecutive season]] in the top flight of [[Football in Spain|Spanish football]]. It covered a period from 1 July 2019 to 7 August 2020.
 

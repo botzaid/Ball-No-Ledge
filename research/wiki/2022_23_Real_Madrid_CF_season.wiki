@@ -1,4 +1,4 @@
-<!-- 2022–23 Real Madrid CF season | revision 2026-11-08T23:33:37Z -->
+<!-- 2022–23 Real Madrid CF season | revision 2026-11-28T11:44:02Z -->
 {{Infobox football club season
 |club               = [[Real Madrid CF|Real Madrid]]
 |season             = [[2022–23 in Spanish football|2022–23]]
@@ -6,30 +6,30 @@
 |image_size         = 280px
 |alt                = 
 |caption            = Real Madrid celebrating their 20th Copa del Rey on [[2023 Copa del Rey final|6 May 2023]]
-|chrtitle           = [[List of Real Madrid CF presidents|President]]
+|chairman_title     = [[List of Real Madrid CF presidents|President]]
 |chairman           = [[Florentino Pérez]]
-|mgrtitle           = Head coach
+|manager_title      = Head coach
 |manager            = [[Carlo Ancelotti]]
 |stadium            = {{nowrap|[[Santiago Bernabéu Stadium|Santiago Bernabéu]]}}
 |league             = [[La Liga]]
-|league result      = [[2022–23 La Liga|2nd]]
+|league_result      = [[2022–23 La Liga|2nd]]
 |cup1               = [[Copa del Rey]]
-|cup1 result        = '''[[2022–23 Copa del Rey|Winners]]'''
+|cup1_result        = '''[[2022–23 Copa del Rey|Winners]]'''
 |cup2               = [[Supercopa de España]]
-|cup2 result        = [[2023 Supercopa de España|Runners-up]]
+|cup2_result        = [[2023 Supercopa de España|Runners-up]]
 |cup3               = [[UEFA Champions League]]
-|cup3 result        = [[2022–23 UEFA Champions League|Semi-finals]]
+|cup3_result        = [[2022–23 UEFA Champions League|Semi-finals]]
 |cup4               = [[UEFA Super Cup]]
-|cup4 result        = '''[[2022 UEFA Super Cup|Winners]]'''
+|cup4_result        = '''[[2022 UEFA Super Cup|Winners]]'''
 |cup5               = [[FIFA Club World Cup]]
-|cup5 result        = '''[[2022 FIFA Club World Cup|Winners]]'''
-|league topscorer   = <br>[[Karim Benzema]] (19)
-|season topscorer   = <br>Karim Benzema (31)
-|highest attendance = {{nowrap|68,000 vs [[Atlético Madrid]]}}
-|lowest attendance  = {{nowrap|44,319 vs [[Elche CF|Elche]]}}
-|average attendance = {{formatnum:{{#expr: (58579 + 54816 + 55410 + 62876 + 59625 + 58367 + 53190 + 58129 + 51926 + 44319 + 64721 + 59872 + 59400 + 57887 + 60386 + 58036 + 52201 + 45811 + 60781) / 19 round 0}}}}
-|largest win        = {{nowrap|Real Madrid 6–0 [[Real Valladolid|Valladolid]]}}
-|largest loss       = {{nowrap|[[Manchester City F.C.|Manchester City]] 4–0 Real Madrid}}
+|cup5_result        = '''[[2022 FIFA Club World Cup|Winners]]'''
+|league_top_scorer  = <br>[[Karim Benzema]] (19)
+|season_top_scorer  = <br>Karim Benzema (31)
+|highest_attendance = {{nowrap|68,000 vs [[Atlético Madrid]]}}
+|lowest_attendance  = {{nowrap|44,319 vs [[Elche CF|Elche]]}}
+|average_attendance = {{formatnum:{{#expr: (58579 + 54816 + 55410 + 62876 + 59625 + 58367 + 53190 + 58129 + 51926 + 44319 + 64721 + 59872 + 59400 + 57887 + 60386 + 58036 + 52201 + 45811 + 60781) / 19 round 0}}}}
+|biggest_win        = {{nowrap|Real Madrid 6–0 [[Real Valladolid|Valladolid]]}}
+|biggest_defeat     = {{nowrap|[[Manchester City F.C.|Manchester City]] 4–0 Real Madrid}}
 |pattern_name1      = Home
 |pattern_la1        = _realmadridcf2223h
 |pattern_b1         = _realmadridcf2223h
@@ -63,8 +63,8 @@
 |rightarm3          = 000000
 |shorts3            = 000000
 |socks3             = 000000
-|prevseason         = [[2021–22 Real Madrid CF season|2021–22]]
-|nextseason         = [[2023–24 Real Madrid CF season|2023–24]]
+|prev_season        = [[2021–22 Real Madrid CF season|2021–22]]
+|next_season        = [[2023–24 Real Madrid CF season|2023–24]]
 }}
 The '''2022–23 season''' was [[Real Madrid CF|Real Madrid Club de Fútbol]]'s [[List of Real Madrid CF seasons|119th season in existence]] and the club's [[La Liga records and statistics#All-time table|92nd consecutive season]] in the top flight of [[Football in Spain|Spanish football]]. In addition to the [[2022–23 La Liga|domestic league]], Real Madrid participated in this season's editions of the [[2022–23 Copa del Rey|Copa del Rey]], the [[2023 Supercopa de España|Supercopa de España]], and the [[2022–23 UEFA Champions League|UEFA Champions League]]. As the reigning [[2021–22 UEFA Champions League|European champions]], they contested the [[2022 UEFA Super Cup|UEFA Super Cup]] against [[Eintracht Frankfurt]], winning 2–0 and claiming a [[List of UEFA Super Cup finals#Performances|record-equalling]] fifth title, and then went on to win a [[FIFA Club World Cup#Performances by club|record-extending]] fifth [[2022 FIFA Club World Cup|FIFA Club World Cup]] title in February 2023.
 

@@ -1,4 +1,4 @@
-<!-- 2003–04 Real Madrid CF season | revision 2026-11-21T19:04:30Z -->
+<!-- 2003–04 Real Madrid CF season | revision 2026-11-27T07:44:19Z -->
 {{Short description|Spanish football club season}}
 {{Use dmy dates|date=June 2021}}
 {{Infobox football club season
@@ -6,21 +6,21 @@
   | season             = 2003–04
   | manager            = [[Carlos Queiroz]]
   | chairman           = [[Florentino Pérez]]
-  | mgrtitle           = Head coach
-  | chrtitle           = President
+  | manager_title      = Head coach
+  | chairman_title     = President
   | stadium            = [[Santiago Bernabéu Stadium|Santiago Bernabéu]]
   | league             = [[La Liga]]
-  | league result      = [[2003–04 La Liga|4th]]
+  | league_result      = [[2003–04 La Liga|4th]]
   | cup1               = [[Copa del Rey]]
-  | cup1 result        = [[2003–04 Copa del Rey|Runners-up]]
+  | cup1_result        = [[2003–04 Copa del Rey|Runners-up]]
   | cup3               = [[UEFA Champions League]]
-  | cup3 result        = [[2003–04 UEFA Champions League|Quarter-finals]]
+  | cup3_result        = [[2003–04 UEFA Champions League|Quarter-finals]]
   | cup2               = [[Supercopa de España]]
-  | cup2 result        = [[2003 Supercopa de España|Winners]]
-  | league topscorer   = <br />[[Ronaldo (Brazilian footballer)|Ronaldo]] (24)
-  | season topscorer   = <br />Ronaldo (31)
-  | highest attendance = 
-  | lowest attendance  = 
+  | cup2_result        = [[2003 Supercopa de España|Winners]]
+  | league_top_scorer  = <br />[[Ronaldo (Brazilian footballer)|Ronaldo]] (24)
+  | season_top_scorer  = <br />Ronaldo (31)
+  | highest_attendance = 
+  | lowest_attendance  = 
   | pattern_la1=_rmcf0304
   | pattern_b1=_rmcf0304
   | pattern_ra1=_rmcf0304
@@ -51,8 +51,8 @@
   | rightarm3=54708B
   | shorts3=7AB4EF
   | socks3=000000
-  | prevseason         = [[2002–03 Real Madrid CF season|2002–03]]
-  | nextseason         = [[2004–05 Real Madrid CF season|2004–05]]
+  | prev_season        = [[2002–03 Real Madrid CF season|2002–03]]
+  | next_season        = [[2004–05 Real Madrid CF season|2004–05]]
 }}
 The 2003–04 season was [[Real Madrid CF]]'s 73rd season in [[La Liga]]. This article lists all matches that the club played in the 2003–04 season, and also shows statistics of the club's players. The club played the season wearing their classic white home and teal blue away kits.
 

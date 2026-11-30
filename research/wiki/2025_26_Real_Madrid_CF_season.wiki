@@ -1,27 +1,27 @@
-<!-- 2025–26 Real Madrid CF season | revision 2026-11-11T11:03:01Z -->
+<!-- 2025–26 Real Madrid CF season | revision 2026-11-28T14:50:38Z -->
 {{Infobox football club season
 |club               = [[Real Madrid CF|Real Madrid]]
 |season             = [[2025–26 in Spanish football|2025–26]]
-|chrtitle           = [[List of Real Madrid CF presidents|President]]
+|chairman_title     = [[List of Real Madrid CF presidents|President]]
 |chairman           = [[Florentino Pérez]]
-|mgrtitle           = Head coach
+|manager_title      = Head coach
 |manager            = [[Xabi Alonso]]<br>''(until 12 January)''<br>[[Álvaro Arbeloa]]<br>''(from 12 January)''
 |stadium            = {{nowrap|[[Bernabéu (stadium)|Bernabéu]]}}
 |league             = [[La Liga]]
-|league result      = [[2025–26 La Liga|2nd]]
+|league_result      = [[2025–26 La Liga|2nd]]
 |cup1               = [[Copa del Rey]]
-|cup1 result        = [[2025–26 Copa del Rey|Round of 16]]
+|cup1_result        = [[2025–26 Copa del Rey|Round of 16]]
 |cup2               = [[Supercopa de España]]
-|cup2 result        = [[2026 Supercopa de España|Runners-up]]
+|cup2_result        = [[2026 Supercopa de España|Runners-up]]
 |cup3               = {{nowrap|[[UEFA Champions League]]}}
-|cup3 result        = [[2025–26 UEFA Champions League|Quarter-finals]]
-|league topscorer   = <br>[[Kylian Mbappé]] (25)
-|season topscorer   = <br>Kylian Mbappé (42)
-|highest attendance = 78,107 vs [[FC Barcelona|Barcelona]]
-|lowest attendance  = 61,468 vs [[Deportivo Alavés|Alavés]]
-|average attendance = {{Round|{{Average|68407|72699|73466|75216|78107|74796|74511|72062|75190|70104|71051|74176|65104|71048|77964|70885|61468|62774|70398}}|0}}
-|largest win        = 5–0 vs [[FC Kairat|Kairat]]<br>6–1 vs [[AS Monaco FC|Monaco]]
-|largest loss       = {{nowrap|2–5 vs [[Atlético Madrid]]}} 
+|cup3_result        = [[2025–26 UEFA Champions League|Quarter-finals]]
+|league_top_scorer  = <br>[[Kylian Mbappé]] (25)
+|season_top_scorer  = <br>Kylian Mbappé (42)
+|highest_attendance = 78,107 vs [[FC Barcelona|Barcelona]]
+|lowest_attendance  = 61,468 vs [[Deportivo Alavés|Alavés]]
+|average_attendance = {{Round|{{Average|68407|72699|73466|75216|78107|74796|74511|72062|75190|70104|71051|74176|65104|71048|77964|70885|61468|62774|70398}}|0}}
+|biggest_win        = 5–0 vs [[FC Kairat|Kairat]]<br>6–1 vs [[AS Monaco FC|Monaco]]
+|biggest_defeat     = {{nowrap|2–5 vs [[Atlético Madrid]]}} 
 |pattern_la1        = _realmadrid2526h
 |pattern_b1         = _realmadrid2526h
 |pattern_ra1        = _realmadrid2526h
@@ -52,8 +52,8 @@
 |rightarm3          = 007ce4
 |shorts3            = 007ce4
 |socks3             = 007ce4
-|prevseason         = [[2024–25 Real Madrid CF season|2024–25]]
-|nextseason         = [[2026–27 Real Madrid CF season|2026–27]]
+|prev_season        = [[2024–25 Real Madrid CF season|2024–25]]
+|next_season        = [[2026–27 Real Madrid CF season|2026–27]]
 }}
 The '''2025–26 season''' was [[Real Madrid CF|Real Madrid Club de Fútbol]]'s [[List of Real Madrid CF seasons|122nd season in existence]] and the club's [[La Liga records and statistics#All-time table|95th consecutive season]] in the top flight of [[Football in Spain|Spanish football]]. In addition to the [[2025–26 La Liga|domestic league]], Real Madrid participated in this season's editions of the [[2025–26 Copa del Rey|Copa del Rey]], the [[2026 Supercopa de España|Supercopa de España]] and the [[2025–26 UEFA Champions League|UEFA Champions League]].
 

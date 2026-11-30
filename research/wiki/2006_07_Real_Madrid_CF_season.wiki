@@ -1,23 +1,23 @@
-<!-- 2006–07 Real Madrid CF season | revision 2026-07-31T21:29:25Z -->
+<!-- 2006–07 Real Madrid CF season | revision 2026-11-27T06:16:35Z -->
 {{Short description|106th season in existence of Real Madrid CF}}
 {{Infobox football club season
   | club               = [[Real Madrid CF|Real Madrid]]
   | season             = 2006–07
   | manager            = [[Fabio Capello]]
   | chairman           = [[Ramón Calderón]]
-  | chrtitle           = President
-  | mgrtitle           = Head coach
+  | chairman_title     = President
+  | manager_title      = Head coach
   | stadium            = [[Santiago Bernabéu Stadium|Santiago Bernabéu]]
   | league             = [[La Liga]]
-  | league result      = '''[[2006–07 La Liga|1st]]'''
+  | league_result      = '''[[2006–07 La Liga|1st]]'''
   | cup1               = [[Copa del Rey]]
-  | cup1 result        = [[2006–07 Copa del Rey|Round of 16]]
+  | cup1_result        = [[2006–07 Copa del Rey|Round of 16]]
   | cup2               = [[UEFA Champions League]]
-  | cup2 result        = [[2006–07 UEFA Champions League|Round of 16]]
-  | league topscorer   = <br>[[Ruud van Nistelrooy]] (25)
-  | season topscorer   = <br>Ruud van Nistelrooy (33)
-  | largest win        = {{nowrap|Real Madrid 5–1 [[Dynamo Kyiv]]}}<br>{{nowrap|Real Madrid 5–1 [[Écija Balompié]]}}
-| largest loss       = {{nowrap| Real Madrid 0–3 [[Recreativo Huelva]]}}
+  | cup2_result        = [[2006–07 UEFA Champions League|Round of 16]]
+  | league_top_scorer  = <br>[[Ruud van Nistelrooy]] (25)
+  | season_top_scorer  = <br>Ruud van Nistelrooy (33)
+  | biggest_win        = {{nowrap|Real Madrid 5–1 [[Dynamo Kyiv]]}}<br>{{nowrap|Real Madrid 5–1 [[Écija Balompié]]}}
+| biggest_defeat     = {{nowrap| Real Madrid 0–3 [[Recreativo Huelva]]}}
   | pattern_la1=_realmadrid0607h
   | pattern_b1=_realmadrid0607h
   | pattern_ra1=_realmadrid0607h
@@ -48,8 +48,8 @@
   | rightarm3=400080
   | shorts3=400080
   | socks3=400080
-  | prevseason = [[2005–06 Real Madrid CF season|2005–06]]
-  | nextseason = [[2007–08 Real Madrid CF season|2007–08]]
+  | prev_season = [[2005–06 Real Madrid CF season|2005–06]]
+  | next_season = [[2007–08 Real Madrid CF season|2007–08]]
 }}
 The 2006–07 season was [[Real Madrid CF]]'s 76th season in [[La Liga]]. This article lists all matches that the club played in the 2006–07 season, and also shows statistics of the club's players.
 

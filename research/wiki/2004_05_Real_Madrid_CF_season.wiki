@@ -1,24 +1,24 @@
-<!-- 2004–05 Real Madrid CF season | revision 2026-07-31T21:30:16Z -->
+<!-- 2004–05 Real Madrid CF season | revision 2026-11-27T06:46:38Z -->
 {{Short description|104th season in existence of Real Madrid CF}}
 {{Use dmy dates|date=June 2021}}
 {{Infobox football club season
   | club               = [[Real Madrid CF|Real Madrid]]
   | season             = 2004–05
   | manager            = [[José Antonio Camacho]]<br>(until 20 September 2004)<ref>{{cite web|url=http://news.bbc.co.uk/sport2/hi/football/europe/3671372.stm|title=Camacho quits Real|work=BBC Sport|date=20 September 2004|access-date=17 December 2012}}</ref><br>[[Mariano García Remón]]<br>(from 20 September to 30 December 2004)<br>[[Vanderlei Luxemburgo]]<br>(from 30 December 2004)<ref>{{cite web|url=http://news.bbc.co.uk/sport2/hi/football/europe/4134721.stm|title=Luxemburgo named Madrid coach |date=30 December 2004|work=BBC Sport|access-date=17 December 2012}}</ref>
-  | mgrtitle           = Head coach
+  | manager_title      = Head coach
   | chairman           = [[Florentino Pérez]]
-  | chrtitle           = President
+  | chairman_title     = President
   | stadium            = [[Santiago Bernabéu Stadium|Santiago Bernabéu]]
   | league             = [[La Liga]]
-  | league result      = [[2004–05 La Liga|2nd]]
+  | league_result      = [[2004–05 La Liga|2nd]]
   | cup1               = [[Copa del Rey]]
-  | cup1 result        = [[2004–05 Copa del Rey|Round of 16]]
+  | cup1_result        = [[2004–05 Copa del Rey|Round of 16]]
   | cup2               = [[UEFA Champions League]]
-  | cup2 result        = [[2004–05 UEFA Champions League|Round of 16]]
-  | league topscorer   = <br>[[Ronaldo (Brazilian footballer)|Ronaldo]] (21)
-  | season topscorer   = <br>Ronaldo (24)
-  | highest attendance = 
-  | lowest attendance  = 
+  | cup2_result        = [[2004–05 UEFA Champions League|Round of 16]]
+  | league_top_scorer  = <br>[[Ronaldo (Brazilian footballer)|Ronaldo]] (21)
+  | season_top_scorer  = <br>Ronaldo (24)
+  | highest_attendance = 
+  | lowest_attendance  = 
   | pattern_la1=_realmadrid0405h
   | pattern_b1=_realmadrid0405h
   | pattern_ra1=_realmadrid0405h
@@ -49,8 +49,8 @@
   | rightarm3=0000FF
   | shorts3=0000FF
   | socks3=0000FF
-  | prevseason         = [[2003–04 Real Madrid CF season|2003–04]]
-  | nextseason         = [[2005–06 Real Madrid CF season|2005–06]]
+  | prev_season        = [[2003–04 Real Madrid CF season|2003–04]]
+  | next_season        = [[2005–06 Real Madrid CF season|2005–06]]
 }}
 The 2004–05 season was [[Real Madrid CF]]'s 74th season in [[La Liga]]. This article lists all matches that the club played in the 2004–05 season, and also shows statistics of the club's players.
 

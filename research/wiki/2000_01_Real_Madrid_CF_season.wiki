@@ -1,4 +1,4 @@
-<!-- 2000–01 Real Madrid CF season | revision 2026-09-02T17:23:33Z -->
+<!-- 2000–01 Real Madrid CF season | revision 2026-11-27T07:49:20Z -->
 {{Short description|99th season in existence of Real Madrid CF}}
 {{Use dmy dates|date=June 2021}}
 {{Infobox football club season
@@ -6,31 +6,31 @@
 | season             = 2000–01
 | manager            = [[Vicente del Bosque]]
 | chairman           = [[Florentino Pérez]]
-| mgrtitle           = Head coach
-| chrtitle           = President
+| manager_title      = Head coach
+| chairman_title     = President
 | stadium            = [[Santiago Bernabéu Stadium|Santiago Bernabéu]]
 | league             = [[La Liga]]
-| league result      = '''[[2000–01 La Liga|1st]]'''
+| league_result      = '''[[2000–01 La Liga|1st]]'''
 | cup1               = [[Copa del Rey]]
-| cup1 result        = [[2000–01 Copa del Rey#Round of 64|Round of 64]]
+| cup1_result        = [[2000–01 Copa del Rey#Round of 64|Round of 64]]
 | cup2               = [[UEFA Champions League]]
-| cup2 result        = [[2000–01 UEFA Champions League knockout stage#Semi-finals|Semi-finals]]
+| cup2_result        = [[2000–01 UEFA Champions League knockout stage#Semi-finals|Semi-finals]]
 | cup3               = [[UEFA Super Cup]]
-| cup3 result        = [[2000 UEFA Super Cup|Runners-up]]
+| cup3_result        = [[2000 UEFA Super Cup|Runners-up]]
 | cup4               = [[Intercontinental Cup (1960–2004)|Intercontinental Cup]]
-| cup4 result        = [[2000 Intercontinental Cup|Runners-up]]
-| league topscorer   = <br>[[Raúl (footballer)|Raúl]] (24)
-| season topscorer   = <br>Raúl (32)
-| highest attendance = 
-| lowest attendance  = 
+| cup4_result        = [[2000 Intercontinental Cup|Runners-up]]
+| league_top_scorer  = <br>[[Raúl (footballer)|Raúl]] (24)
+| season_top_scorer  = <br>Raúl (32)
+| highest_attendance = 
+| lowest_attendance  = 
 | pattern_la1        = _rmcf0001h |pattern_b1 = _rmcf0001h |pattern_ra1 = _rm0001h |pattern_sh1 = _rmcf0001h |pattern_so1 = _color_3_stripes_on_white
 | leftarm1           = FFFFFF |body1 = FFFFFF |rightarm1 = FFFFFF |shorts1 = 000099 |socks1 = 0F1F5E
 | pattern_la2        = _realmadrid9900 |pattern_b2 = _rmcf9900a |pattern_ra2 = _realmadrid9900 |pattern_sh2 = _rmcf9900a |pattern_so2 = _rmcf9900a
 | leftarm2           = 0159FE |body2 = 0159FE |rightarm2 = 0159FE |shorts2 = 0159FE |socks2 = 000000
 | pattern_la3        = _rmcf9900t |pattern_b3 = _rmcf9900t |pattern_ra3 = _rmcf9900t |pattern_sh3 = _rmcf9900t |pattern_so3 = _rmcf9900t
 | leftarm3           = 0F1F5E |body3 = 0F1F5E |rightarm3 = 0F1F5E |shorts3 = 0F1F5E |socks3 = 000080
-| prevseason         = [[1999–2000 Real Madrid CF season|1999–2000]]
-| nextseason         = [[2001–02 Real Madrid CF season|2001–02]]
+| prev_season        = [[1999–2000 Real Madrid CF season|1999–2000]]
+| next_season        = [[2001–02 Real Madrid CF season|2001–02]]
 }}
 
 The '''2000–01 season''' was [[Real Madrid C.F.|Real Madrid]]'s 70th season in [[La Liga]]. This article lists all matches that the club played in the 2000–01 season, and also shows statistics of the club's players.

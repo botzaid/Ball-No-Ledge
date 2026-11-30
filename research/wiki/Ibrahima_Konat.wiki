@@ -1,4 +1,4 @@
-<!-- Ibrahima Konaté | revision 2026-11-21T22:05:43Z -->
+<!-- Ibrahima Konaté | revision 2026-11-25T18:21:16Z -->
 {{Short description|French footballer (born 1999)}}
 {{Use British English|date=June 2025}}
 {{Use dmy dates|date=June 2025}}
@@ -128,7 +128,7 @@ Konaté's father, Hamady, died on 21 January 2026.<ref>{{Cite web|title=Ibrahima
 
 ==Career statistics==
 ===Club===
-{{updated|match played 21 November 2026}}
+{{updated|match played 24 November 2026}}
 
 {| class="wikitable" style="text-align: center;"
 |+ Appearances and goals by club, season and competition
@@ -201,10 +201,10 @@ Konaté's father, Hamady, died on 21 January 2026.<ref>{{Cite web|title=Ibrahima
 |[[Real Madrid CF|Real Madrid]]
 |[[2026–27 Real Madrid CF season|2026–27]]<ref>{{soccerbase season|100656|2026|name=Ibrahima Konate|access-date=17 July 2026}}</ref>
 |[[La Liga]]
-|12||0||0||0||colspan="2"|—||2{{efn|name=UCL}}||0||0||0||14||0
+|12||0||0||0||colspan="2"|—||3{{efn|name=UCL}}||0||0||0||15||0
 |-
 !colspan="3"|Career total
-!217!!6!!24!!1!!14!!0!!58!!6!!1!!0!!314!!13
+!217!!6!!24!!1!!14!!0!!59!!6!!1!!0!!315!!13
 |}
 
 {{notelist}}

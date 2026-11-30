@@ -1,4 +1,4 @@
-<!-- 2017–18 Real Madrid CF season | revision 2026-11-12T22:31:49Z -->
+<!-- 2017–18 Real Madrid CF season | revision 2026-11-28T06:00:26Z -->
 {{Use dmy dates|date=December 2021}}
 {{Infobox football club season
 | club               = [[Real Madrid C.F.|Real Madrid]]
@@ -6,30 +6,30 @@
 | image              = File:Real Madrid C.F. the Winner Of The Champions League in 2018 (1).jpg
 | image_size         = 280px
 | caption            = Captain [[Sergio Ramos]] hoisting the European Cup as Real Madrid celebrate winning the [[2017-18 UEFA Champions League]], on [[2018 UEFA Champions League Final|26 May 2018]]
-| chrtitle           = President
+| chairman_title     = President
 | chairman           = [[Florentino Pérez]]
-| mgrtitle           = Head coach
+| manager_title      = Head coach
 | manager            = [[Zinedine Zidane]]
 | stadium            = [[Santiago Bernabéu Stadium|Santiago Bernabéu]]
 | league             = [[La Liga]]
-| league result      = [[2017–18 La Liga|3rd]]
+| league_result      = [[2017–18 La Liga|3rd]]
 | cup1               = [[Copa del Rey]]
-| cup1 result        = [[2017–18 Copa del Rey|Quarter-finals]]
+| cup1_result        = [[2017–18 Copa del Rey|Quarter-finals]]
 | cup2               = [[Supercopa de España]]
-| cup2 result        = '''[[2017 Supercopa de España|Winners]]'''
+| cup2_result        = '''[[2017 Supercopa de España|Winners]]'''
 | cup3               = [[UEFA Champions League]]
-| cup3 result        = '''[[2017–18 UEFA Champions League|Winners]]'''
+| cup3_result        = '''[[2017–18 UEFA Champions League|Winners]]'''
 | cup4               = [[UEFA Super Cup]]
-| cup4 result        = '''[[2017 UEFA Super Cup|Winners]]'''
+| cup4_result        = '''[[2017 UEFA Super Cup|Winners]]'''
 | cup5               = [[FIFA Club World Cup]]
-| cup5 result        = '''[[2017 FIFA Club World Cup|Winners]]'''
-| league topscorer   = <br>[[Cristiano Ronaldo]] (26)
-| season topscorer   = <br>Cristiano Ronaldo (44)
-| highest attendance = {{nowrap|80,737 vs [[FC Barcelona|Barcelona]]<br>(23 December 2017)}}
-| lowest attendance  = {{nowrap|37,553 vs [[CD Numancia|Numancia]]<br>(10 January 2018)}}
-| average attendance = 65,652
-| largest win        = {{nowrap|Real Madrid 7–1 [[Deportivo de La Coruña|Deportivo La Coruña]]<br>[[APOEL FC|APOEL]] 0–6 Real Madrid <br>Real Madrid 6–0 [[RC Celta de Vigo|Celta Vigo]]}}
-| largest loss       = {{nowrap|Real Madrid 0-3 [[FC Barcelona|Barcelona]]}}
+| cup5_result        = '''[[2017 FIFA Club World Cup|Winners]]'''
+| league_top_scorer  = <br>[[Cristiano Ronaldo]] (26)
+| season_top_scorer  = <br>Cristiano Ronaldo (44)
+| highest_attendance = {{nowrap|80,737 vs [[FC Barcelona|Barcelona]]<br>(23 December 2017)}}
+| lowest_attendance  = {{nowrap|37,553 vs [[CD Numancia|Numancia]]<br>(10 January 2018)}}
+| average_attendance = 65,652
+| biggest_win        = {{nowrap|Real Madrid 7–1 [[Deportivo de La Coruña|Deportivo La Coruña]]<br>[[APOEL FC|APOEL]] 0–6 Real Madrid <br>Real Madrid 6–0 [[RC Celta de Vigo|Celta Vigo]]}}
+| biggest_defeat     = {{nowrap|Real Madrid 0-3 [[FC Barcelona|Barcelona]]}}
 | pattern_la1        = _realmadrid1718h
 | pattern_b1         = _realmadrid1718h
 | pattern_ra1        = _realmadrid1718h
@@ -60,8 +60,8 @@
 | rightarm3          = 
 | shorts3            = 
 | socks3             = 22A6BF
-| prevseason         = [[2016–17 Real Madrid CF season|2016–17]]
-| nextseason         = [[2018–19 Real Madrid CF season|2018–19]]
+| prev_season        = [[2016–17 Real Madrid CF season|2016–17]]
+| next_season        = [[2018–19 Real Madrid CF season|2018–19]]
 }}
 The 2017–18 season was [[Real Madrid C.F.|Real Madrid Club de Fútbol]]'s [[List of Real Madrid C.F. seasons|114th season]] in existence and the club's [[La Liga records and statistics#All-time table|87th consecutive season]] in the top flight of [[Football in Spain|Spanish football]]. It covered a period from 1 July 2017 to 30 June 2018.
 
@@ -1717,7 +1717,7 @@ Madrid joined the competition in the group stage.
 *[[Karim Benzema|Benzema]] {{goal|51}}
 *[[Gareth Bale|Bale]] {{goal|64||83}}
 |goals2     = [[Sadio Mané|Mané]] {{goal|55}}, {{yel|82}}
-|stadium    = [[Olimpiyskiy National Sports Complex|NSC Olimpiyskiy Stadium]]
+|stadium    = [[Olympic Stadium (Kyiv)|NSC Olimpiyskiy Stadium]]
 |location   = [[Kyiv]], [[Ukraine]]
 |attendance = 61,561
 |referee    = [[Milorad Mažić]] ([[Football Association of Serbia|Serbia]])

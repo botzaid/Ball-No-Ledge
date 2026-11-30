@@ -1,33 +1,33 @@
-<!-- 2014–15 Real Madrid CF season | revision 2026-11-19T23:26:18Z -->
+<!-- 2014–15 Real Madrid CF season | revision 2026-11-27T13:42:07Z -->
 {{Short description|111th season in existence of Real Madrid CF}}
 {{Use dmy dates|date=June 2021}}
 {{Infobox football club season
 | club               = [[Real Madrid CF|Real Madrid]]
 | season             = 2014–15
 | manager            = [[Carlo Ancelotti]]
-| mgrtitle           = Head coach
+| manager_title      = Head coach
 | chairman           = [[Florentino Pérez]]
-| chrtitle           = President
+| chairman_title     = President
 | stadium            = [[Santiago Bernabéu Stadium|Santiago Bernabéu]]
 | league             = [[La Liga]]
-| league result      = [[2014–15 La Liga|2nd]]
+| league_result      = [[2014–15 La Liga|2nd]]
 | cup1               = [[Copa del Rey]]
-| cup1 result        = [[2014–15 Copa del Rey#Round of 16|Round of 16]]
+| cup1_result        = [[2014–15 Copa del Rey#Round of 16|Round of 16]]
 | cup2               = [[Supercopa de España]]
-| cup2 result        = [[2014 Supercopa de España|Runners-up]]
+| cup2_result        = [[2014 Supercopa de España|Runners-up]]
 | cup3               = [[UEFA Champions League]]
-| cup3 result        = [[2014–15 UEFA Champions League knockout phase#Semi-finals|Semi-finals]]
+| cup3_result        = [[2014–15 UEFA Champions League knockout phase#Semi-finals|Semi-finals]]
 | cup4               = [[UEFA Super Cup]]
-| cup4 result        = '''[[2014 UEFA Super Cup|Winners]]'''
+| cup4_result        = '''[[2014 UEFA Super Cup|Winners]]'''
 | cup5               = [[FIFA Club World Cup]]
-| cup5 result        = '''[[2014 FIFA Club World Cup Final|Winners]]'''
-| league topscorer   = <br>[[Cristiano Ronaldo]] (48)
-| season topscorer   = <br>Cristiano Ronaldo (61)
-| highest attendance = 85,450 {{Nowrap|(vs [[FC Barcelona|Barcelona]], 25 October 2014)}}
-| lowest attendance  = 46,200 {{Nowrap|(vs [[UE Cornellà|Cornellà]], 2 December 2014)}}
-| average attendance = 72,536
-| largest win        = {{nowrap|Real Madrid 9–1 [[Granada C.F.|Granada]]}}
-| largest loss       = {{nowrap|[[Atlético Madrid]] 4–0 Real Madrid}}
+| cup5_result        = '''[[2014 FIFA Club World Cup Final|Winners]]'''
+| league_top_scorer  = <br>[[Cristiano Ronaldo]] (48)
+| season_top_scorer  = <br>Cristiano Ronaldo (61)
+| highest_attendance = 85,450 {{Nowrap|(vs [[FC Barcelona|Barcelona]], 25 October 2014)}}
+| lowest_attendance  = 46,200 {{Nowrap|(vs [[UE Cornellà|Cornellà]], 2 December 2014)}}
+| average_attendance = 72,536
+| biggest_win        = {{nowrap|Real Madrid 9–1 [[Granada C.F.|Granada]]}}
+| biggest_defeat     = {{nowrap|[[Atlético Madrid]] 4–0 Real Madrid}}
 | pattern_la1        = _rmcf1415h
 | pattern_b1         = _rmcf1415h
 | pattern_ra1        = _rmcf1415h
@@ -58,8 +58,8 @@
 | rightarm3          = 000000
 | shorts3            = 000000
 | socks3             = 000000
-| prevseason         = [[2013–14 Real Madrid CF season|2013–14]]
-| nextseason         = [[2015–16 Real Madrid CF season|2015–16]]
+| prev_season        = [[2013–14 Real Madrid CF season|2013–14]]
+| next_season        = [[2015–16 Real Madrid CF season|2015–16]]
 }}
 The '''2014–15 season''' was '''[[Real Madrid CF|Real Madrid Club de Fútbol]]'s''' [[List of Real Madrid CF seasons|111th season]] in existence and the club's [[La Liga records and statistics#All-time table|84th consecutive season]] in the top flight of [[Football in Spain|Spanish football]]. It covered a period from 1 July 2014 to 30 June 2015. This was also legendary goalkeeper [[Iker Casillas]]'s 16th and last season at Real Madrid and in La Liga.
 

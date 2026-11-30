@@ -1,5 +1,5 @@
-<!-- Luka Jović | revision 2026-11-21T22:29:33Z -->
-{{Short description |Serbian footballer}}
+<!-- Luka Jović | revision 2026-11-29T21:11:31Z -->
+{{Short description|Serbian footballer (born 1997)}}
 {{Distinguish|Jovo Lukić}}
 {{Use dmy dates|date=November 2022}}
 {{Infobox football biography
@@ -53,8 +53,8 @@
 | goals9 = 8
 | years10 = 2025–
 | clubs10 = [[AEK Athens F.C.|AEK Athens]]
-| caps10 = 39
-| goals10 = 22
+| caps10 = 40
+| goals10 = 23
 | national_years1 = 2013–2014
 | national_team1 = [[Serbia national under-17 football team|Serbia U17]]
 | national_caps1 = 8
@@ -71,7 +71,7 @@
 | national_team4 = [[Serbia national football team|Serbia]]
 | national_caps4 = 57
 | national_goals4 = 12
-| club_update = 21 November 2026
+| club_update = 29 November 2026
 | national_team_update = 16 November 2026
 }}
 
@@ -165,7 +165,7 @@ On 25 February 2019, Jović became a father of a baby boy, David, with his forme
 
 ==Career statistics==
 ===Club===
-{{updated|match played 21 November 2026}}<ref>{{ForaDeJogo|access-date=3 January 2017}}</ref><ref name="Soccerway">{{Soccerway|access-date=15 March 2019}}</ref>
+{{updated|match played 29 November 2026}}<ref>{{ForaDeJogo|access-date=3 January 2017}}</ref><ref name="Soccerway">{{Soccerway|access-date=15 March 2019}}</ref>
 
 {| class="wikitable" style="text-align:center"
 |+ Appearances and goals by club, season and competition
@@ -268,13 +268,13 @@ On 25 February 2019, Jović became a father of a baby boy, David, with his forme
 |29||17||3||0||colspan="2"|—||11{{efn|Appearances in UEFA Conference League}}||4||colspan="2"|—||43||21
 |-
 |[[2026–27 AEK Athens F.C. season|2026–27]]
-|10||5||1||1||colspan="2"|—||6{{efn|name=UCL}}||1||1{{efn|Appearance in [[Greek Super Cup]]}}||1||18||8
+|11||6||1||1||colspan="2"|—||6{{efn|name=UCL}}||1||1{{efn|Appearance in [[Greek Super Cup]]}}||1||19||9
 |-
 !colspan="2"|Total
-!39||22||4||1||colspan="2"|—||17||5||1||1||61||29
+!40||23||4||1||colspan="2"|—||17||5||1||1||62||30
 |-
 !colspan="3"|Career total
-!278!!84!!26!!8!!1!!0!!63!!22!!4!!1!!372!!115
+!279!!85!!26!!8!!1!!0!!63!!22!!4!!1!!373!!116
 |}
 {{notelist}}
 

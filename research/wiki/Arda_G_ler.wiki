@@ -1,4 +1,4 @@
-<!-- Arda Güler | revision 2026-11-23T15:14:23Z -->
+<!-- Arda Güler | revision 2026-11-30T06:33:04Z -->
 {{Short description|Turkish footballer (born 2005)}}
 {{distinguish|Ara Güler}}
 {{Use dmy dates|date=July 2024}}
@@ -24,7 +24,7 @@
 | goals1 = 7
 | years2 = 2023–
 | clubs2 = [[Real Madrid CF|Real Madrid]]
-| caps2 = 84<!--Only league games-->
+| caps2 = 85<!--Only league games-->
 | goals2 = 16
 | national_years1 = 2021–2022
 | national_team1 = [[Turkey national under-17 football team|Turkey U17]]
@@ -34,7 +34,7 @@
 | national_team3 = [[Turkey national football team|Turkey]]
 | national_caps3 = 38
 | national_goals3 = 8
-| club_update = 22:07, 21 November 2026 (UTC)
+| club_update = 09:43, 29 November 2026 (UTC)
 | national_team_update = 15 November 2026 (UTC)
 }}
 '''Arda Güler''' ({{IPA|tr|aɾˈda ˈɟylæɾ|-|Arda Güler - Name.ogg}}; born 25 February 2005) is a Turkish professional footballer who plays as an [[attacking midfielder]] and [[Midfielder#winger|winger]] for {{Spanish football updater|Real Madrid}} club [[Real Madrid CF|Real Madrid]] and the [[Turkey national football team|Turkey national team]]. Known for his technical ability and skill, he is regarded as one of the best attacking midfielders in the world.<ref name="Website-1">{{Cite web |url=https://www.espn.com.in/football/story/_/id/49529114/2026-fc-100-szoboszlai-best-attacking-midfielders-men-soccer|access-date=2026-10-22|website=espn.in|title=2026 FC 100: Where does Szoboszlai rank among best attacking midfielders in men's soccer?|date=Aug 18, 2026|first=|last=ESPN}}</ref><ref>{{Cite web |title=The 15 best attacking midfielders in the world {{!}} NEWS.am Sport - All about sports |url=https://sport.news.am/eng/news/168401/the-15-best-attacking-midfielders-in-the-world.html |access-date=2026-10-28 |website=sport.news.am}}</ref><ref>{{Cite web |title=Ranked: Top 50 Best Center Midfielders in the world |url=https://www.footballcritic.com/top-players/defensive-midfielders |access-date=2026-10-28 |website=FootballCritic |language=en}}</ref><ref>{{Cite web |title=The 25 Best Attacking Midfielders in World Soccer—Ranked |url=https://www.fotmob.com/embed/news/01k06mp68sp6/25-best-attacking-midfielders-world-soccerranked |access-date=2026-10-28 |website=FotMob |language=en}}</ref>
@@ -100,7 +100,7 @@ Güler is in a relationship with Turkish former basketball player Duru Nayman.<r
 
 ==Career statistics==
 ===Club===
-{{updated|match played 21 November 2026}}<ref name="Club Stats 1">{{cite news|title=Arda Güler @ Fenerbahçe SK|url=http://arsiv.mackolik.com/Player/Default.aspx?id=620781|publisher=mackolik.com|access-date=5 October 2022|language=Tr|archive-date=27 June 2023|archive-url=https://web.archive.org/web/20230627030442/http://arsiv.mackolik.com/Player/Default.aspx?id=620781|url-status=live}}</ref><ref name="Club Stats 2">{{cite web|title=Turkey – A.Guler – Profile|url=https://www.soccerbase.com/players/player.sd?player_id=136420&season_id=154|website=Soccerbase|access-date=23 September 2025|archive-date=19 October 2022|archive-url=https://web.archive.org/web/20221019074240/https://www.soccerbase.com/players/player.sd?player_id=136420&season_id=154|url-status=live}}</ref>
+{{updated|match played 28 November 2026}}<ref name="Club Stats 1">{{cite news|title=Arda Güler @ Fenerbahçe SK|url=http://arsiv.mackolik.com/Player/Default.aspx?id=620781|publisher=mackolik.com|access-date=5 October 2022|language=Tr|archive-date=27 June 2023|archive-url=https://web.archive.org/web/20230627030442/http://arsiv.mackolik.com/Player/Default.aspx?id=620781|url-status=live}}</ref><ref name="Club Stats 2">{{cite web|title=Turkey – A.Guler – Profile|url=https://www.soccerbase.com/players/player.sd?player_id=136420&season_id=154|website=Soccerbase|access-date=23 September 2025|archive-date=19 October 2022|archive-url=https://web.archive.org/web/20221019074240/https://www.soccerbase.com/players/player.sd?player_id=136420&season_id=154|url-status=live}}</ref>
 
 {| class="wikitable" style="text-align:center"
 |+ Appearances and goals by club, season and competition
@@ -141,13 +141,13 @@ Güler is in a relationship with Turkish former basketball player Duru Nayman.<r
 |-
 |[[2026–27 Real Madrid CF season|2026–27]]
 |La Liga
-|13||3||0||0||2{{efn|name=UCL}}||1||0||0||15||4
+|14||3||0||0||3{{efn|name=UCL}}||1||0||0||17||4
 |-
 !colspan="2"|Total
-!84!!16!!9!!2!!23!!3!!11!!1!!127!!22
+!85!!16!!9!!2!!24!!3!!11!!1!!129!!22
 |-
 !colspan="3"|Career total
-!116!!23!!14!!3!!37!!4!!11!!1!!178!!31
+!117!!23!!14!!3!!38!!4!!11!!1!!180!!31
 |}
 {{notelist}}
 
@@ -215,6 +215,7 @@ Güler is in a relationship with Turkish former basketball player Duru Nayman.<r
 
 '''Individual'''
 *[[La Liga U23 Player of the Month]]: [[2024–25 La Liga#Monthly awards|December 2024]],<ref>{{cite news |title=Arda Güler, the Best U-23 Player in LALIGA EA SPORTS for December |date=23 December 2024 |url=https://www.laliga.com/en-GB/news/arda-guler-the-best-u-23-player-in-laliga-ea-sports-for-december |access-date=18 April 2025 |publisher=La Liga |archive-date=23 December 2024 |archive-url=https://web.archive.org/web/20241223203012/https://www.laliga.com/en-GB/news/arda-guler-the-best-u-23-player-in-laliga-ea-sports-for-december |url-status=live }}</ref> [[2025–26 La Liga#Monthly awards|September 2025]]<ref>{{cite news|title=Arda Güler, LALIGA EA SPORTS U23 Player of the Month for September 25/26|url=https://www.laliga.com/en-GB/news/arda-guler-laliga-ea-sports-u23-player-of-the-month-for-september-25-26|publisher=La Liga|date=30 September 2025|access-date=30 September 2025}}</ref>
+*[[La Liga|La Liga Player of the month]]: March 2026
 *[[UEFA Champions League#Young Player of the Season|UEFA Champions League Young Player of the Season]]: [[2025–26 UEFA Champions League#Young Player of the Season|2025–26]]<ref>{{cite news|date=31 May 2026|title=Arda Güler named 2025/26 UEFA Champions League Revelation of the Season|url=https://www.uefa.com/uefachampionsleague/news/02a5-20c1d7fb37f4-fef965f9503b-1000/|access-date=31 May 2026|website=[[UEFA]]|publisher=Union of European Football Associations|archive-date=1 June 2026|archive-url=https://web.archive.org/web/20260601165245/https://www.uefa.com/uefachampionsleague/news/02a5-20c1d7fb37f4-fef965f9503b-1000/|url-status=live}}</ref>
 *[[La Liga Awards#Goal of the season|La Liga Goal of the Season]]: [[2025–26 La Liga#Annual awards|2025–26]]<ref>{{cite news |date=3 June 2026 |title=Arda Güler, LALIGA EA SPORTS Goal of the Season 2025/26 |url=https://www.laliga.com/en-GB/news/arda-guler-laliga-ea-sports-goal-of-the-season-2025-26 |publisher=La Liga |access-date=4 June 2026 |archive-date=4 June 2026 |archive-url=https://web.archive.org/web/20260604074011/https://www.laliga.com/en-GB/news/arda-guler-laliga-ea-sports-goal-of-the-season-2025-26 |url-status=live }}</ref>
 *[[La Liga Awards#Team_of_the_season|La Liga Team of the Season]]: [[2025–26 La Liga|2025–26]]<ref>{{cite news |title=La Liga Team of the Season |publisher=EA Sports |url=https://www.ea.com/tr-tr/games/ea-sports-fc/fc-26/tots/laliga |access-date=8 June 2026}}</ref>

@@ -1,27 +1,27 @@
-<!-- 2013–14 Real Madrid CF season | revision 2026-11-04T16:51:47Z -->
+<!-- 2013–14 Real Madrid CF season | revision 2026-11-27T12:57:49Z -->
 {{Short description|110th season in existence of Real Madrid CF}}
 {{Use dmy dates|date=June 2021}}
 {{Infobox football club season
 | club               = [[Real Madrid C.F.|Real Madrid]]
 | season             = [[2013–14 in Spanish football|2013–14]]
 | manager            = [[Carlo Ancelotti]]
-| mgrtitle           = Head coach
+| manager_title      = Head coach
 | chairman           = [[Florentino Pérez]]
-| chrtitle           = President
+| chairman_title     = President
 | stadium            = [[Santiago Bernabéu Stadium|Santiago Bernabéu]]
 | league             = [[La Liga]]
-| league result      = [[2013–14 La Liga|3rd]]
+| league_result      = [[2013–14 La Liga|3rd]]
 | cup1               = [[Copa del Rey]]
-| cup1 result        = '''[[2014 Copa del Rey Final|Winners]]'''
+| cup1_result        = '''[[2014 Copa del Rey Final|Winners]]'''
 | cup2               = [[UEFA Champions League]]
-| cup2 result        = '''[[2014 UEFA Champions League Final|Winners]]'''
-| league topscorer   = <br>[[Cristiano Ronaldo]] (31)
-| season topscorer   = <br>Cristiano Ronaldo (51)
-| highest attendance = 85,454 {{nowrap|(vs [[FC Barcelona|Barcelona]], 23 March 2014)}}
-| lowest attendance  = 54,500 {{nowrap|(vs [[RCD Espanyol|Espanyol]], 28 January 2014)}}
-| average attendance = 71,074<ref>{{cite web |url=http://espnfc.com/team/stats/_/id/86/season/2013/league/esp.1?cc=5901 |title=Real Madrid Club Statistics |publisher=ESPN FC |access-date=1 September 2013}}</ref>
-| largest win        = {{nowrap|Real Madrid 5–0 [[Rayo Vallecano]]}}<br>{{nowrap|[[Real Betis]] 0–5 Real Madrid}}
-| largest loss       = {{nowrap|[[Borussia Dortmund|Dortmund]] 2–0 Real Madrid}}<br>{{nowrap|[[Celta De Vigo|Celta Vigo]] 2–0 Real Madrid}}
+| cup2_result        = '''[[2014 UEFA Champions League Final|Winners]]'''
+| league_top_scorer  = <br>[[Cristiano Ronaldo]] (31)
+| season_top_scorer  = <br>Cristiano Ronaldo (51)
+| highest_attendance = 85,454 {{nowrap|(vs [[FC Barcelona|Barcelona]], 23 March 2014)}}
+| lowest_attendance  = 54,500 {{nowrap|(vs [[RCD Espanyol|Espanyol]], 28 January 2014)}}
+| average_attendance = 71,074<ref>{{cite web |url=http://espnfc.com/team/stats/_/id/86/season/2013/league/esp.1?cc=5901 |title=Real Madrid Club Statistics |publisher=ESPN FC |access-date=1 September 2013}}</ref>
+| biggest_win        = {{nowrap|Real Madrid 5–0 [[Rayo Vallecano]]}}<br>{{nowrap|[[Real Betis]] 0–5 Real Madrid}}
+| biggest_defeat     = {{nowrap|[[Borussia Dortmund|Dortmund]] 2–0 Real Madrid}}<br>{{nowrap|[[Celta De Vigo|Celta Vigo]] 2–0 Real Madrid}}
 | pattern_la1        = _rmcf1314h
 | pattern_b1         = _rmcf1314h
 | pattern_ra1        = _rmcf1314h
@@ -52,8 +52,8 @@
 | rightarm3          = FF5500
 | shorts3            = FF5500
 | socks3             = FF5500
-| prevseason         = [[2012–13 Real Madrid CF season|2012–13]]
-| nextseason         = [[2014–15 Real Madrid CF season|2014–15]]
+| prev_season        = [[2012–13 Real Madrid CF season|2012–13]]
+| next_season        = [[2014–15 Real Madrid CF season|2014–15]]
 | image              = Final Champions League 2014 Real Madrid - Atlético de Madrid (14081181609).jpg
 | image_size         = 290px
 | caption            = Real Madrid players celebrating the club's 10th [[UEFA Champions League]] victory

@@ -1,4 +1,4 @@
-<!-- List of Real Madrid CF records and statistics | revision 2026-11-22T02:49:36Z -->
+<!-- List of Real Madrid CF records and statistics | revision 2026-11-29T04:18:23Z -->
 {{Short description|None}}
 {{Use dmy dates|date=September 2018}}
 [[File:Ronaldo vs. FC Schalke 04 (16854146922).jpg|thumb|upright|[[Cristiano Ronaldo]] is [[Real Madrid CF|Real Madrid]]'s all-time leading goalscorer with 450 goals in 438 games in total.|alt=A man in a white shirt and shorts looking upwards.]]
@@ -648,7 +648,7 @@ Note: <u>Not</u> including [[Penalty shoot-out (association football)|penalty sh
 * Fastest penalty: '''1 minute''' 
 ** {{flagicon|ARG}}{{flagicon|COL}}{{flagicon|ESP}} [[Alfredo Di Stéfano]] v [[Atlético Madrid]], [[1953–54 La Liga]], 1 November 1953
 ** {{flagicon|MEX}} [[Hugo Sánchez]] v [[CD Castellón|Castellón]], [[1990–91 La Liga]], 27 January 1991
-* Most penalties, all scored: '''12''' – {{flagicon|CRO}} [[Davor Šuker]], 1996–1999
+* Most penalties, all scored: '''6''' – {{flagicon|BRA}} [[Kaká]], 2009–2013
 * Most penalties, all missed: '''1''' – ''15 players''
 * Most goals, all penalties: '''9''' – {{flagicon|ESP|1945}} [[Pepe Corona]], 1943–1948
 * Most goals, without penalties: '''101''' – {{flagicon|CHI}} [[Iván Zamorano]], 1992–1996{{refn|group=note|Zamorano took only one penalty during his career with Real Madrid, and he failed to convert it, in a match against [[Real Zaragoza]] on 4 September 1995.}}
@@ -1248,7 +1248,6 @@ Note: It is <u>required</u> that players have participated in at least one offic
 *Below is the list of players who have won the [[Africa Cup of Nations]] as Real Madrid players.
 ** {{flagicon|CMR}} [[Geremi]] ([[2000 African Cup of Nations|Ghana & Nigeria 2000]] and [[2002 African Cup of Nations|Mali 2002]])
 ** {{flagicon|CMR}} [[Samuel Eto'o]] ([[2000 African Cup of Nations|Ghana & Nigeria 2000]])
-** {{flagicon|MAR}} [[Brahim Díaz]] ([[2025 African Cup of Nations|Morocco 2025]]){{refn|group=note|name=Awarded|The final match originally finished 1–0 for Senegal after [[Overtime (sports)#Association football|extra time]]. On 17 March 2026, the CAF Appeal Board ruled that Senegal had forfeited the match for temporarily refusing to play and leaving the pitch in protest of a refereeing decision.<ref>{{cite web |url=https://www.bbc.com/sport/football/articles/ce949glzzglo |title=Morocco awarded Afcon title after CAF overturns result |work=[[BBC Sport]] |date=17 March 2026 |access-date=17 March 2026}}</ref> Pursuant to articles 82 and 84 of the competition regulations, the final was awarded as a 3–0 win for Morocco, thereby retroactively declaring them as 2025 Africa Cup of Nations champions and stripping Senegal of the title.<ref name="CAF appeal">{{cite web |url=https://www.cafonline.com/news/caf-appeal-board-media-statement/ |title=CAF Appeal Board Media Statement |publisher=[[Confederation of African Football]] |date=17 March 2026 |access-date=17 March 2026|archive-date=17 March 2026 |archive-url=https://web.archive.org/web/20260317220033/http://web.archive.org/screenshot/https://www.cafonline.com/news/caf-appeal-board-media-statement/ |url-status=live }}</ref>}}
 
 === Transfers ===
 ==== Highest transfer fees paid ====
@@ -1349,7 +1348,7 @@ Note: It is <u>required</u> that players have participated in at least one offic
 
 === Appearances ===
 [[File:V.l.n.r. Amancio, Miguel Muñoz (trainer), Gento, Bestanddeelnr 924-4486 (Munoz cropped).jpg|thumbnail|upright|[[Miguel Muñoz]] is the manager who has coached the most matches in the history of Real Madrid.]]
-''Competitive, professional matches only. Bold indicates manager is still active at club level. As of 21 November 2026.''<ref>[https://www.bdfutbol.com/en/e/eentr2.html Managers list of Real Madrid] bdfutbol.com</ref>
+''Competitive, professional matches only. Bold indicates manager is still active at club level. As of 28 November 2026.''<ref>[https://www.bdfutbol.com/en/e/eentr2.html Managers list of Real Madrid] bdfutbol.com</ref>
 {| class="wikitable sortable" style="text-align:leftErkin dth:70%;"
 !Rank!!Manager!!Years!![[La Liga|League]]!![[Copa del Rey|Cup]]!!Europe{{ref label|Europe|A|}}!!Other{{ref label|Other|B|}}!!Total
 |-
@@ -1363,7 +1362,7 @@ Note: It is <u>required</u> that players have participated in at least one offic
 |-
 |5||{{flagicon|NED}} [[Leo Beenhakker]]||{{nowrap|1986–1989, 1992}}||139||28||28||2||'''197'''
 |-
-|6||{{flagicon|POR}} '''[[José Mourinho]]'''||2010–2013<br />2026–present||127||24||40||4||'''195'''
+|6||{{flagicon|POR}} '''[[José Mourinho]]'''||2010–2013<br />2026–present||128||24||41||4||'''197'''
 |-
 |7||{{Flagicon|ESP}} [[Luis Molowny]]||1974, 1977–1979<br />1982, 1985–1986||122||34||19||8||'''183'''
 |-
@@ -1375,7 +1374,7 @@ Note: It is <u>required</u> that players have participated in at least one offic
 |}
 
 === Most wins ===
-''Competitive, professional matches only. Bold indicates manager is still active at club level. As of 21 November 2026.''
+''Competitive, professional matches only. Bold indicates manager is still active at club level. As of 24 November 2026.''
 {| class="wikitable sortable" style="text-align:leftErkin dth:70%;"
 !Rank!!Manager!!Years!![[La Liga|League]]!![[Copa del Rey|Cup]]!!Europe{{ref label|Europe|A|}}!!Other{{ref label|Other|B|}}!!Total
 |-
@@ -1385,7 +1384,7 @@ Note: It is <u>required</u> that players have participated in at least one offic
 |-
 |3||{{flagicon|FRA}} [[Zinedine Zidane]]||2016–2018<br />2019–2021||124||8||31||9||'''172'''
 |-
-|4||{{flagicon|POR}} '''[[José Mourinho]]'''||{{nowrap|2010–2013<br />2026–present}}||98||16||28||1||'''143'''
+|4||{{flagicon|POR}} '''[[José Mourinho]]'''||{{nowrap|2010–2013<br />2026–present}}||98||16||29||1||'''144'''
 |-
 |5||{{flagicon|ESP}} [[Vicente del Bosque]]||1994, 1996<br />1999–2003||84||10||34||5||'''133'''
 |}

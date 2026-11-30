@@ -1,4 +1,4 @@
-<!-- 2001–02 Real Madrid CF season | revision 2026-09-26T08:41:52Z -->
+<!-- 2001–02 Real Madrid CF season | revision 2026-11-27T06:52:14Z -->
 {{Short description|100th season in existence of Real Madrid CF}}
 {{Use dmy dates|date=June 2021}}
 {{Infobox football club season
@@ -6,24 +6,24 @@
 | season = 2001–02
 | manager = [[Vicente del Bosque]]
 | chairman = [[Florentino Pérez]]
-| mgrtitle = Head coach
-| chrtitle = President
+| manager_title = Head coach
+| chairman_title = President
 | stadium = [[Santiago Bernabéu Stadium|Santiago Bernabéu]]
 | league = [[La Liga]]
-| league result = [[2001–02 La Liga|3rd]]
+| league_result = [[2001–02 La Liga|3rd]]
 | cup1 = [[Copa del Rey]]
-| cup1 result = [[2002 Copa del Rey Final|Runners-up]]
+| cup1_result = [[2002 Copa del Rey Final|Runners-up]]
 | cup3 = [[UEFA Champions League]]
-| cup3 result = '''[[2002 UEFA Champions League Final|Winners]]'''
+| cup3_result = '''[[2002 UEFA Champions League Final|Winners]]'''
 | cup2 = [[Supercopa de España]]
-| cup2 result = '''[[2001 Supercopa de España|Winners]]'''
+| cup2_result = '''[[2001 Supercopa de España|Winners]]'''
 | cup4 = [[FIFA Club World Cup|FIFA Club World Championship]]
-| cup4 result = [[2001 FIFA Club World Championship|Cancelled]]
-| league topscorer = <br>[[Fernando Morientes]] (18)
-| season topscorer = <br>[[Raúl (footballer)|Raúl]] (29)
-| highest attendance = 
-| average attendance = 63,645<ref>{{cite web | title=Historical attendances | url=https://www.european-football-statistics.co.uk/attn/archive/esp/aveesp02.htm }}</ref>
-| lowest attendance = 
+| cup4_result = [[2001 FIFA Club World Championship|Cancelled]]
+| league_top_scorer = <br>[[Fernando Morientes]] (18)
+| season_top_scorer = <br>[[Raúl (footballer)|Raúl]] (29)
+| highest_attendance = 
+| average_attendance = 63,645<ref>{{cite web | title=Historical attendances | url=https://www.european-football-statistics.co.uk/attn/archive/esp/aveesp02.htm }}</ref>
+| lowest_attendance = 
 | pattern_la1 = _rmcf0102h
 | pattern_b1 = _rmcf0102h
 | pattern_ra1 = _rmcf0102h
@@ -54,8 +54,8 @@
 | rightarm3 = 000000
 | shorts3 = 30608F
 | socks3 = 000000
-| prevseason = [[2000–01 Real Madrid CF season|2000–01]]
-| nextseason = [[2002–03 Real Madrid CF season|2002–03]]
+| prev_season = [[2000–01 Real Madrid CF season|2000–01]]
+| next_season = [[2002–03 Real Madrid CF season|2002–03]]
 }}
 The '''2001–02 season''' was [[Real Madrid CF|Real Madrid]]'s 71st season in [[La Liga]]. This article lists all matches that the club played in the 2001–02 season, and also shows statistics of the club's players. Although German home appliance giant [[Teka]] appeared as a shirt sponsor earlier in the season, [[Realmadrid.com]] replaced it as the primary shirt sponsor later in 2001, and there was no shirt sponsor for the second half of the season. The club introduced new grey and black third kits as well.
 

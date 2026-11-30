@@ -1,33 +1,33 @@
-<!-- 2018–19 Real Madrid CF season | revision 2026-11-13T20:56:55Z -->
+<!-- 2018–19 Real Madrid CF season | revision 2026-11-28T07:46:26Z -->
 {{Short description|115th season in existence of Real Madrid CF}}
 {{Infobox football club season
 | club               = [[Real Madrid CF|Real Madrid]]
 | season             = 2018–19
-| chrtitle           = President
+| chairman_title     = President
 | chairman           = [[Florentino Pérez]]
 | image              = Icc-29 30004774788 o (50121545667).jpg
 | caption            = Real Madrid players during a pre-season game against [[Juventus FC|Juventus]] in August 2018
 | image_size         = 270px
-| mgrtitle           = Head coach
+| manager_title      = Head coach
 | manager            = [[Julen Lopetegui]]<br>(until 29 October)<br>[[Santiago Solari]]<br>(30 October to 11 March)<br>[[Zinedine Zidane]]<br>(from 11 March)
 | stadium            = [[Santiago Bernabéu Stadium|Santiago Bernabéu]]
 | league             = [[La Liga]]
-| league result      = [[2018–19 La Liga|3rd]]
+| league_result      = [[2018–19 La Liga|3rd]]
 | cup1               = [[Copa del Rey]]
-| cup1 result        = [[2018–19 Copa del Rey|Semi-finals]]
+| cup1_result        = [[2018–19 Copa del Rey|Semi-finals]]
 | cup2               = [[UEFA Champions League]]
-| cup2 result        = [[2018–19 UEFA Champions League|Round of 16]]
+| cup2_result        = [[2018–19 UEFA Champions League|Round of 16]]
 | cup3               = [[UEFA Super Cup]]
-| cup3 result        = [[2018 UEFA Super Cup|Runners-up]]
+| cup3_result        = [[2018 UEFA Super Cup|Runners-up]]
 | cup4               = [[FIFA Club World Cup]]
-| cup4 result        = '''[[2018 FIFA Club World Cup|Winners]]'''
-| league topscorer   = <br>[[Karim Benzema]] (21)
-| season topscorer   = <br>Karim Benzema (30)
-| highest attendance = {{nowrap|80,472 vs [[FC Barcelona|Barcelona]]<br>(27 February 2019)}}
-| lowest attendance  = {{nowrap|44,231 vs [[CD Leganés|Leganés]]<br>(9 January 2019)}}
-| average attendance = {{formatnum:{{#expr: (48346 + 59255 + 68034 + 78562 + 63762 + 68120 + 69653 + 55229 + 53412 + 68507 + 53132 + 68170 + 78819 + 61971 + 49293 + 50355 + 60566 + 46294 + 56900) / 19 round 0}}}}
-| largest win        = {{nowrap|[[Viktoria Plzeň]] 0–5 Real Madrid <br>Real Madrid 6–1 [[UD Melilla]]}}
-| largest loss       = {{nowrap|[[FC Barcelona|Barcelona]] 5–1 Real Madrid}}
+| cup4_result        = '''[[2018 FIFA Club World Cup|Winners]]'''
+| league_top_scorer  = <br>[[Karim Benzema]] (21)
+| season_top_scorer  = <br>Karim Benzema (30)
+| highest_attendance = {{nowrap|80,472 vs [[FC Barcelona|Barcelona]]<br>(27 February 2019)}}
+| lowest_attendance  = {{nowrap|44,231 vs [[CD Leganés|Leganés]]<br>(9 January 2019)}}
+| average_attendance = {{formatnum:{{#expr: (48346 + 59255 + 68034 + 78562 + 63762 + 68120 + 69653 + 55229 + 53412 + 68507 + 53132 + 68170 + 78819 + 61971 + 49293 + 50355 + 60566 + 46294 + 56900) / 19 round 0}}}}
+| biggest_win        = {{nowrap|[[Viktoria Plzeň]] 0–5 Real Madrid <br>Real Madrid 6–1 [[UD Melilla]]}}
+| biggest_defeat     = {{nowrap|[[FC Barcelona|Barcelona]] 5–1 Real Madrid}}
 | pattern_la1        = _realmadrid1819h
 | pattern_b1         = _realmadrid1819h
 | pattern_ra1        = _realmadrid1819h
@@ -58,8 +58,8 @@
 | rightarm3          = FF3C3C
 | shorts3            = FF2828
 | socks3             = FF2828
-| prevseason         = [[2017–18 Real Madrid CF season|2017–18]]
-| nextseason         = [[2019–20 Real Madrid CF season|2019–20]]
+| prev_season        = [[2017–18 Real Madrid CF season|2017–18]]
+| next_season        = [[2019–20 Real Madrid CF season|2019–20]]
 }}
 The '''2018–19 season''' was '''[[Real Madrid CF|Real Madrid Club de Fútbol]]'s''' [[List of Real Madrid CF seasons|115th season]] in existence and the club's [[La Liga records and statistics#All-time table|88th consecutive season]] in the top flight of [[Football in Spain|Spanish football]]. It covered a period from 1 July 2018 to 30 June 2019. The season is widely described as one of the worst campaigns in the club's modern history.<ref>{{Cite web|url=https://www.besoccer.com/new/real-madrid-need-four-goals-to-avoid-their-worst-season-ever-in-21st-century-633914|title=Real Madrid need four goals to avoid their worst season ever in 21st century|date=May 14, 2019|website=BeSoccer|access-date=May 19, 2019|archive-date=January 10, 2020|archive-url=https://web.archive.org/web/20200110032057/https://www.besoccer.com/new/real-madrid-need-four-goals-to-avoid-their-worst-season-ever-in-21st-century-633914|url-status=dead}}</ref> It was also the first season since [[2008–09 Real Madrid CF season|2008–09]] without the club's record goalscorer [[Cristiano Ronaldo]], who departed for [[Juventus FC|Juventus]] in the summer of 2018, having won 15 trophies altogether since his debut.
 

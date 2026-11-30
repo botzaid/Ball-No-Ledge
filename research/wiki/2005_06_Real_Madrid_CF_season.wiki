@@ -1,22 +1,22 @@
-<!-- 2005–06 Real Madrid CF season | revision 2026-08-26T06:37:15Z -->
+<!-- 2005–06 Real Madrid CF season | revision 2026-11-27T06:46:32Z -->
 {{Short description|105th season in existence of Real Madrid CF}}
 {{Use dmy dates|date=June 2021}}
 {{Infobox football club season
 | club             = [[Real Madrid CF|Real Madrid]]
 | season           = 2005–06
 | manager          = [[Vanderlei Luxemburgo]]<br>(until 5 December 2005)<br /> [[Juan Ramón López Caro]]
-| mgrtitle         = Head coach
+| manager_title    = Head coach
 | chairman         = [[Florentino Pérez]]<br>(until 27 February 2006)<br>[[:es:Fernando Martín Alvarez|Fernando Martín Alvarez]]<br>(until 26 April 2006)<br>[[:es:Luis Gomez Montejano|Luis Gomez Montejano]]
-| chrtitle         = President
+| chairman_title   = President
 | stadium          = [[Santiago Bernabéu Stadium|Santiago Bernabéu]]
 | league           = [[La Liga]]
-| league result    = [[2005–06 La Liga|2nd]]
+| league_result    = [[2005–06 La Liga|2nd]]
 | cup1             = [[Copa del Rey]]
-| cup1 result      = [[2005–06 Copa del Rey|Semi-finals]]
+| cup1_result      = [[2005–06 Copa del Rey|Semi-finals]]
 | cup2             = [[UEFA Champions League]]
-| cup2 result      = [[2005–06 UEFA Champions League|Round of 16]]
-| league topscorer = <br>[[Ronaldo (Brazilian footballer)|Ronaldo]] (14)
-| season topscorer = <br>Ronaldo (15)
+| cup2_result      = [[2005–06 UEFA Champions League|Round of 16]]
+| league_top_scorer = <br>[[Ronaldo (Brazilian footballer)|Ronaldo]] (14)
+| season_top_scorer = <br>Ronaldo (15)
 | pattern_la1 =_rmcf0506h
 | pattern_b1 =_rmcf0506h
 | pattern_ra1 =_rmcf0506h
@@ -33,8 +33,8 @@
 | pattern_sh3 =_rmcf0506t
 | pattern_so3 =_rmcf0506t
 | socks3 = 000000
-| prevseason = [[2004–05 Real Madrid CF season|2004–05]]
-| nextseason = [[2006–07 Real Madrid CF season|2006–07]]
+| prev_season = [[2004–05 Real Madrid CF season|2004–05]]
+| next_season = [[2006–07 Real Madrid CF season|2006–07]]
 }}
 The 2005–06 season was [[Real Madrid CF]]'s 75th season in [[La Liga]]. This article lists all matches that the club played in the 2005–06 season, and also shows statistics of the club's players.
 

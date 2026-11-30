@@ -1,4 +1,4 @@
-<!-- Éder Militão | revision 2026-11-21T15:08:30Z -->
+<!-- Éder Militão | revision 2026-11-25T18:19:06Z -->
 {{short description|Brazilian footballer (born 1998)}}
 {{Portuguese name|Militão|Pinheiro}}
 {{Use dmy dates|date=July 2024}}
@@ -101,7 +101,7 @@ In 2023, Militão began dating Brazilian influencer Tainá Castro.<ref>{{Cite we
 
 ==Career statistics==
 ===Club===
-{{updated|match played 4 November 2026}}<ref>{{Soccerway|access-date=16 September 2025}}</ref><ref>{{cite web|url=https://www.sofascore.com/player/eder-militao/822519|title=Éder Militão|publisher=SofaScore|access-date=16 September 2025}}</ref>
+{{updated|match played 24 November 2026}}<ref>{{Soccerway|access-date=16 September 2025}}</ref><ref>{{cite web|url=https://www.sofascore.com/player/eder-militao/822519|title=Éder Militão|publisher=SofaScore|access-date=16 September 2025}}</ref>
 
 {| class="wikitable" style="text-align: center;"
 |+ Appearances and goals by club, season and competition
@@ -165,13 +165,13 @@ In 2023, Militão began dating Brazilian influencer Tainá Castro.<ref>{{Cite we
 |-
 |[[2026–27 Real Madrid CF season|2026–27]]
 |La Liga
-|1||0||colspan="2"|—||0||0||colspan="2"|—||1{{efn|name=UCL}}|||0||0||0||2||0
+|1||0||colspan="2"|—||0||0||colspan="2"|—||2{{efn|name=UCL}}|||0||0||0||3||0
 |-
 !colspan="2"|Total
-!135||10||0||0||11||3||0||0||43||1||7||0||196||14
+!135||10||0||0||11||3||0||0||44||1||7||0||197||14
 |-
 !colspan="3"|Career total
-!199!!16!!14!!2!!23!!4!!3!!0!!54!!3!!7!!0!!300!!23
+!199!!16!!14!!2!!23!!4!!3!!0!!55!!3!!7!!0!!301!!23
 |}
 {{notelist}}
 

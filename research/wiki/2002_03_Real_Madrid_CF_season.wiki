@@ -1,4 +1,4 @@
-<!-- 2002–03 Real Madrid CF season | revision 2026-09-02T17:21:19Z -->
+<!-- 2002–03 Real Madrid CF season | revision 2026-11-27T07:49:16Z -->
 {{Short description|101st season in existence of Real Madrid CF}}
 {{Use dmy dates|date=June 2021}}
 {{Infobox football club season
@@ -6,23 +6,23 @@
   | season             = 2002–03
   | manager            = [[Vicente del Bosque]]
   | chairman           = [[Florentino Pérez]]
-  | mgrtitle           = Head coach
-  | chrtitle           = President
+  | manager_title      = Head coach
+  | chairman_title     = President
   | stadium            = [[Santiago Bernabéu Stadium|Santiago Bernabéu]]
   | league             = [[La Liga]]
-  | league result      = '''[[2002–03 La Liga|1st]]'''
+  | league_result      = '''[[2002–03 La Liga|1st]]'''
   | cup1               = [[Copa del Rey]]
-  | cup1 result        = [[2002–03 Copa del Rey|Quarter-finals]]
+  | cup1_result        = [[2002–03 Copa del Rey|Quarter-finals]]
   | cup2               = [[2002–03 UEFA Champions League|UEFA Champions League]]
-  | cup2 result        = [[2002–03 UEFA Champions League|Semi-finals]]
+  | cup2_result        = [[2002–03 UEFA Champions League|Semi-finals]]
   | cup3               = [[UEFA Super Cup]]
-  | cup3 result        = '''[[2002 UEFA Super Cup|Winners]]'''
+  | cup3_result        = '''[[2002 UEFA Super Cup|Winners]]'''
   | cup4               = [[Intercontinental Cup (1960–2004)|Intercontinental Cup]]
-  | cup4 result        = '''[[2002 Intercontinental Cup|Winners]]'''
-  | league topscorer   = <br>[[Ronaldo (Brazilian footballer)|Ronaldo]] (23)
-  | season topscorer   = <br>Ronaldo (30)
-  | highest attendance = 
-  | lowest attendance  = 
+  | cup4_result        = '''[[2002 Intercontinental Cup|Winners]]'''
+  | league_top_scorer  = <br>[[Ronaldo (Brazilian footballer)|Ronaldo]] (23)
+  | season_top_scorer  = <br>Ronaldo (30)
+  | highest_attendance = 
+  | lowest_attendance  = 
   | pattern_la1 = _rmcf0102h
 | pattern_b1 = _rmcf0102h
 | pattern_ra1 = _rmcf0102h
@@ -53,8 +53,8 @@
   | rightarm3=400080
   | shorts3=400080
   | socks3=400080
-  | prevseason         = [[2001–02 Real Madrid CF season|2001–02]]
-  | nextseason         = [[2003–04 Real Madrid CF season|2003–04]]
+  | prev_season        = [[2001–02 Real Madrid CF season|2001–02]]
+  | next_season        = [[2003–04 Real Madrid CF season|2003–04]]
 }}
 The '''2002–03 season''' was [[Real Madrid CF|Real Madrid]]'s 72nd season in [[La Liga]]. This article lists all matches that the club played in the 2002–03 season, and also shows statistics of the club's players. This season marked the return of their purple away kits, and a new shirt sponsor, [[Siemens Mobile]].
 

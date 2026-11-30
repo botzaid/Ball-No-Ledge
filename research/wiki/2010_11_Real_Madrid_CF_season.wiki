@@ -1,26 +1,26 @@
-<!-- 2010–11 Real Madrid CF season | revision 2026-11-12T14:15:49Z -->
+<!-- 2010–11 Real Madrid CF season | revision 2026-11-27T07:49:28Z -->
 {{Use dmy dates|date=June 2021}}
 {{Infobox football club season
 | club               = [[Real Madrid CF|Real Madrid]] 
 | season             = [[2010–11 in Spanish football|2010–11]]
 | manager            = [[José Mourinho]]
-| mgrtitle           = Head coach
+| manager_title      = Head coach
 | chairman           = [[Florentino Pérez]]
-| chrtitle           = President
+| chairman_title     = President
 | stadium            = [[Santiago Bernabéu Stadium|Santiago Bernabéu]]
 | league             = [[La Liga]]
-| league result      = [[2010–11 La Liga|2nd]]
+| league_result      = [[2010–11 La Liga|2nd]]
 | cup1               = [[Copa del Rey]]
-| cup1 result        = '''[[2011 Copa del Rey Final|Winners]]'''
+| cup1_result        = '''[[2011 Copa del Rey Final|Winners]]'''
 | cup2               = [[UEFA Champions League]]
-| cup2 result        = [[2010–11 UEFA Champions League knockout phase#Semi-finals|Semi-finals]]
-| league topscorer   = <br />[[Cristiano Ronaldo]] (40)
-| season topscorer   = <br />Cristiano Ronaldo (53)
-| highest attendance = 80,000 vs [[Atlético Madrid]]<br />(7 November 2010)<br />vs [[Sevilla FC|Sevilla]]<br />(19 December 2010)<br />vs [[FC Barcelona|Barcelona]]<br />(16 April 2011)
-| lowest attendance  = 44,000 vs [[Levante UD|Levante]]<br />(22 December 2010)
-| largest win        = {{nowrap|Real Madrid 8–0 [[Levante UD|Levante]]}}
-| largest loss       = {{nowrap|[[FC Barcelona|Barcelona]] 5–0 Real Madrid}}
-| average attendance = 
+| cup2_result        = [[2010–11 UEFA Champions League knockout phase#Semi-finals|Semi-finals]]
+| league_top_scorer  = <br />[[Cristiano Ronaldo]] (40)
+| season_top_scorer  = <br />Cristiano Ronaldo (53)
+| highest_attendance = 80,000 vs [[Atlético Madrid]]<br />(7 November 2010)<br />vs [[Sevilla FC|Sevilla]]<br />(19 December 2010)<br />vs [[FC Barcelona|Barcelona]]<br />(16 April 2011)
+| lowest_attendance  = 44,000 vs [[Levante UD|Levante]]<br />(22 December 2010)
+| biggest_win        = {{nowrap|Real Madrid 8–0 [[Levante UD|Levante]]}}
+| biggest_defeat     = {{nowrap|[[FC Barcelona|Barcelona]] 5–0 Real Madrid}}
+| average_attendance = 
 | pattern_la1        = _rmcf1011h
 | pattern_b1         = _rmcf1011h
 | pattern_ra1        = _rmcf1011h
@@ -51,8 +51,8 @@
 | rightarm3          = 4B088A
 | shorts3            = 4B088A
 | socks3             = 4B088A
-| prevseason         = [[2009–10 Real Madrid CF season|2009–10]]
-| nextseason         = [[2011–12 Real Madrid CF season|2011–12]]
+| prev_season        = [[2009–10 Real Madrid CF season|2009–10]]
+| next_season        = [[2011–12 Real Madrid CF season|2011–12]]
 }}
 The '''2010–11 season''' was '''[[Real Madrid C.F.|Real Madrid Club de Fútbol]]''''s 80th season in [[La Liga]]. This article shows player statistics and all matches (official and friendly) that the club played during the 2010–11 season.
 

@@ -1,4 +1,4 @@
-<!-- Brahim Díaz | revision 2026-11-17T23:24:23Z -->
+<!-- Brahim Díaz | revision 2026-11-29T09:45:14Z -->
 {{Short description|Morocco international footballer (born 1999)}}
 {{family name hatnote|Abdelkader|Díaz|lang=Spanish}}
 {{Use British English|date=March 2025}}
@@ -24,7 +24,7 @@
 | goals1 = 0
 | years2 = 2019–
 | clubs2 = [[Real Madrid CF|Real Madrid]]
-| caps2 = 113
+| caps2 = 114
 | goals2 = 14
 | years3 = 2020–2023
 | clubs3 = → [[AC Milan]] (loan)
@@ -48,28 +48,30 @@
 | national_goals4 = 1
 | national_years5 = 2024–
 | national_team5 = [[Morocco national football team|Morocco]]
-| national_caps5 = 34
+| national_caps5 = 36
 | national_goals5 = 15
 | medal_templates = {{Medal|Sport|Men's [[Association football|football]]}}
 {{MedalCountry|{{fb|MAR}}}}
 {{MedalCompetition|[[Africa Cup of Nations]]}}
-{{Medal|Winner|[[2025 Africa Cup of Nations|2025 Morocco]]|}}
+{{Medal|Runner-up|[[2025 Africa Cup of Nations|2025 Morocco]]|}}
 {{medal|Country|{{fb|ESP}}}}
 {{Medal|Comp|[[UEFA European Under-17 Championship]]}}
 {{Medal|Runner-up|[[2016 UEFA European Under-17 Championship|2016 Azerbaijan]]|}}
-| club_update = 22:02, 7 November 2026 (UTC)
-| national_team_update = 22:49, 5 October 2026 (UTC)
+| club_update = 09:45, 29 November 2026 (UTC)
+| national_team_update = 22:49, 17 November 2026 (UTC)
 }}
-'''Brahim Abdelkader Díaz{{Efn-lr|{{langx|ar|إبراهيم عبد القادر}}}}''' (born 3 August 1999), also known mononymously as '''Brahim''', is a professional [[association football|footballer]] who plays as an [[attacking midfielder]] or [[Winger (association football)|winger]] for [[La Liga]] club [[Real Madrid CF|Real Madrid]]. Born in Spain, he plays for the [[Morocco national football team|Morocco national team]]. A versatile [[playmaker]], he is known for his direct attacking style, explosiveness, and [[ambidextrous]] dribbling.<ref>{{cite web|url=https://e01-marca.uecdn.es/en/football/real-madrid/2018/11/30/5c0063ba22601daf088b461f.html|title=Two footed and versatile: This is how Brahim Diaz plays|date=30 November 2018|website=E01-maca.uecdn.es|access-date=12 July 2026}}</ref>
+'''Brahim Abdelkader Díaz{{Efn-lr|{{langx|ar|إبراهيم عبد القادر}}}}''' (born 3 August 1999), also known mononymously as '''Brahim''', is a professional [[association football|footballer]] who plays as an [[attacking midfielder]] or [[Winger (association football)|winger]] for [[La Liga]] club [[Real Madrid CF|Real Madrid]]. Born in Spain, he plays for the [[Morocco national football team|Morocco national team]]. 
+
+A versatile [[playmaker]], he is known for his direct attacking style, explosiveness, and [[ambidextrous]] dribbling.<ref>{{cite web|url=https://e01-marca.uecdn.es/en/football/real-madrid/2018/11/30/5c0063ba22601daf088b461f.html|title=Two footed and versatile: This is how Brahim Diaz plays|date=30 November 2018|website=E01-maca.uecdn.es|access-date=12 July 2026}}</ref>
 
 Brahim began his club career at his hometown club [[Málaga CF|Málaga]], before moving to [[Manchester City F.C.|Manchester City]] in 2015 at the age of 16. He had started to break through into the first team when he was signed by Real Madrid in 2019. After three successful seasons on loan at [[AC Milan]], where he was a key part of their [[Serie A]] winning team of [[2021–22 Serie A|2021–22]], Brahim returned to Real Madrid in 2023 and became a consistent first team regular, winning [[2023–24 La Liga|La Liga]] and the [[2023–24 UEFA Champions League|Champions League]] in his first full season back in Spain.
 
-Brahim initially represented Spain at youth level, before making his [[Spain national football team|senior]] debut as well as scoring against [[Lithuania national football team|Lithuania]] in 2021. However, Brahim would then decide to change his representative nationality to Morocco, the country of his father's heritage. After earning his first Morocco call-up in 2024, he featured in the squad that went on to win the [[2025 Africa Cup of Nations]] on home soil, where he earned the [[Africa Cup of Nations awards#Top Goalscorer|Golden Boot]] and became the first player in the tournament's history to score in five consecutive matches.<ref>{{cite web|url=https://www.beinsports.com/en-us/soccer/africa-cup-of-nations/articles/brahim-d%C3%ADaz-and-the-goal-record-no-one-can-take-away-in-afcon-history-2026-01-09|title=Brahim Díaz Sets Untouchable Goal Record at AFCON 2025|website=beIN Sports|date=9 January 2026|access-date=9 January 2026}}</ref> At the [[2026 FIFA World Cup]], Brahim recorded four [[Assist (association football)|assists]] to help Morocco reach the quarter-finals, becoming Africa's all-time [[FIFA World Cup|World Cup]] assist leader in the process.<ref>{{cite web|url=https://www.legit.ng/sports/football/1717653-brahim-diaz-set-record-fifa-world-cup-moroccos-win-canada-16/|title=Brahim Diaz Set New Record at FIFA World Cup After Morocco's Win Against Canada at Round of 16|first=Dare|last=Kuti|date=4 July 2026|website=Legit.ng|access-date=12 July 2026}}</ref>
+Brahim initially represented Spain at youth level, before making his [[Spain national football team|senior]] debut as well as scoring against [[Lithuania national football team|Lithuania]] in 2021. However, Brahim would then decide to change his representative nationality to Morocco, the country of his father's heritage. After earning his first Morocco call-up in 2024, he featured in the squad that were runners-up in the [[2025 Africa Cup of Nations]] on home soil, where he earned the [[Africa Cup of Nations awards#Top Goalscorer|Golden Boot]] and became the first player in the tournament's history to score in five consecutive matches.<ref>{{cite web|url=https://www.beinsports.com/en-us/soccer/africa-cup-of-nations/articles/brahim-d%C3%ADaz-and-the-goal-record-no-one-can-take-away-in-afcon-history-2026-01-09|title=Brahim Díaz Sets Untouchable Goal Record at AFCON 2025|website=beIN Sports|date=9 January 2026|access-date=9 January 2026}}</ref> At the [[2026 FIFA World Cup]], Brahim recorded four [[Assist (association football)|assists]] to help Morocco reach the quarter-finals, becoming Africa's all-time [[FIFA World Cup|World Cup]] assist leader in the process.<ref>{{cite web|url=https://www.legit.ng/sports/football/1717653-brahim-diaz-set-record-fifa-world-cup-moroccos-win-canada-16/|title=Brahim Diaz Set New Record at FIFA World Cup After Morocco's Win Against Canada at Round of 16|first=Dare|last=Kuti|date=4 July 2026|website=Legit.ng|access-date=12 July 2026}}</ref>
 
 ==Early and personal life==
 Brahim was born in Málaga, Spain to a [[Riffians|Moroccan-Riffian]] father and a Spanish mother.<ref>{{citation |title=El padre cazatalentos del 'merengue' Brahim Díaz|date=21 January 2019 |url=https://www.elmundo.es/cronica/2019/01/21/5c38f99721efa0296a8b4701.html |access-date=16 October 2025 }}</ref><ref>{{Cite web |date=2024-03-10 |title=حصري: تفاصيل تسجيل ابراهيم دياز بمحكمة الناظور للحصول على الجنسية المغربية - زنقة 20 رياضة |url=https://sport.rue20.com/%d8%ad%d8%b5%d8%b1%d9%8a-%d8%aa%d9%81%d8%a7%d8%b5%d9%8a%d9%84-%d8%aa%d8%b3%d8%ac%d9%8a%d9%84-%d8%a7%d8%a8%d8%b1%d8%a7%d9%87%d9%8a%d9%85-%d8%af%d9%8a%d8%a7%d8%b2-%d8%a8%d9%85%d8%ad%d9%83%d9%85%d8%a9.html |access-date=2026-01-04}}</ref> He grew up in [[Málaga]], but moved to [[Manchester]] at age 16 after signing with [[Manchester City F.C. EDS and Academy|Manchester City's youth academy]].<ref>{{cite web |title=Abdelkader l'hispano marocain |date=14 December 2017 |url=https://www.africatopsports.com/2017/12/14/abdelkader-diaz-lhispano-marocain-prefere-roja-aux-lions-de-latlas/ |access-date=23 July 2020 |archive-url=https://web.archive.org/web/20200723135112/https://www.africatopsports.com/2017/12/14/abdelkader-diaz-lhispano-marocain-prefere-roja-aux-lions-de-latlas/ |website=Web.arhive.org|archive-date=23 July 2020 |url-status=live}}</ref>
 
-On 2 August 2026, Brahim married his long-time partner, Luz Méndez.<ref>{{cite web |last=Yani |first=Oleksii |url=https://tribuna.com/amp/en/blogs/brahim-diaz-marries-longtime-partner-luz-mendez-real-madrid/ |title=Brahim Diaz marries long-time partner Luz Mendez - Real Madrid star shares wedding photos |publisher=Tribuna.com |date=2 August 2026 }}</ref>
+On 2 August 2026, Brahim married his long-time partner, Luz Méndez.<ref>{{cite web |last=Yani |first=Oleksii |url=https://tribuna.com/amp/en/blogs/brahim-diaz-marries-longtime-partner-luz-mendez-real-madrid/ |title=Brahim Diaz marries long-time partner Luz Mendez - Real Madrid star shares wedding photos |publisher=Tribuna.com |date=2 August 2026 }}</ref><ref>{{Cite web |title=Instagram |url=https://www.instagram.com/share/IqeZyKua6 |access-date=2026-11-28 |website=www.instagram.com}}</ref>
 
 ==Club career==
 ===Manchester City===
@@ -104,6 +106,8 @@ A month later, on 13 February, in the [[2023–24 UEFA Champions League knockout
 
 On 11 May 2024, Brahim scored a brace in a 4–0 victory over [[Granada CF|Granada]].<ref>{{Cite web |date=11 May 2024 |title=Granada vs Real Madrid: Spanish La Liga |url=https://www.bbc.com/sport/football/live/c3g8y7jrp19t |access-date=12 May 2024 |website=BBC Sport |language=en-GB}}</ref> A month later, he won the Champions League with his club following a 2–0 victory over [[Borussia Dortmund]] in the [[2024 UEFA Champions League final|final]], becoming the third Moroccan to achieve this feat after [[Achraf Hakimi]] and [[Hakim Ziyech]].<ref>{{cite web |url=https://africanfootball.com/news/816409/Diaz-becomes-third-Moroccan-to-win-Champions-League |title=Diaz becomes third Moroccan to win Champions League |publisher=African Football |date=2 June 2024 }}</ref>
 
+In November 2026, he signed a new contract, until 2031.<ref>{{cite press release|title=Official Announcement: Brahim's contract renewal|url=https://www.realmadrid.com/en-US/news/club/announcements/comunicado-oficial-renovacion-de-brahim-27-11-2026|publisher=Real Madrid CF|date=27 November 2026|access-date=27 November 2026}}</ref>
+
 ==International career==
 ===Spain===
 Brahim was a youth international for Spain, and made his first appearances at age 16, where he received praise for his performances for Spain U17 in the [[2016 UEFA European Under-17 Championship]].<ref name="MCOP" /> Due to the isolation of some national team players following the positive [[COVID-19]] test of [[Sergio Busquets]], Spain's under-21 squad were called up for the international friendly match against [[Lithuania national football team|Lithuania]] on 8 June 2021.<ref>{{cite news |url=https://sefutbol.com/oficial-lista-convocados-encuentro-lituania |title=Oficial {{!}} Lista de convocados para el encuentro ante Lituania |trans-title=Official {{!}} Squad list for the match against Lithuania |publisher=[[Royal Spanish Football Federation]] |date=6 June 2021 |access-date=7 June 2021 |language=es |archive-date=8 October 2021 |archive-url=https://web.archive.org/web/20211008070336/https://sefutbol.com/oficial-lista-convocados-encuentro-lituania |url-status=dead }}</ref> He made his senior debut and only cap for the team in the match and scored the second goal in a 4–0 victory.<ref>{{cite web|url=https://www.marca.com/en/football/international-football/espana-vs-lituania/cronica/2021/06/08/60bfd85222601dc65d8b458f.html|title=Spain youngsters impress in Lithuania rout|newspaper=Marca|location=Spain|date=8 June 2021|access-date=8 June 2021|archive-date=10 June 2021|archive-url=https://web.archive.org/web/20210610015358/https://www.marca.com/en/football/international-football/espana-vs-lituania/cronica/2021/06/08/60bfd85222601dc65d8b458f.html|url-status=live}}</ref>
@@ -116,7 +120,7 @@ On 10 March 2024, ''Marca'' reported that Brahim had officially informed the [[R
 
 In October 2025, Brahim's Morocco broke the [[List of world association football records|world record for the longest winning streak in international football]], surpassing [[Spain national football team|Spain]]'s previous mark of 15 consecutive victories. With a 1–0 win over [[Congo national football team|Congo]] in [[Rabat]], they extended their unbeaten run to 16.<ref>{{Cite web |last=Gleeson |first=Mark |date=14 October 2025 |title=Morocco beat Congo to surpass Spain's wins record |url=https://www.reuters.com/sports/soccer/morocco-beat-congo-surpass-spains-wins-record-2025-10-14/ |access-date=15 October 2025 |website=Reuters}}</ref> Their winning streak ultimately reached 19 consecutive wins before coming to an end during the 2025 AFCON with a 1–1 draw against [[Mali national football team|Mali]] in the second group stage match.<ref>{{Cite web |date=2025-12-27 |title=Morocco's historic winning streak snapped by Mali |url=https://global.espn.com/football/story/_/id/47422160/morocco-historic-winning-streak-snapped-mali |access-date=2025-12-31 |website=ESPN.com |language=en}}</ref>
 
-Brahim was named in the Morocco squad for the [[2025 Africa Cup of Nations]] on home soil, where he scored the tournament's opening goal in a 2–0 victory over [[Comoros national football team|Comoros]], earning the Man of the Match award. He scored in the subsequent group matches against Mali and [[Zambia national football team|Zambia]] becoming the first Moroccan to score in every group stage match since [[Ahmed Faras]] in [[1976 African Cup of Nations|1976]].<ref>{{Cite web |title=Brahim Díaz stellt historische Bestmarke auf – und gibt Real Madrid wichtige Zusage |url=https://www.fussballeuropa.com/news/brahim-diaz-stellt-historische-bestmarke-auf-und-gibt-real-madrid-wichtige-zusage-2025-12 |access-date=2025-12-30 |website=Fussball Europa |language=de}}</ref> On 4 January 2026, he scored the only goal against [[Tanzania national football team|Tanzania]] in the round of 16, becoming the first Moroccan player ever to score four goals in four consecutive AFCON matches, and was named Man of the Match.<ref>{{Cite web|last=Miller|first=Ben|url=https://www.bbc.co.uk/sport/football/live/cj6w2767d46t|title=Afcon 2025: Morocco 1-0 Tanzania - Brahim Diaz fires hosts into last eight|date=4 January 2026|website=BBC Sport|access-date=6 January 2026}}</ref><ref>{{cite web |url=https://www.beinsports.com/en-us/soccer/africa-cup-of-nations/articles/brahim-d%C3%ADaz-makes-afcon-history-as-morocco-edge-past-tanzania-2026-01-04 |title=Brahim Díaz Makes AFCON History as Morocco Edge Past Tanzania |publisher=beIN SPORTS |date=4 January 2026 }}</ref> On 18 January, he missed a [[panenka penalty]] in the last minute of stoppage time in the [[2025 Africa Cup of Nations final|AFCON final]] against [[Senegal national football team|Senegal]], after a 15-minute protest by the Senegalese team against the referee's decision in which the team left the field. The match ended in a 1–0 defeat after extra time.<ref>{{cite web |url=https://www.nytimes.com/athletic/live-blogs/senegal-vs-morocco-afcon-2025-final-score-result/DQtU75DqxAoW/ |title=Senegal beat Morocco thanks to Gueye strike in extraordinary AFCON 2025 final: Live updates and reaction |work=The New York Times |date=19 January 2026 }}</ref> However, he concluded the tournament as top scorer with five goals in total.<ref>{{cite web |url=https://www.cafonline.com/afcon2025/news/brahim-diaz-wins-totalenergies-caf-afcon-2025-puma-golden-boot/ |title=Brahim Díaz wins TotalEnergies CAF AFCON 2025 Puma Golden Boot |publisher=CAF Online |date=18 January 2026 }}</ref> [[Confederation of African Football|CAF]] later overturned the on-field result due to Senegal's forfeit. On 17 March, the CAF Appeal Board ruled that Senegal had forfeited the final through their temporary walk-off (deemed a breach of regulations, including Article 84 of the AFCON rules), awarding Morocco a 3–0 victory on default and declaring the Atlas Lions the official champions of the 2025 Africa Cup of Nations.<ref name="AFCON"/>
+Brahim was named in the Morocco squad for the [[2025 Africa Cup of Nations]] on home soil, where he scored the tournament's opening goal in a 2–0 victory over [[Comoros national football team|Comoros]], earning the Man of the Match award. He scored in the subsequent group matches against Mali and [[Zambia national football team|Zambia]] becoming the first Moroccan to score in every group stage match since [[Ahmed Faras]] in [[1976 African Cup of Nations|1976]].<ref>{{Cite web |title=Brahim Díaz stellt historische Bestmarke auf – und gibt Real Madrid wichtige Zusage |url=https://www.fussballeuropa.com/news/brahim-diaz-stellt-historische-bestmarke-auf-und-gibt-real-madrid-wichtige-zusage-2025-12 |access-date=2025-12-30 |website=Fussball Europa |language=de}}</ref> On 4 January 2026, he scored the only goal against [[Tanzania national football team|Tanzania]] in the round of 16, becoming the first Moroccan player ever to score four goals in four consecutive AFCON matches, and was named Man of the Match.<ref>{{Cite web|last=Miller|first=Ben|url=https://www.bbc.co.uk/sport/football/live/cj6w2767d46t|title=Afcon 2025: Morocco 1-0 Tanzania - Brahim Diaz fires hosts into last eight|date=4 January 2026|website=BBC Sport|access-date=6 January 2026}}</ref><ref>{{cite web |url=https://www.beinsports.com/en-us/soccer/africa-cup-of-nations/articles/brahim-d%C3%ADaz-makes-afcon-history-as-morocco-edge-past-tanzania-2026-01-04 |title=Brahim Díaz Makes AFCON History as Morocco Edge Past Tanzania |publisher=beIN SPORTS |date=4 January 2026 }}</ref> On 18 January, he missed a [[panenka penalty]] in the last minute of stoppage time in the [[2025 Africa Cup of Nations final|AFCON final]] against [[Senegal national football team|Senegal]], after a 15-minute protest by the Senegalese team against the referee's decision in which the team left the field. The match ended in a 1–0 defeat after extra time.<ref>{{cite web |url=https://www.nytimes.com/athletic/live-blogs/senegal-vs-morocco-afcon-2025-final-score-result/DQtU75DqxAoW/ |title=Senegal beat Morocco thanks to Gueye strike in extraordinary AFCON 2025 final: Live updates and reaction |work=The New York Times |date=19 January 2026 }}</ref> However, he concluded the tournament as top scorer with five goals in total.<ref>{{cite web |url=https://www.cafonline.com/afcon2025/news/brahim-diaz-wins-totalenergies-caf-afcon-2025-puma-golden-boot/ |title=Brahim Díaz wins TotalEnergies CAF AFCON 2025 Puma Golden Boot |publisher=CAF Online |date=18 January 2026 }}</ref> 
 
 On 26 May 2026, Brahim was selected in the 26-man squad for the [[2026 FIFA World Cup]].<ref>{{cite news|url=https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/morocco-squad-announcement-mohamed-ouahbi|title=Morocco squad brimming with Qatar 2022 heroes|date=26 May 2026|access-date=13 June 2026|language=en}}</ref> On 4 July, Brahim provided two assists as Morocco defeated [[Canada men's national soccer team|Canada]] 3–0 in the Round of 16 to progress to the quarter-finals, becoming the first African player to register four assists in a single FIFA World Cup while also setting the all-time record for assists by an African player in the competition.<ref>{{cite news |url=https://foot-africa.com/en/news/brahim-diaz-new-king-of-african-assist-providers-at-the-world-cup-1269160/ |title=Brahim Diaz, new king of African assist providers at the World Cup |work=Foot Africa |date=5 July 2026 |access-date=7 July 2026 |language=en}}</ref>
 
@@ -126,7 +130,7 @@ Brahim is an ambidextrous and technically gifted [[attacking midfielder]], known
 
 ==Career statistics==
 ===Club===
-{{updated|match played 7 November 2026}}<ref name=Soccerway>{{cite web |url=https://www.soccerway.com/player/diaz-brahim/nm2Qvnyk/ |title=Brahim Díaz: Summary |website=Soccerway |publisher=Perform Group |access-date=9 January 2019 |archive-date=3 June 2022 |archive-url=https://web.archive.org/web/20220603220820/https://int.soccerway.com/players/brahim-diaz/426785/ |url-status=live }}</ref>
+{{updated|match played 28 November 2026}}<ref name=Soccerway>{{cite web |url=https://www.soccerway.com/player/diaz-brahim/nm2Qvnyk/ |title=Brahim Díaz: Summary |website=Soccerway |publisher=Perform Group |access-date=9 January 2019 |archive-date=3 June 2022 |archive-url=https://web.archive.org/web/20220603220820/https://int.soccerway.com/players/brahim-diaz/426785/ |url-status=live }}</ref>
 
 {| class=wikitable style=text-align:center
 |+ Appearances and goals by club, season and competition
@@ -180,10 +184,10 @@ Brahim is an ambidextrous and technically gifted [[attacking midfielder]], known
 |-
 |[[2026–27 Real Madrid CF season|2026–27]]
 |La Liga
-|6||0||0||0||colspan=2|—||3{{efn|name=UCL}}||0||0||0||9||0
+|7||0||0||0||colspan=2|—||4{{efn|name=UCL}}||0||0||0||11||0
 |-
 !colspan=2|Total
-!113||14||13||2||colspan=2|—||36||5||10||1||172||22
+!114||14||13||2||colspan=2|—||37||5||10||1||174||22
 |-
 |rowspan=4|[[AC Milan]] (loan)
 |[[2020–21 AC Milan season|2020–21]]
@@ -202,12 +206,12 @@ Brahim is an ambidextrous and technically gifted [[attacking midfielder]], known
 !91||13||7||0||colspan=2|—||25||5||1||0||124||18
 |-
 !colspan=3|Career total
-!209||27||21||2||5||2||64||10||12||1||311||42
+!210||27||21||2||5||2||65||10||12||1||313||42
 |}
 {{notelist}}
 
 ===International===
-{{updated|match played 4 October 2026}}<ref name=NFT>{{NFT player|access-date=8 June 2021}}</ref>
+{{updated|match played 17 November 2026}}<ref name=NFT>{{NFT player|access-date=8 June 2021}}</ref>
 
 {| class="wikitable" style="text-align:center"
 |+ Appearances and goals by national team and year
@@ -223,11 +227,11 @@ Brahim is an ambidextrous and technically gifted [[attacking midfielder]], known
 |-
 |2025||10||4
 |-
-|2026||16||4
+|2026||18||4
 |-
-!Total!!34!!15
+!Total!!36!!15
 |-
-!colspan=2|Career total!!35!!16
+!colspan=2|Career total!!37!!16
 |}
 
 {{updated|match played 29 September 2026}}
@@ -298,33 +302,32 @@ Brahim is an ambidextrous and technically gifted [[attacking midfielder]], known
 *[[FA Community Shield]]: [[2018 FA Community Shield|2018]]<ref name=shield/>
 
 '''Real Madrid'''
-*[[La Liga]]: [[2019–20 La Liga|2019–20]],<ref>{{cite news|url=https://www.laliga.com/en-GB/news/real-madrid-win-2019-20-laliga-santander|title=Real Madrid win 2019/20 LaLiga Santander|date=16 July 2020|publisher=LaLiga|access-date=17 July 2020|archive-date=17 July 2020|archive-url=https://web.archive.org/web/20200717010848/https://www.laliga.com/en-GB/news/real-madrid-win-2019-20-laliga-santander|url-status=live}}</ref> [[2023–24 La Liga|2023–24]]<ref>{{cite news|url=https://www.bbc.com/sport/football/articles/c0x05j54l8wo|title=Real Madrid crowned champions after Barca's defeat at Girona|website=BBC Sport|date=4 May 2024|access-date=4 May 2024}}</ref>
-*[[Supercopa de España]]: [[2024 Supercopa de España|2024]]<ref>{{Cite web |date=14 January 2024 |title=Real Madrid win back their Super Cup crown (4–1) |url=https://rfef.es/en/noticias/match-report-real-madrid-win-back-their-super-cup-crown-4-1 |access-date=15 January 2024 |website=[[Real Federación Española de Fútbol]] |language=en}}</ref>
+*[[La Liga]]: [[2019–20 La Liga|2019–20]],<ref>{{cite news|url=https://www.laliga.com/en-GB/news/real-madrid-win-2019-20-laliga-santander|title=Real Madrid win 2019/20 LaLiga Santander|date=16 July 2020|publisher=La Liga|access-date=17 July 2020|archive-date=17 July 2020|archive-url=https://web.archive.org/web/20200717010848/https://www.laliga.com/en-GB/news/real-madrid-win-2019-20-laliga-santander|url-status=live}}</ref> [[2023–24 La Liga|2023–24]]<ref>{{cite news|url=https://www.bbc.com/sport/football/articles/c0x05j54l8wo|title=Real Madrid crowned champions after Barca's defeat at Girona|work=BBC Sport|date=4 May 2024|access-date=4 May 2024}}</ref>
+*[[Supercopa de España]]: [[2024 Supercopa de España|2024]]<ref>{{cite news |date=14 January 2024 |title=Real Madrid win back their Super Cup crown (4–1) |url=https://rfef.es/en/noticias/match-report-real-madrid-win-back-their-super-cup-crown-4-1 |access-date=15 January 2024 |publisher=Real Federación Española de Fútbol}}</ref>
 *[[UEFA Champions League]]: [[2023–24 UEFA Champions League|2023–24]]<ref>{{cite news|url=https://www.espn.co.uk/football/story/_/id/40257014/champions-league-real-madrid-beat-dortmund-15th-title|title=Champions League: Real Madrid beat Dortmund for 15th title|publisher=ESPN|date=1 June 2024|access-date=1 June 2024}}</ref>
 *[[UEFA Super Cup]]: [[2024 UEFA Super Cup|2024]]<ref>{{cite web|url=https://www.bbc.com/sport/football/live/c77ljv4e5z5t|title=Real Madrid 2–0 Atalanta|work=BBC Sport|first=Steven|last=Sutcliffe|date=14 August 2024|access-date=15 August 2024}}</ref>
 *[[FIFA Intercontinental Cup]]: [[2024 FIFA Intercontinental Cup|2024]]<ref name="2024 FIC">{{cite news |url=https://www.fifa.com/en/tournaments/mens/fifa-club-world-cup/articles/real-madrid-pachuca-report-final |title=Real Madrid beat Pachuca to win Intercontinental Cup |publisher=[[FIFA]] |date=18 December 2024 |access-date=18 December 2024}}</ref>
 
 '''AC Milan'''
-*[[Serie A]]: [[2021–22 Serie A|2021–22]]<ref>{{cite web |url=https://www.news18.com/news/football/ac-milan-secure-1st-serie-a-title-in-11-years-5225965.html |title=Milan Secure 1st Serie A Title in 11 Years |website=news18.com |date=23 May 2022 |access-date=23 May 2022 |archive-date=6 November 2022 |archive-url=https://web.archive.org/web/20221106145606/https://www.news18.com/news/football/ac-milan-secure-1st-serie-a-title-in-11-years-5225965.html |url-status=live}}</ref>
+*[[Serie A]]: [[2021–22 Serie A|2021–22]]<ref>{{cite news |url=https://www.news18.com/news/football/ac-milan-secure-1st-serie-a-title-in-11-years-5225965.html |title=Milan Secure 1st Serie A Title in 11 Years |website=News18 |date=23 May 2022 |access-date=23 May 2022 |archive-date=6 November 2022 |archive-url=https://web.archive.org/web/20221106145606/https://www.news18.com/news/football/ac-milan-secure-1st-serie-a-title-in-11-years-5225965.html |url-status=live}}</ref>
 
 '''Spain U17'''
-*[[UEFA European Under-17 Championship]] runner-up: [[2016 UEFA European Under-17 Championship|2016]]<ref>{{Cite web|url=https://www.uefa.com/under17/match/2019912--portugal-vs-spain/|title=Portugal-Spain|publisher=UEFA|access-date=22 July 2019|archive-date=21 July 2020|archive-url=https://web.archive.org/web/20200721161143/https://www.uefa.com/under17/match/2019912--portugal-vs-spain/lineups/?iv=true|url-status=live}}</ref>
+*[[UEFA European Under-17 Championship]] runner-up: [[2016 UEFA European Under-17 Championship|2016]]<ref>{{cite web|url=https://www.uefa.com/under17/match/2019912--portugal-vs-spain/|title=Portugal-Spain|publisher=UEFA|access-date=22 July 2019|archive-date=21 July 2020|archive-url=https://web.archive.org/web/20200721161143/https://www.uefa.com/under17/match/2019912--portugal-vs-spain/lineups/?iv=true|url-status=live}}</ref>
 
 '''Morocco'''
-*[[Africa Cup of Nations]]: [[2025 Africa Cup of Nations|2025]]<ref name="AFCON">{{cite news |last=Bosher |first=Luke |last2=Joseph |first2=Sam |last3=Harris |first3=Jay |date=2026-03-18 |title=Morocco crowned AFCON winners 57 days after final as Senegal's victory declared void |url=https://www.nytimes.com/athletic/7126755/2026/03/17/afcon-morocco-senegal-final-overturned/ |access-date=2026-03-18 |work=The New York Times |language=en-US |issn=0362-4331}}</ref>
+*[[Africa Cup of Nations]] runner-up: [[2025 Africa Cup of Nations|2025]]<ref name="AFCON">{{cite news |title=Senegal restored as Africa Cup of Nations champions after court ruling |url=https://www.theguardian.com/football/2026/nov/24/afcon-verdict-senegal-morocco-africa-cup-of-nations-champions-court-ruling-cas |access-date=24 November 2026 |publisher=The Guardian |date=24 November 2026}}</ref>
 
 '''Individual''' 
 *[[Serie A Goal of the Month]]: October [[2022–23 Serie A#Monthly awards|2022]]<ref>{{cite news|url=https://www.legaseriea.it/en/media/serie-a/the-goal-of-the-month-by-crypto-com-12o9if3j982001|title=The Goal of the Month by Crypto.com|publisher=Serie A|access-date=3 November 2022|date=3 November 2022|archive-date=3 November 2022|archive-url=https://web.archive.org/web/20221103162504/https://www.legaseriea.it/en/media/serie-a/the-goal-of-the-month-by-crypto-com-12o9if3j982001|url-status=live}}</ref>
-*[[2025 Africa Cup of Nations qualification|Africa Cup of Nations qualifiers]] Top scorer: [[2025 Africa Cup of Nations qualification#Goalscorers|2025]]<ref>{{cite web | url=https://www.barlamantoday.com/2024/11/20/brahim-diaz-leading-scorer-in-afcon-qualifiers/ | title=Brahim Diaz Leading Scorer in AFCON Qualifiers | date=20 November 2024 }}</ref>
-*[[Africa Cup of Nations]] Group Stage Best XI: 2025<ref>{{cite news |title=AFCON 2025: The Best XI of the Group Stage – Featuring Baleba, Mahrez, Mané, and More |url=https://www.cafonline.com/afcon2025/news/afcon-2025-the-best-xi-of-the-group-stage-featuring-baleba-mahrez-mane-and-more/ |access-date=4 January 2026 |publisher=Confederation of African Football}}</ref>
+*Africa Cup of Nations qualification top scorer: [[2025 Africa Cup of Nations qualification#Goalscorers|2025]]<ref>{{cite web | url=https://www.barlamantoday.com/2024/11/20/brahim-diaz-leading-scorer-in-afcon-qualifiers/ | title=Brahim Diaz Leading Scorer in AFCON Qualifiers | date=20 November 2024 |website=Barlaman Today}}</ref>
+*[[Africa Cup of Nations]] group stage Best XI: 2025<ref>{{cite news |title=AFCON 2025: The Best XI of the Group Stage – Featuring Baleba, Mahrez, Mané, and More |url=https://www.cafonline.com/afcon2025/news/afcon-2025-the-best-xi-of-the-group-stage-featuring-baleba-mahrez-mane-and-more/ |access-date=4 January 2026 |publisher=Confederation of African Football}}</ref>
 *[[Africa Cup of Nations awards#Top Goalscorer|Africa Cup of Nations Golden Boot]]: [[2025 Africa Cup of Nations#Awards|2025]]
 *[[Africa Cup of Nations awards#Team of the Tournament|Africa Cup of Nations Team of the Tournament]]: [[2025 Africa Cup of Nations#Best XI|2025]]<ref>{{cite news |date=21 January 2026 |title=Senegal and Morocco dominate the TotalEnergies CAF AFCON Morocco 2025 Best XI |url=https://www.cafonline.com/afcon2025/news/senegal-and-morocco-dominate-the-totalenergies-caf-afcon-morocco-2025-best-xi/ |access-date=21 January 2026 |publisher=Confederation of African Football}}</ref>
 
 '''Records'''
-*First Moroccan to score four goals in four consecutive matches in an Africa Cup of Nations<ref>{{cite web |date=4 January 2026 |title=Brahim Diaz shines as Morocco reaches AFCON quarterfinals |url=https://www.france24.com/en/sport/20260104-brahim-diaz-shines-as-morocco-reaches-afcon-quarterfinals |access-date=4 January 2026 |publisher=France 24}}</ref>
-*First Moroccan to score five goals in five consecutive matches in an Africa Cup of Nations<ref>{{cite news |last=Scott |first=Andy |title=Diaz Scores Again As Hosts Morocco Beat Cameroon To Reach AFCON Semis |url=https://www.barrons.com/news/diaz-scores-again-as-hosts-morocco-beat-cameroon-to-reach-afcon-semis-2fc25be0 |date=9 January 2026 |access-date=9 January 2026 |website=Barrons}}</ref>
-*African Player with the most Assists at a single FIFA World Cup: 4<ref>{{Cite news |date=2026-07-05 |title=FIFA World Cup: Brahim Diaz makes history with assists record as Morocco dismantle Canada to book quarter-final spot |url=https://timesofindia.indiatimes.com/sports/football/fifa-world-cup/fifa-worldcup-brahim-diaz-makes-history-with-assists-record-as-morocco-dismantle-canada-to-book-quarter-final-spot/articleshow/132187047.cms |access-date=2026-07-05 |work=The Times of India |issn=0971-8257}}</ref>
-*African Player with the most Assists in the FIFA World Cup: 4<ref>{{Cite web |date=2026-07-04 |title=Brahim Díaz breaks African World Cup assist record as Morocco crush Canada - Ghana Latest Football News, Live Scores, Results - GHANAsoccernet |url=https://ghanasoccernet.com/brahim-diaz-breaks-african-world-cup-assist-record-as-morocco-crush-canada |access-date=2026-07-05 |website=ghanasoccernet.com |language=en}}</ref>
+*First Moroccan to score in four and five consecutive matches at the Africa Cup of Nations<ref>{{cite web |date=4 January 2026 |title=Brahim Diaz shines as Morocco reaches AFCON quarterfinals |url=https://www.france24.com/en/sport/20260104-brahim-diaz-shines-as-morocco-reaches-afcon-quarterfinals |access-date=4 January 2026 |publisher=France 24}}</ref><ref>{{cite news |last=Scott |first=Andy |title=Diaz Scores Again As Hosts Morocco Beat Cameroon To Reach AFCON Semis |url=https://www.barrons.com/news/diaz-scores-again-as-hosts-morocco-beat-cameroon-to-reach-afcon-semis-2fc25be0 |date=9 January 2026 |access-date=9 January 2026 |website=Barrons}}</ref>
+*Most assists by an African player at a single FIFA World Cup: 4 in [[2026 FIFA World Cup|2026]]<ref>{{cite news |date=5 July 2026 |title=FIFA World Cup: Brahim Diaz makes history with assists record as Morocco dismantle Canada to book quarter-final spot |url=https://timesofindia.indiatimes.com/sports/football/fifa-world-cup/fifa-worldcup-brahim-diaz-makes-history-with-assists-record-as-morocco-dismantle-canada-to-book-quarter-final-spot/articleshow/132187047.cms |access-date=5 July 2026 |publisher=The Times of India |issn=0971-8257}}</ref>
+*Most assists by an African player at the FIFA World Cup: 4<ref>{{cite web |date=4 July 2026 |title=Brahim Díaz breaks African World Cup assist record as Morocco crush Canada |url=https://ghanasoccernet.com/brahim-diaz-breaks-african-world-cup-assist-record-as-morocco-crush-canada |access-date=5 July 2026 |website=GhanaSoccernet}}</ref>
 
 ==References==
 
@@ -387,7 +390,6 @@ Brahim is an ambidextrous and technically gifted [[attacking midfielder]], known
 [[Category:UEFA Champions League–winning players]]
 [[Category:2025 Africa Cup of Nations players]]
 [[Category:2026 FIFA World Cup players]]
-[[Category:Africa Cup of Nations–winning players]]
 [[Category:Spanish expatriate men's footballers]]
 [[Category:Moroccan expatriate men's footballers]]
 [[Category:Expatriate men's footballers in England]]

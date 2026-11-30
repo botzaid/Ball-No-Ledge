@@ -1,27 +1,27 @@
-<!-- 2007–08 Real Madrid CF season | revision 2026-08-07T13:40:43Z -->
+<!-- 2007–08 Real Madrid CF season | revision 2026-11-27T06:12:23Z -->
 {{Short description|107th season in existence of Real Madrid CF}}
 {{Infobox football club season
   |club               = [[Real Madrid CF|Real Madrid]]
   |season             = 2007–08
   |manager            = [[Bernd Schuster]]
-  |mgrtitle           = Head coach
+  |manager_title      = Head coach
   |chairman           = [[Ramón Calderón]]
-  |chrtitle           = President
+  |chairman_title     = President
   |stadium            = [[Santiago Bernabéu Stadium|Santiago Bernabéu]]
   |league             = [[La Liga]]
-  |league result      = '''[[2007–08 La Liga|1st]]'''
+  |league_result      = '''[[2007–08 La Liga|1st]]'''
   |cup2               = [[Supercopa de España]]
-  |cup2 result        = [[2007 Supercopa de España|Runners-up]]
+  |cup2_result        = [[2007 Supercopa de España|Runners-up]]
   |cup1               = [[Copa del Rey]]
-  |cup1 result        = [[2007–08 Copa del Rey#Final phase|Round of 16]]
+  |cup1_result        = [[2007–08 Copa del Rey#Final phase|Round of 16]]
   |cup3               = [[UEFA Champions League]]
-  |cup3 result        = [[2007–08 UEFA Champions League knockout stage#Round of 16|Round of 16]]
-  |league topscorer   = <br />[[Raúl (footballer)|Raúl]] (18)
-  |season topscorer   = <br />Raúl (23)
-  |highest attendance = 80,300 vs [[Atlético Madrid]]<br>(25 August 2007)
-  |lowest attendance  = 69,600 vs [[Getafe CF|Getafe]]<br>(24 February 2008)
-  | largest win       = {{nowrap|Real Madrid 5–0 [[Villareal C.F.|Villarreal]]}}
-  | largest loss      = {{nowrap|Real Madrid 3–5 [[Sevilla F.C.|Sevilla]]}}
+  |cup3_result        = [[2007–08 UEFA Champions League knockout stage#Round of 16|Round of 16]]
+  |league_top_scorer  = <br />[[Raúl (footballer)|Raúl]] (18)
+  |season_top_scorer  = <br />Raúl (23)
+  |highest_attendance = 80,300 vs [[Atlético Madrid]]<br>(25 August 2007)
+  |lowest_attendance  = 69,600 vs [[Getafe CF|Getafe]]<br>(24 February 2008)
+  | biggest_win       = {{nowrap|Real Madrid 5–0 [[Villareal C.F.|Villarreal]]}}
+  | biggest_defeat    = {{nowrap|Real Madrid 3–5 [[Sevilla F.C.|Sevilla]]}}
   |pattern_la1        = _rmcf0708h
   |pattern_b1         = _rmcf0708h
   |pattern_ra1        = _rmcf0708h
@@ -52,8 +52,8 @@
   |rightarm3          = 151515
   |shorts3            = 404040
   |socks3             = 404040
-  |prevseason         = [[2006–07 Real Madrid CF season|2006–07]]
-  |nextseason         = [[2008–09 Real Madrid CF season|2008–09]]
+  |prev_season        = [[2006–07 Real Madrid CF season|2006–07]]
+  |next_season        = [[2008–09 Real Madrid CF season|2008–09]]
 }}
 
 The '''2007–08 season''' was '''[[Real Madrid CF|Real Madrid Club de Fútbol]]''''s 77th season in [[La Liga]]. This article lists all matches that the club played in the 2007–08 season, and also shows statistics of the club's players. [[bwin|Bwin.com]] became the new kit sponsor.

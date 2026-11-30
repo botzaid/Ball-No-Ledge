@@ -1,4 +1,4 @@
-<!-- 2012–13 Real Madrid CF season | revision 2026-11-08T23:03:13Z -->
+<!-- 2012–13 Real Madrid CF season | revision 2026-11-27T12:04:34Z -->
 {{Short description|109th season in existence of Real Madrid CF}}
 {{Use dmy dates|date=June 2021}}
 {{Infobox football club season
@@ -9,24 +9,24 @@
 | image_size = 270px
 | manager = [[José Mourinho]]
 | chairman = [[Florentino Pérez]]
-| mgrtitle = Head coach
-| chrtitle = President
+| manager_title = Head coach
+| chairman_title = President
 | stadium = [[Santiago Bernabéu Stadium|Santiago Bernabéu]]
 | league = [[La Liga]]
-| league result = [[2012–13 La Liga|2nd]]
+| league_result = [[2012–13 La Liga|2nd]]
 | cup2 = [[Supercopa de España]] 
-| cup2 result = '''[[2012 Supercopa de España|Winners]]'''
+| cup2_result = '''[[2012 Supercopa de España|Winners]]'''
 | cup1 = [[Copa del Rey]]
-| cup1 result = [[2013 Copa del Rey Final|Runners-up]]
+| cup1_result = [[2013 Copa del Rey Final|Runners-up]]
 | cup3 = [[UEFA Champions League]]
-| cup3 result = [[2012–13 UEFA Champions League knockout phase#Semi-finals|Semi-finals]]
-| league topscorer = <br>[[Cristiano Ronaldo]] (34)
-| season topscorer = <br>Cristiano Ronaldo (55)
-| highest attendance = 83,500 {{Nowrap|(vs [[FC Barcelona|Barcelona]], 2 March 2013)}}
-| lowest attendance = 35,000 {{Nowrap|(vs [[CD Alcoyano|Alcoyano]], 27 November 2012)}}
-| average attendance = 74,678<ref>{{cite web |title=Spanish La Liga Stats: Team Attendance – 2012–13 |url=http://soccernet.espn.go.com/stats/attendance/_/league/esp.1/spanish-la-liga?cc=5901 |archive-url=https://archive.today/20130103021709/http://soccernet.espn.go.com/stats/attendance/_/league/esp.1/spanish-la-liga?cc=5901 |url-status=dead |archive-date=3 January 2013 |publisher=[[ESPN]] |access-date=19 August 2012 }}</ref>
-| largest win = {{nowrap|[[RCD Mallorca|Mallorca]] 0–5 Real Madrid}}
-| largest loss = {{nowrap|[[Borussia Dortmund|Dortmund]] 4–1 Real Madrid}}
+| cup3_result = [[2012–13 UEFA Champions League knockout phase#Semi-finals|Semi-finals]]
+| league_top_scorer = <br>[[Cristiano Ronaldo]] (34)
+| season_top_scorer = <br>Cristiano Ronaldo (55)
+| highest_attendance = 83,500 {{Nowrap|(vs [[FC Barcelona|Barcelona]], 2 March 2013)}}
+| lowest_attendance = 35,000 {{Nowrap|(vs [[CD Alcoyano|Alcoyano]], 27 November 2012)}}
+| average_attendance = 74,678<ref>{{cite web |title=Spanish La Liga Stats: Team Attendance – 2012–13 |url=http://soccernet.espn.go.com/stats/attendance/_/league/esp.1/spanish-la-liga?cc=5901 |archive-url=https://archive.today/20130103021709/http://soccernet.espn.go.com/stats/attendance/_/league/esp.1/spanish-la-liga?cc=5901 |url-status=dead |archive-date=3 January 2013 |publisher=[[ESPN]] |access-date=19 August 2012 }}</ref>
+| biggest_win = {{nowrap|[[RCD Mallorca|Mallorca]] 0–5 Real Madrid}}
+| biggest_defeat = {{nowrap|[[Borussia Dortmund|Dortmund]] 4–1 Real Madrid}}
 | pattern_la1 = _rmcf1213h
 | pattern_b1 = _realmadrid1213h
 | pattern_ra1 = _rmcf1213h
@@ -57,8 +57,8 @@
 | rightarm3 = 006030
 | shorts3 = 006030
 | socks3 = 006030
-| prevseason = [[2011–12 Real Madrid CF season|2011–12]]
-| nextseason = [[2013–14 Real Madrid CF season|2013–14]]
+| prev_season = [[2011–12 Real Madrid CF season|2011–12]]
+| next_season = [[2013–14 Real Madrid CF season|2013–14]]
 }}
 The '''2012–13 season''' was the [[List of Real Madrid CF seasons|109th season]] in '''[[Real Madrid CF|Real Madrid Club de Fútbol]]''''s history and their 82nd consecutive season in [[La Liga]], the top division of [[Football in Spain|Spanish football]]. It covered a period from 1 July 2012 to 30 June 2013. Real Madrid began the season by winning the [[2012 Supercopa de España|Supercopa de España]], defeating [[FC Barcelona|Barcelona]] on [[Away goals rule|away goals]].
 

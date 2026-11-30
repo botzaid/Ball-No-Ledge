@@ -1,4 +1,4 @@
-<!-- 2021–22 Real Madrid CF season | revision 2026-11-10T00:53:45Z -->
+<!-- 2021–22 Real Madrid CF season | revision 2026-11-28T10:27:58Z -->
 {{Short description|118th season in existence of Real Madrid CF}}
 {{Infobox football club season
 |club               = [[Real Madrid CF|Real Madrid]]
@@ -7,26 +7,26 @@
 |image_size         = 280px
 |alt                = 
 |caption            = Real Madrid players celebrating the [[Double (association football)#European double|double]] on 29 May 2022, the day after their [[2022 UEFA Champions League Final|Champions League victory]]<ref>{{cite web|url=https://www.espn.com/soccer/blog-the-toe-poke/story/4677283/real-madrid-parade-champions-league-and-laliga-trophies-liverpool-receive-heroes-welcome-after-double|title=Real Madrid parade Champions League and LaLiga trophies; Liverpool receive heroes welcome after double|author=Alex Kirkland|publisher=[[ESPN FC]]|date=30 May 2022|access-date=2 June 2022|archive-date=2 June 2022|archive-url=https://web.archive.org/web/20220602110229/https://www.espn.com/soccer/blog-the-toe-poke/story/4677283/real-madrid-parade-champions-league-and-laliga-trophies-liverpool-receive-heroes-welcome-after-double|url-status=live}}</ref>
-|chrtitle           = [[List of Real Madrid CF presidents|President]]
+|chairman_title     = [[List of Real Madrid CF presidents|President]]
 |chairman           = [[Florentino Pérez]]
-|mgrtitle           = Head coach
+|manager_title      = Head coach
 |manager            = [[Carlo Ancelotti]]
 |stadium            = {{nowrap|[[Santiago Bernabéu Stadium|Santiago Bernabéu]]}}
 |league             = [[La Liga]]
-|league result      = '''[[2021–22 La Liga|1st]]'''
+|league_result      = '''[[2021–22 La Liga|1st]]'''
 |cup1               = [[Copa del Rey]]
-|cup1 result        = [[2021–22 Copa del Rey#Quarter-finals|Quarter-finals]]
+|cup1_result        = [[2021–22 Copa del Rey#Quarter-finals|Quarter-finals]]
 |cup2               = [[Supercopa de España]]
-|cup2 result        = '''[[2022 Supercopa de España final|Winners]]'''
+|cup2_result        = '''[[2022 Supercopa de España final|Winners]]'''
 |cup3               = [[UEFA Champions League]]
-|cup3 result        = '''[[2022 UEFA Champions League final|Winners]]'''
-|league topscorer   = <br>[[Karim Benzema]] (27)
-|season topscorer   = <br>Karim Benzema (44)
-|highest attendance = {{nowrap|61,416 vs [[Manchester City F.C.|Manchester City]]}}
-|lowest attendance  = {{nowrap|19,874 vs [[RC Celta de Vigo|Celta Vigo]]}}
-|average attendance = {{formatnum:{{#expr: (19874 + 20113 + 23985 + 35619 + 43283 + 45281 + 33627 + 51024 + 38818 + 40617 + 39796 + 36665 + 42180 + 52410 + 60017 + 50740 + 58686 + 38421 + 52232) / 19 round 0}}}}{{refn|group=note|Due to the [[COVID-19 pandemic in Spain|COVID-19 pandemic]], attendance was capped at 40% in August<ref>{{cite web|url=https://www.elconfidencial.com/espana/2021-08-04/sanidad-vuelta-estadios-abonados-aforo_3216783/|publisher=El Confidencial|language=es|date=4 August 2021|title=Luz verde a la vuelta a los estadios: un 40% de aforo, pero las CCAA podrán reducirlo|access-date=25 December 2021|archive-date=20 April 2022|archive-url=https://web.archive.org/web/20220420024907/https://www.elconfidencial.com/espana/2021-08-04/sanidad-vuelta-estadios-abonados-aforo_3216783/|url-status=live}}</ref> and 60% in September;<ref>{{cite web|url=https://as.com/diarioas/2021/09/01/actualidad/1630495398_228041.html|publisher=Diario As|language=es|date=1 September 2021|title=Sanidad y las comunidades elevan los aforos en los estadios: porcentajes en LaLiga y ACB|access-date=25 December 2021|archive-date=9 April 2022|archive-url=https://web.archive.org/web/20220409152239/https://as.com/diarioas/2021/09/01/actualidad/1630495398_228041.html|url-status=live}}</ref> since October, full capacity was allowed.<ref>{{cite web|url=https://www.marca.com/futbol/2021/09/29/61540694e2704e2a0c8b4581.html|work=[[Marca (newspaper)|Marca]]|date=29 September 2021|language=es|title=Vuelve el público al 100% a los estadios de LaLiga y al 80% en la ACB|access-date=25 December 2021|archive-date=20 April 2022|archive-url=https://web.archive.org/web/20220420024857/https://www.marca.com/futbol/2021/09/29/61540694e2704e2a0c8b4581.html|url-status=live}}</ref> Additionally, Santiago Bernabéu's capacity was limited throughout the season due to renovation works.<ref>{{cite web|title=NFL games, concerts, basketball: New Bernabéu set to be potential Real Madrid goldmine|url=https://en.as.com/en/2021/11/04/videos/1636032958_836898.html|date=4 November 2021|access-date=4 November 2021|website=as.com|archive-date=5 April 2022|archive-url=https://web.archive.org/web/20220405061400/https://en.as.com/en/2021/11/04/videos/1636032958_836898.html|url-status=live}}</ref>}}
-|largest win        = {{nowrap|Real Madrid 6–0 [[Levante UD|Levante]]}}
-|largest loss       = {{nowrap|Real Madrid 0–4 [[FC Barcelona|Barcelona]]}}
+|cup3_result        = '''[[2022 UEFA Champions League final|Winners]]'''
+|league_top_scorer  = <br>[[Karim Benzema]] (27)
+|season_top_scorer  = <br>Karim Benzema (44)
+|highest_attendance = {{nowrap|61,416 vs [[Manchester City F.C.|Manchester City]]}}
+|lowest_attendance  = {{nowrap|19,874 vs [[RC Celta de Vigo|Celta Vigo]]}}
+|average_attendance = {{formatnum:{{#expr: (19874 + 20113 + 23985 + 35619 + 43283 + 45281 + 33627 + 51024 + 38818 + 40617 + 39796 + 36665 + 42180 + 52410 + 60017 + 50740 + 58686 + 38421 + 52232) / 19 round 0}}}}{{refn|group=note|Due to the [[COVID-19 pandemic in Spain|COVID-19 pandemic]], attendance was capped at 40% in August<ref>{{cite web|url=https://www.elconfidencial.com/espana/2021-08-04/sanidad-vuelta-estadios-abonados-aforo_3216783/|publisher=El Confidencial|language=es|date=4 August 2021|title=Luz verde a la vuelta a los estadios: un 40% de aforo, pero las CCAA podrán reducirlo|access-date=25 December 2021|archive-date=20 April 2022|archive-url=https://web.archive.org/web/20220420024907/https://www.elconfidencial.com/espana/2021-08-04/sanidad-vuelta-estadios-abonados-aforo_3216783/|url-status=live}}</ref> and 60% in September;<ref>{{cite web|url=https://as.com/diarioas/2021/09/01/actualidad/1630495398_228041.html|publisher=Diario As|language=es|date=1 September 2021|title=Sanidad y las comunidades elevan los aforos en los estadios: porcentajes en LaLiga y ACB|access-date=25 December 2021|archive-date=9 April 2022|archive-url=https://web.archive.org/web/20220409152239/https://as.com/diarioas/2021/09/01/actualidad/1630495398_228041.html|url-status=live}}</ref> since October, full capacity was allowed.<ref>{{cite web|url=https://www.marca.com/futbol/2021/09/29/61540694e2704e2a0c8b4581.html|work=[[Marca (newspaper)|Marca]]|date=29 September 2021|language=es|title=Vuelve el público al 100% a los estadios de LaLiga y al 80% en la ACB|access-date=25 December 2021|archive-date=20 April 2022|archive-url=https://web.archive.org/web/20220420024857/https://www.marca.com/futbol/2021/09/29/61540694e2704e2a0c8b4581.html|url-status=live}}</ref> Additionally, Santiago Bernabéu's capacity was limited throughout the season due to renovation works.<ref>{{cite web|title=NFL games, concerts, basketball: New Bernabéu set to be potential Real Madrid goldmine|url=https://en.as.com/en/2021/11/04/videos/1636032958_836898.html|date=4 November 2021|access-date=4 November 2021|website=as.com|archive-date=5 April 2022|archive-url=https://web.archive.org/web/20220405061400/https://en.as.com/en/2021/11/04/videos/1636032958_836898.html|url-status=live}}</ref>}}
+|biggest_win        = {{nowrap|Real Madrid 6–0 [[Levante UD|Levante]]}}
+|biggest_defeat     = {{nowrap|Real Madrid 0–4 [[FC Barcelona|Barcelona]]}}
 |pattern_name1      = Home
 |pattern_la1        = _realmadrid2122H
 |pattern_b1         = _realmadrid2122H
@@ -60,8 +60,8 @@
 |rightarm3          = 2BB6BB
 |shorts3            = 2BB6BB
 |socks3             = 2BB6BB
-|prevseason         = [[2020–21 Real Madrid CF season|2020–21]]
-|nextseason         = [[2022–23 Real Madrid CF season|2022–23]]
+|prev_season        = [[2020–21 Real Madrid CF season|2020–21]]
+|next_season        = [[2022–23 Real Madrid CF season|2022–23]]
 }}
 The '''2021–22 [[Real Madrid CF|Real Madrid Club de Fútbol]] season''' was the [[List of Real Madrid CF seasons|118th season in existence]] and the club's [[La Liga records and statistics#All-time table|91st consecutive season]] in the top flight of [[Football in Spain|Spanish football]]. In addition to the [[2021–22 La Liga|domestic league]], Real Madrid participated in this season's editions of the [[2021–22 Copa del Rey|Copa del Rey]], the [[2021–22 Supercopa de España|Supercopa de España]], and the [[2021–22 UEFA Champions League|UEFA Champions League]].
 
