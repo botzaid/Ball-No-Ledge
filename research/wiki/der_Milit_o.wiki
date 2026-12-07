@@ -1,4 +1,4 @@
-<!-- Éder Militão | revision 2026-11-25T18:19:06Z -->
+<!-- Éder Militão | revision 2026-12-02T19:58:23Z -->
 {{short description|Brazilian footballer (born 1998)}}
 {{Portuguese name|Militão|Pinheiro}}
 {{Use dmy dates|date=July 2024}}
@@ -25,7 +25,7 @@
 | goals2 = 3
 | years3 = 2019–
 | clubs3 = [[Real Madrid CF|Real Madrid]]
-| caps3 = 135
+| caps3 = 136
 | goals3 = 10
 | national_years1 = 2015
 | national_team1 = [[Brazil national under-17 football team|Brazil U17]]
@@ -40,7 +40,7 @@
 {{Medal|Competition|[[Copa América]]}}
 {{Medal|W|[[2019 Copa América|2019 Brazil]]|}}
 {{Medal|RU|[[2021 Copa América|2021 Brazil]]|}}
-| club_update = 21:10, 18 October 2026 (UTC)
+| club_update = 19:58, 2 December 2026 (UTC)
 | national_team_update = 23:09, 18 November 2025 (UTC)
 }}
 '''Éder Gabriel Militão Pinheiro''' ({{IPA|pt-BR|ˈɛdeʁ miliˈtɐ̃w̃|lang}}; born 18 January 1998) is a Brazilian professional [[Association football|footballer]] who plays as a [[centre-back]] for {{Spanish football updater|Real Madrid}} club [[Real Madrid CF|Real Madrid]] and the [[Brazil national football team|Brazil national team]].
@@ -101,7 +101,7 @@ In 2023, Militão began dating Brazilian influencer Tainá Castro.<ref>{{Cite we
 
 ==Career statistics==
 ===Club===
-{{updated|match played 24 November 2026}}<ref>{{Soccerway|access-date=16 September 2025}}</ref><ref>{{cite web|url=https://www.sofascore.com/player/eder-militao/822519|title=Éder Militão|publisher=SofaScore|access-date=16 September 2025}}</ref>
+{{updated|match played 2 December 2026}}<ref>{{Soccerway|access-date=16 September 2025}}</ref><ref>{{cite web|url=https://www.sofascore.com/player/eder-militao/822519|title=Éder Militão|publisher=SofaScore|access-date=16 September 2025}}</ref>
 
 {| class="wikitable" style="text-align: center;"
 |+ Appearances and goals by club, season and competition
@@ -165,13 +165,13 @@ In 2023, Militão began dating Brazilian influencer Tainá Castro.<ref>{{Cite we
 |-
 |[[2026–27 Real Madrid CF season|2026–27]]
 |La Liga
-|1||0||colspan="2"|—||0||0||colspan="2"|—||2{{efn|name=UCL}}|||0||0||0||3||0
+|2||0||colspan="2"|—||0||0||colspan="2"|—||2{{efn|name=UCL}}|||0||0||0||4||0
 |-
 !colspan="2"|Total
-!135||10||0||0||11||3||0||0||44||1||7||0||197||14
+!136||10||0||0||11||3||0||0||44||1||7||0||198||14
 |-
 !colspan="3"|Career total
-!199!!16!!14!!2!!23!!4!!3!!0!!55!!3!!7!!0!!301!!23
+!200!!16!!14!!2!!23!!4!!3!!0!!55!!3!!7!!0!!302!!23
 |}
 {{notelist}}
 

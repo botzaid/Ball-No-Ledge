@@ -1,4 +1,4 @@
-<!-- Walter Samuel | revision 2026-11-18T01:13:51Z -->
+<!-- Walter Samuel | revision 2026-12-05T13:19:00Z -->
 {{short description|Argentine footballer (born 1978)}}
 {{for|the British peer|Walter Samuel, 2nd Viscount Bearsted}}
 {{Use dmy dates|date=January 2025}}
@@ -355,10 +355,10 @@ He was part of the Argentina managerial team who won the [[2022 FIFA World Cup|2
 
 {{Navboxes
 |title= Argentina squads
-|bg= #75aadb
-|fg= white
-|bordercolor= silver
-|list1=
+| bg = white
+| fg = #0074E7
+| bordercolor = gold
+| list1=
 {{Argentina squad 1999 Copa América}}
 {{Argentina squad 2002 FIFA World Cup}}
 {{Argentina squad 2005 FIFA Confederations Cup}}
@@ -373,6 +373,7 @@ He was part of the Argentina managerial team who won the [[2022 FIFA World Cup|2
 {{1999 South American Team of the Year}}
 {{Serie A Defender of the Year}}
 }}
+{{Boca Juniors 2000 Libertadores champions}}
 
 {{DEFAULTSORT:Samuel, Walter}}
 [[Category:1978 births]]

@@ -1,4 +1,4 @@
-<!-- Antonio Rüdiger | revision 2026-11-25T18:19:51Z -->
+<!-- Antonio Rüdiger | revision 2026-12-06T17:15:17Z -->
 {{Short description|German footballer (born 1993)}}
 {{Use dmy dates|date=April 2025}}
 {{Infobox football biography
@@ -46,8 +46,8 @@
 | goals5 = 9
 | years6 = 2022–
 | clubs6 = [[Real Madrid CF|Real Madrid]]
-| caps6 = 117
-| goals6 = 4
+| caps6 = 119
+| goals6 = 5
 | national_years1 = 2010–2011
 | national_team1 = [[Germany national youth football team|Germany U18]]
 | national_caps1 = 8
@@ -72,7 +72,7 @@
 {{MedalCountry|{{fb|GER}}}}
 {{MedalCompetition|[[FIFA Confederations Cup]]}}
 {{Medal|W|[[2017 FIFA Confederations Cup|2017 Russia]]|}}
-| club_update = 21:00, 10 October 2026 (UTC)
+| club_update = 17:15, 6 December 2026 (UTC)
 }}
 '''Antonio Rüdiger'''{{efn-ua|{{IPA|de|anˈtoːni̯o ˈʁyːdiɡɐ|-|De-Rüdiger.ogg}}}} (born 3 March 1993) is a German professional footballer who plays as a [[centre-back]] for {{Spanish football updater|Real Madrid}} club [[Real Madrid CF|Real Madrid]]. He is known for his aggressive playing style, speed, tackling ability and strong aerial presence.<ref name="BestCentreBacks">{{cite web |date=27 March 2023 |title=Ranked! The 10 best centre-backs in the world |url=https://www.fourfourtwo.com/features/best-centre-backs-defenders-in-the-world |access-date=10 May 2023 |website=FourFourTwo}}</ref><ref>{{cite web |title=Best defenders in the world 2023 |url=https://www.radiotimes.com/tv/sport/football/best-defenders-world/ |access-date=23 May 2023 |website=Radio Times |language=en}}</ref><ref>{{cite web |date=8 May 2022 |title=Van Dijk, Dias, Rudiger: Who is the best centre-back in the world? |url=https://www.givemesport.com/88005245-van-dijk-dias-rudiger-who-is-the-best-centre-back-in-the-world/ |access-date=23 May 2023 |website=GiveMeSport |language=en}}</ref><ref>{{cite web |last=Altimas |first=Callum |date=9 October 2023 |title=Ranking the 15 best defenders in world football right now |url=https://www.givemesport.com/best-defenders-world-football-ranked/ |access-date= |website=GiveMeSport}}</ref>
 
@@ -142,7 +142,7 @@ Former editor-in-chief of the  [[Bild|''Bild Zeitung'']], a German tabloid, [[Ju
 
 ==Career statistics==
 ===Club===
-{{updated|match played 24 November 2026}}<ref name="SW">{{Soccerway|new_id=rudiger-antonio/rZHXvTho}}</ref>
+{{updated|match played 6 December 2026}}<ref name="SW">{{Soccerway|new_id=rudiger-antonio/rZHXvTho}}</ref>
 
 {| class="wikitable" style="text-align: center;"
 |+ Appearances and goals by club, season and competition
@@ -249,13 +249,13 @@ Former editor-in-chief of the  [[Bild|''Bild Zeitung'']], a German tabloid, [[Ju
 |-
 |[[2026–27 Real Madrid CF season|2026–27]]
 |La Liga
-|4||1||0||0||colspan="2"|—||4{{efn|name=UCL}}||1||0||0||8||2
+|6||2||0||0||colspan="2"|—||4{{efn|name=UCL}}||1||0||0||10||3
 |-
 !colspan="2"|Total
-!117!!4!!10!!1!!colspan="2"|—!!46!!4!!17!!1!!190!!10
+!119!!5!!10!!1!!colspan="2"|—!!46!!4!!17!!1!!192!!11
 |-
 !colspan="3"|Career total
-!394!!20!!42!!1!!12!!2!!97!!5!!22!!1!!567!!29
+!396!!21!!42!!1!!12!!2!!97!!5!!22!!1!!569!!30
 |}
 {{notelist}}
 

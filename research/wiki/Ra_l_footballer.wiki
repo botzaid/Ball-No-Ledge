@@ -1,4 +1,4 @@
-<!-- Raúl González | revision 2026-11-22T15:01:31Z -->
+<!-- Raúl González | revision 2026-12-05T23:13:48Z -->
 {{Short description|Spanish footballer (born 1977)}}
 {{hatnote group|
 {{Other people|Raúl González}}
@@ -374,7 +374,7 @@ Raúl married Mamen Sanz in 1999 and the couple have five children: Jorge, Hugo,
 |}
 
 == Managerial statistics ==
-{{updated|22 November 2026}}
+{{updated|5 December 2026}}
 
 {| class="wikitable" style="text-align: center"
 |+ Managerial record by team and tenure
@@ -403,11 +403,11 @@ Raúl married Mamen Sanz in 1999 and the couple have five children: Jorge, Hugo,
 |align=left|[[Real Oviedo|Oviedo]]
 |align=left|9 November 2026
 |align=left|present
-{{WDL|2|0|0|2|for=1|against=5|diff=yes}}
+{{WDL|4|0|1|3|for=3|against=8|diff=yes}}
 |
 |-
 !colspan=3|Total
-{{WDLtot|211|82|70|59|for=318|against=243|diff=yes}}
+{{WDLtot|213|82|71|60|for=320|against=246|diff=yes}}
 !—
 |}
 

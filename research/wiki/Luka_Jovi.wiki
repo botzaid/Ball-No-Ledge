@@ -1,4 +1,4 @@
-<!-- Luka Jović | revision 2026-11-29T21:11:31Z -->
+<!-- Luka Jović | revision 2026-12-06T12:59:27Z -->
 {{Short description|Serbian footballer (born 1997)}}
 {{Distinguish|Jovo Lukić}}
 {{Use dmy dates|date=November 2022}}
@@ -165,7 +165,7 @@ On 25 February 2019, Jović became a father of a baby boy, David, with his forme
 
 ==Career statistics==
 ===Club===
-{{updated|match played 29 November 2026}}<ref>{{ForaDeJogo|access-date=3 January 2017}}</ref><ref name="Soccerway">{{Soccerway|access-date=15 March 2019}}</ref>
+{{updated|match played 2 December 2026}}<ref>{{ForaDeJogo|access-date=3 January 2017}}</ref><ref name="Soccerway">{{Soccerway|access-date=15 March 2019}}</ref>
 
 {| class="wikitable" style="text-align:center"
 |+ Appearances and goals by club, season and competition
@@ -268,13 +268,13 @@ On 25 February 2019, Jović became a father of a baby boy, David, with his forme
 |29||17||3||0||colspan="2"|—||11{{efn|Appearances in UEFA Conference League}}||4||colspan="2"|—||43||21
 |-
 |[[2026–27 AEK Athens F.C. season|2026–27]]
-|11||6||1||1||colspan="2"|—||6{{efn|name=UCL}}||1||1{{efn|Appearance in [[Greek Super Cup]]}}||1||19||9
+|11||6||2||2||colspan="2"|—||7{{efn|name=UCL}}||1||1{{efn|Appearance in [[Greek Super Cup]]}}||1||21||10
 |-
 !colspan="2"|Total
-!40||23||4||1||colspan="2"|—||17||5||1||1||62||30
+!40||23||5||2||colspan="2"|—||18||5||1||1||64||31
 |-
 !colspan="3"|Career total
-!279!!85!!26!!8!!1!!0!!63!!22!!4!!1!!373!!116
+!279!!85!!27!!9!!1!!0!!64!!22!!4!!1!!375!!117
 |}
 {{notelist}}
 

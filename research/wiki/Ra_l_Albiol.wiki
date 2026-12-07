@@ -1,4 +1,4 @@
-<!-- Raúl Albiol | revision 2026-11-23T23:06:31Z -->
+<!-- Raúl Albiol | revision 2026-12-04T18:00:37Z -->
 {{Short description|Spanish footballer (born 1985)}}
 {{family name hatnote|Albiol|Tortajada|lang=Spanish}}
 {{Use dmy dates|date=May 2023}}
@@ -37,7 +37,7 @@
 | club_update = 16:45, 22 March 2026 (UTC)
 | national_team_update =
 }}
-'''Raúl Albiol Tortajada''' (born 4 September 1985) is a Spanish professional [[association football|footballer]] who plays as a [[central defender]].
+'''Raúl Albiol Tortajada''' (born 4 September 1985) is a Spanish former professional [[association football|footballer]] who played as a [[central defender]].
 
 He spent most of his career with [[Valencia CF|Valencia]], [[Real Madrid CF|Real Madrid]] and [[Villarreal CF|Villarreal]], winning five major titles between the first two teams and the [[2020–21 UEFA Europa League]] with the third. He amassed [[La Liga]] totals of 394 matches and eight goals over 16 seasons, and also played several years in [[Serie A]] with [[SSC Napoli|Napoli]].
 

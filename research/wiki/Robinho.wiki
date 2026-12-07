@@ -1,4 +1,4 @@
-<!-- Robinho | revision 2026-11-26T03:17:53Z -->
+<!-- Robinho | revision 2026-12-05T18:30:16Z -->
 {{short description|Brazilian footballer (born 1984)}}
 {{Other people|Robinho}}
 {{EngvarB|date=December 2022}}
@@ -37,8 +37,8 @@
 | goals5 = 25
 | years6 = 2014–2015
 | clubs6 = → [[Santos FC|Santos]] (loan)
-| caps6 = 41
-| goals6 = 17
+| caps6 = 33
+| goals6 = 11
 | years7 = 2015–2016
 | clubs7 = [[Guangzhou Evergrande Taobao F.C.|Guangzhou Evergrande]]
 | caps7 = 10

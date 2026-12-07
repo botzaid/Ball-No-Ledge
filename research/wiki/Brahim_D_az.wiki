@@ -1,4 +1,4 @@
-<!-- Brahim Díaz | revision 2026-11-29T09:45:14Z -->
+<!-- Brahim Díaz | revision 2026-12-05T16:23:15Z -->
 {{Short description|Morocco international footballer (born 1999)}}
 {{family name hatnote|Abdelkader|Díaz|lang=Spanish}}
 {{Use British English|date=March 2025}}
@@ -357,6 +357,7 @@ Brahim is an ambidextrous and technically gifted [[attacking midfielder]], known
 | bg = gold
 | fg = navy
 | list1 = 
+{{2026 CAF Team of the Year}}
 {{2025 Africa Cup of Nations Team of the Tournament}}
 {{Africa Cup of Nations top scorers}}
 }}

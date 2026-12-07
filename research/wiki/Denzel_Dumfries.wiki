@@ -1,4 +1,4 @@
-<!-- Denzel Dumfries | revision 2026-11-21T00:46:41Z -->
+<!-- Denzel Dumfries | revision 2026-12-06T17:17:56Z -->
 {{short description|Dutch  footballer (born 1996)}}
 {{Use dmy dates|date=January 2019}}
 {{Infobox football biography
@@ -35,7 +35,7 @@
 | goals4 = 20
 | years5 = 2026–
 | clubs5 = [[Real Madrid CF|Real Madrid]]
-| caps5 = 8
+| caps5 = 10
 | goals5 = 0
 | national_years1 = 2014
 | national_team1 = [[Aruba national football team|Aruba]]
@@ -59,7 +59,7 @@
 {{Medal|Bronze|[[UEFA Euro 2024|2024 Germany]]|[[UEFA Euro 2024 squads#Netherlands|Team]]}}
 {{Medal|Comp|[[UEFA Nations League]]}}
 {{Medal|RU|[[2019 UEFA Nations League Finals|2019 Portugal]]|[[2019 UEFA Nations League Finals squads#Netherlands|Team]]}}
-| club_update = 22:05, 25 October 2026 (UTC)
+| club_update = 17:17, 6 December 2026 (UTC)
 | national_team_update = 21:55, 16 November 2026 (UTC)
 }}
 '''Denzel Justus Morris Dumfries''' (born 18 April 1996) is a Dutch professional footballer who plays as a [[right-back]] or [[right wing-back]] for [[La Liga]] club [[Real Madrid CF|Real Madrid]] and the [[Netherlands national football team|Netherlands national team]].
@@ -181,7 +181,7 @@ Dumfries is a devout [[Christianity|Christian]], and states that he prays along 
 
 ==Career statistics==
 ===Club===
-{{updated|match played 4 November 2026}}<ref>{{Soccerway|new_id=dumfries-denzel/QR0j1ejk|id=335401|name=Denzel Dumfries|access-date=13 May 2026}}</ref>
+{{updated|match played 6 December 2026}}<ref>{{Soccerway|new_id=dumfries-denzel/QR0j1ejk|id=335401|name=Denzel Dumfries|access-date=13 May 2026}}</ref>
 
 {| class="wikitable" style="text-align:center"
 |+ Appearances and goals by club, season and competition
@@ -259,10 +259,10 @@ Dumfries is a devout [[Christianity|Christian]], and states that he prays along 
 |[[Real Madrid CF|Real Madrid]]
 |[[2026–27 Real Madrid CF season|2026–27]]
 |[[La Liga]]
-|8||0||0||0||3{{efn|name=UCL}}||0||0||0||11||0
+|10||0||0||0||3{{efn|name=UCL}}||0||0||0||13||0
 |-
 !colspan="3"|Career total
-!340!!38!!28!!1!!72!!7!!9!!3!!449!!49
+!342!!38!!28!!1!!72!!7!!9!!3!!451!!49
 |}
 {{notelist}}
 

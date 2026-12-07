@@ -1,4 +1,4 @@
-<!-- Yan Diomande | revision 2026-11-29T09:45:28Z -->
+<!-- Yan Diomande | revision 2026-12-06T17:17:20Z -->
 {{short description|Ivorian footballer (born 2006)}}
 {{pp|small=yes}} 
 {{Use dmy dates|date=August 2026}}
@@ -28,7 +28,7 @@
 | goals3 = 12
 | years4 = 2026–
 | clubs4 = [[Real Madrid CF|Real Madrid]]
-| caps4 = 14
+| caps4 = 16
 | goals4 = 3
 | national_years1 = 2022
 | national_team1 = [[Ivory Coast national under-17 football team|Ivory Coast U17]]
@@ -42,7 +42,7 @@
 | national_team3 = [[Ivory Coast national football team|Ivory Coast]]
 | national_caps3 = 16
 | national_goals3 = 3
-| club_update = 09:45, 29 November 2026 (UTC)
+| club_update = 17:17, 6 December 2026 (UTC)
 | national_team_update = 12:21, 14 November 2026 (UTC)
 }}
 '''Yan Diomande''' (born 14 November 2006) is an Ivorian professional [[Association football|footballer]] who plays as a [[Midfielder#|winger]] for {{Spanish football updater|Real Madrid}} club [[Real Madrid CF|Real Madrid]] and the [[Ivory Coast national football team|Ivory Coast national team]].
@@ -87,7 +87,7 @@ Diomande has been compared to [[Sadio Mané]] and [[Antonio Nusa]] for his direc
 
 ==Career statistics==
 ===Club===
-{{updated|match played 28 November 2026}}
+{{updated|match played 6 December 2026}}
 
 {| class=wikitable style=text-align:center
 |+ Appearances and goals by club, season and competition
@@ -119,10 +119,10 @@ Diomande has been compared to [[Sadio Mané]] and [[Antonio Nusa]] for his direc
 |[[Real Madrid CF|Real Madrid]]
 |[[2026–27 Real Madrid CF season|2026–27]]<ref>{{soccerbase season|204661|2026|access-date=21 October 2026}}</ref>
 |La Liga
-|14||3||0||0||5{{efn|name=UCL|Appearances in [[UEFA Champions League]]}}||1||0||0||19||4
+|16||3||0||0||5{{efn|name=UCL|Appearances in [[UEFA Champions League]]}}||1||0||0||21||4
 |-
 !colspan="3"|Career total
-!60!!17!!3!!1!!5!!1!!0!!0!!68!!19
+!62!!17!!3!!1!!5!!1!!0!!0!!70!!19
 |}
 {{notelist}}
 
@@ -155,6 +155,7 @@ Diomande has been compared to [[Sadio Mané]] and [[Antonio Nusa]] for his direc
 
 ==Honours==
 '''Individual'''
+* [[CAF Young Player of the Year]]: 2026<ref>{{cite news |title=2026 CAF Awards: Achraf Hakimi Wins Men's Honour In Lagos [See All Winners] |url=https://www.naijanews.com/2026/12/02/2026-caf-awards-achraf-hakimi-wins-mens-honour-in-lagos-see-all-winners/ |work=Naija News |date=2 December 2026}}</ref><ref>{{cite news |title=LIVE BLOG: CAF Awards 2026 |url=https://www.cafonline.com/en/news/live-blog-caf-awards-2026-updates-as-african-footballs-finest-gather-in-lagos/ |publisher=Confederation of African Football |date=2 December 2026}}</ref>
 *[[Bundesliga]] Player of the Month: [[2025–26 Bundesliga#Monthly awards|April 2026]]<ref name="BPOTM"/>
 *Bundesliga Rookie of the Month: December 2025, February 2026<ref name="BROTM"/>
 *[[Bundesliga Awards|Bundesliga Rookie of the Season]]: [[2025–26 Bundesliga#Annual awards|2025–26]]<ref>{{cite news|title=Yan Diomande named 2025/26 Bundesliga Rookie of the Season!|url=https://www.bundesliga.com/en/bundesliga/news/rookie-of-the-month-2025-26-vote-winners-sorare-34232|date=18 May 2026|access-date=18 May 2026|publisher=Bundesliga|archive-date=9 June 2026|archive-url=https://web.archive.org/web/20260609234909/https://www.bundesliga.com/en/bundesliga/news/rookie-of-the-month-2025-26-vote-winners-sorare-34232|url-status=live}}</ref>

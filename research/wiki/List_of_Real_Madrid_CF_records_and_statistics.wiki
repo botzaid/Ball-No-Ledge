@@ -1,4 +1,4 @@
-<!-- List of Real Madrid CF records and statistics | revision 2026-11-29T04:18:23Z -->
+<!-- List of Real Madrid CF records and statistics | revision 2026-12-06T17:44:58Z -->
 {{Short description|None}}
 {{Use dmy dates|date=September 2018}}
 [[File:Ronaldo vs. FC Schalke 04 (16854146922).jpg|thumb|upright|[[Cristiano Ronaldo]] is [[Real Madrid CF|Real Madrid]]'s all-time leading goalscorer with 450 goals in 438 games in total.|alt=A man in a white shirt and shorts looking upwards.]]
@@ -680,7 +680,7 @@ Note: <u>Includes</u> direct and indirect free kicks.</div>
 *Latest own goal in regulation time: '''93 minutes'''&nbsp;– {{flagicon|ESP}} [[Nacho (footballer, born 1990)|Nacho]] v [[Arandina CF|Arandina]], [[2023–24 Copa del Rey]], 6 January 2024
 
 ==== Headers ====
-* Most [[Header (association football)|headed]] goals: '''112'''&nbsp;– {{flagicon|ESP|1945}} [[Santillana (footballer)|Santillana]], 1971–1988
+* Most [[Header (association football)|headed]] goals: '''113'''&nbsp;– {{flagicon|ESP|1945}} [[Santillana (footballer)|Santillana]], 1971–1988
 * Most [[Header (association football)#Most headed goals in a single game|headed goals in a match]]: '''4'''&nbsp;– {{flagicon|ESP}} [[Fernando Morientes]] v [[UD Las Palmas|Las Palmas]], [[2001–02 La Liga]], 10 February 2002<ref>{{cite web |url=https://www.90min.com/posts/6588997-fernando-morientes-remembering-moro-s-top-5-career-moments |title=Fernando Morientes: Remembering Moro's Top 5 Career Moments |website=www.90min.com |date=4 April 2020 |access-date=3 February 2024 }}</ref>
 * Other players to score three headed goals in a match:
 ** {{flagicon|ESP|1931}} [[Fernando Sañudo]] v [[Arenas Club de Getxo|Arenas]], [[1934–35 La Liga]], 28 April 1935{{refn|group=note|Sañudo is the only player to score three headed goals in one half in Real Madrid history.}}
@@ -1348,7 +1348,7 @@ Note: It is <u>required</u> that players have participated in at least one offic
 
 === Appearances ===
 [[File:V.l.n.r. Amancio, Miguel Muñoz (trainer), Gento, Bestanddeelnr 924-4486 (Munoz cropped).jpg|thumbnail|upright|[[Miguel Muñoz]] is the manager who has coached the most matches in the history of Real Madrid.]]
-''Competitive, professional matches only. Bold indicates manager is still active at club level. As of 28 November 2026.''<ref>[https://www.bdfutbol.com/en/e/eentr2.html Managers list of Real Madrid] bdfutbol.com</ref>
+''Competitive, professional matches only. Bold indicates manager is still active at club level. As of 6 December 2026.''<ref>[https://www.bdfutbol.com/en/e/eentr2.html Managers list of Real Madrid] bdfutbol.com</ref>
 {| class="wikitable sortable" style="text-align:leftErkin dth:70%;"
 !Rank!!Manager!!Years!![[La Liga|League]]!![[Copa del Rey|Cup]]!!Europe{{ref label|Europe|A|}}!!Other{{ref label|Other|B|}}!!Total
 |-
@@ -1360,9 +1360,9 @@ Note: It is <u>required</u> that players have participated in at least one offic
 |-
 |4||{{flagicon|ESP}} [[Vicente del Bosque]]||1994, 1996<br />1999–2003||153||22||61||10||'''246'''
 |-
-|5||{{flagicon|NED}} [[Leo Beenhakker]]||{{nowrap|1986–1989, 1992}}||139||28||28||2||'''197'''
+|5||{{flagicon|POR}} '''[[José Mourinho]]'''||2010–2013<br />2026–present||130||24||41||4||'''199'''
 |-
-|6||{{flagicon|POR}} '''[[José Mourinho]]'''||2010–2013<br />2026–present||128||24||41||4||'''197'''
+|6||{{flagicon|NED}} [[Leo Beenhakker]]||{{nowrap|1986–1989, 1992}}||139||28||28||2||'''197'''
 |-
 |7||{{Flagicon|ESP}} [[Luis Molowny]]||1974, 1977–1979<br />1982, 1985–1986||122||34||19||8||'''183'''
 |-
@@ -1374,7 +1374,7 @@ Note: It is <u>required</u> that players have participated in at least one offic
 |}
 
 === Most wins ===
-''Competitive, professional matches only. Bold indicates manager is still active at club level. As of 24 November 2026.''
+''Competitive, professional matches only. Bold indicates manager is still active at club level. As of 2 December 2026.''
 {| class="wikitable sortable" style="text-align:leftErkin dth:70%;"
 !Rank!!Manager!!Years!![[La Liga|League]]!![[Copa del Rey|Cup]]!!Europe{{ref label|Europe|A|}}!!Other{{ref label|Other|B|}}!!Total
 |-
@@ -1384,7 +1384,7 @@ Note: It is <u>required</u> that players have participated in at least one offic
 |-
 |3||{{flagicon|FRA}} [[Zinedine Zidane]]||2016–2018<br />2019–2021||124||8||31||9||'''172'''
 |-
-|4||{{flagicon|POR}} '''[[José Mourinho]]'''||{{nowrap|2010–2013<br />2026–present}}||98||16||29||1||'''144'''
+|4||{{flagicon|POR}} '''[[José Mourinho]]'''||{{nowrap|2010–2013<br />2026–present}}||99||16||29||1||'''145'''
 |-
 |5||{{flagicon|ESP}} [[Vicente del Bosque]]||1994, 1996<br />1999–2003||84||10||34||5||'''133'''
 |}
@@ -1543,8 +1543,8 @@ Note: It is <u>required</u> that players have participated in at least one offic
 ** 17 February 2007 – 10 March 2007
 
 ==== Matches without draw ====
-*Most consecutive matches without draw: '''33''', 29 March 1922 – 26 February 1928 <span style="color:green"><sup>(Shared record)</sup></span>
-*Most consecutive matches without draw in [[La Liga]]: '''32''', 26 October 1952 – 1 November 1953 <span style="color:green"><sup>(Shared record)</sup></span>
+*Most consecutive matches without draw: '''33''', 29 March 1922 – 26 February 1928
+*Most consecutive matches without draw in [[La Liga]]: '''32''', 26 October 1952 – 1 November 1953
 
 ==== Losses ====
 *Most defeats in a row: '''5'''

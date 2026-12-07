@@ -1,4 +1,4 @@
-<!-- Álvaro Arbeloa | revision 2026-11-29T16:19:05Z -->
+<!-- Álvaro Arbeloa | revision 2026-12-06T15:54:40Z -->
 {{Short description|Spanish football manager and player (born 1983)}} 
 {{family name hatnote|Arbeloa|Coca|lang=Spanish}}
 {{Use dmy dates|date=March 2021}}
@@ -229,7 +229,7 @@ On 7 July 2026, [[Fulham F.C.|Fulham]] appointed Arbeloa as their new head coach
 |}
 
 ==Managerial statistics==
-{{updated|29 November 2026}}
+{{updated|6 December 2026}}
 {| class="wikitable" style="text-align: center;"
 |+ Managerial record by team and tenure
 |-
@@ -266,11 +266,11 @@ On 7 July 2026, [[Fulham F.C.|Fulham]] appointed Arbeloa as their new head coach
 |{{flagicon|England}}
 |align="left"|7 July 2026
 |align="left"|Present
-{{WDL|15|4|5|6|for=18|against=18|diff=yes}}
+{{WDL|17|4|7|6|for=21|against=21|diff=yes}}
 |
 |-
 !colspan="4"|Career Total
-{{WDLtot|62|32|8|22|for=101|against=77|diff=yes}}
+{{WDLtot|64|32|10|22|for=104|against=80|diff=yes}}
 !
 |}
 

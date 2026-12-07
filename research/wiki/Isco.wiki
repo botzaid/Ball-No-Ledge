@@ -1,4 +1,4 @@
-<!-- Isco | revision 2026-11-30T15:47:57Z -->
+<!-- Isco | revision 2026-12-06T22:15:58Z -->
 {{short description|Spanish footballer (born 1992)}}
 {{Other uses|ISCO (disambiguation){{!}}ISCO}}
 {{family name hatnote|Alarcón|Suárez|lang=Spanish}}
@@ -42,8 +42,8 @@
 | goals5 = 0
 | years6 = 2023–
 | clubs6 = [[Real Betis|Betis]]
-| caps6 = 72
-| goals6 = 20
+| caps6 = 73
+| goals6 = 21
 | national_years1 = 2008
 | national_team1 = [[Spain national under-16 football team|Spain U16]]
 | national_caps1 = 3
@@ -84,14 +84,14 @@
 {{Medal|3rd|[[2009 FIFA U-17 World Cup|2009 Nigeria]]|[[2009 FIFA U-17 World Cup squads#Spain|Team]]}}
 {{MedalCompetition|[[UEFA European Under-21 Championship]]}}
 {{Medal|W|[[2013 UEFA European Under-21 Championship|2013 Israel]]| [[2013 UEFA European Under-21 Championship squads#Spain|Team]]}}
-| club_update = 23:49, 28 November 2026 (UTC)
+| club_update = 23:49, 6 December 2026 (UTC)
 | national_team_update = 8 June 2025 (UTC)
 }}
 '''Francisco Román Alarcón Suárez''' ({{IPA|es|fɾanˈθisk roˈman alaɾˈkon ˈswaɾeθ}}; born 21 April 1992), commonly known as '''Isco''' ({{IPA|es|ˈisko|}}), is a Spanish professional [[Association football|footballer]] who plays as an [[Midfielder|attacking midfielder]] or [[left winger]] for [[La Liga]] club [[Real Betis]], which he [[Captain (association football)|captains]], and the [[Spain national football team|Spain national team]].
 
 Isco began his career at [[Valencia CF|Valencia]], playing mainly in [[Valencia CF Mestalla|its reserve team]], before joining [[Málaga CF|Málaga]] in 2011. His performances at Málaga earned him the [[Golden Boy (award)|Golden Boy]] award in 2012, and a €65&nbsp;million move to [[Real Madrid CF|Real Madrid]] in June 2013, with whom he won 19 major trophies including five [[UEFA Champions League]] titles, three La Liga titles, one [[Copa del Rey]] and four [[FIFA Club World Cup]] titles. He left Real Madrid at the end of the [[2021–22 Real Madrid CF season|2021–22 season]] and then joined [[Sevilla FC|Sevilla]]. In December 2022, his contract was mutually terminated and he spent the rest of the season without a club, before joining Betis in July 2023.
 
-Isco represented Spain at various youth levels, including at the [[Football at the 2012 Summer Olympics – Men's tournament|2012 Olympics]], and made his senior international debut in 2013, later taking part at the [[2018 FIFA World Cup]].He also won the golden boy in 2012 while in Malaga 
+Isco represented Spain at various youth levels, including at the [[Football at the 2012 Summer Olympics – Men's tournament|2012 Olympics]], and made his senior international debut in 2013, later taking part at the [[2018 FIFA World Cup]].
 
 ==Club career==
 ===Valencia===
@@ -167,7 +167,7 @@ Isco dated Victoria Calderon; the couple had a son.<ref>{{cite journal |title=Is
 
 ==Career statistics==
 ===Club===
-{{updated|match played 28 November 2026}}<ref>{{Soccerway|access-date=7 February 2014}}</ref><ref name= "Espn FC Profile" />
+{{updated|match played 6 December 2026}}<ref>{{Soccerway|access-date=7 February 2014}}</ref><ref name= "Espn FC Profile" />
 
 {| class="wikitable" style="text-align:center"
 |+ Appearances and goals by club, season and competition
@@ -270,13 +270,13 @@ Isco dated Victoria Calderon; the couple had a son.<ref>{{cite journal |title=Is
 |-
 |[[2026–27 Real Betis season|2026–27]]
 |La Liga
-|13||2||1||0||5{{efn|name=UCL}}||2||colspan="2"|—||19||4
+|14||3||1||0||5{{efn|name=UCL}}||2||colspan="2"|—||20||5
 |-
 !colspan="2"|Total
-!72!!20!!4!!1!!21!!5!!colspan="2"|—!!97!!26
+!73!!21!!4!!1!!21!!5!!colspan="2"|—!!98!!27
 |-
 !colspan="3"|Career total
-!455!!87!!40!!10!!101!!15!!16!!3!!612!!115
+!456!!88!!40!!10!!101!!15!!16!!3!!613!!116
 |}
 {{notelist}}
 

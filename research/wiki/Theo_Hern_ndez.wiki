@@ -1,4 +1,4 @@
-<!-- Théo Hernandez | revision 2026-11-28T16:51:16Z -->
+<!-- Théo Hernandez | revision 2026-12-03T21:49:17Z -->
 {{short description|French footballer (born 1997)}}
 {{Use dmy dates|date=December 2022}}
 {{Infobox football biography
@@ -38,7 +38,7 @@
 | goals5 = 31
 | years6 = 2025–
 | clubs6 = [[Al Hilal SFC|Al Hilal]]
-| caps6 = 39
+| caps6 = 40
 | goals6 = 6
 | national_years1 = 2015
 | national_team1 = [[France national under-18 football team|France U18]]
@@ -63,7 +63,7 @@
 {{Medal|Comp|[[UEFA Nations League]]}}
 {{Medal|W|[[2021 UEFA Nations League Finals|2021 Italy]]|}}
 {{Medal|3rd|[[2025 UEFA Nations League Finals|2025 Germany]]|}}
-| club_update = 17:51, 28 November 2026 (UTC)
+| club_update = 22:49, 3 December 2026 (UTC)
 | national_team_update = 23:15, 18 July 2026 (UTC)
 }}
 '''Théo Bernard François Hernandez''' ({{IPA|fr|teo ɛʁnɑ̃dɛz, - ɛʁnandɛs}};<ref>{{cite web |date=27 March 2022 |title=Le OUI-NON avec les FRÈRES Hernandez ! |trans-title=The YES-NO with the Hernandez BROTHERS ! |url=https://www.youtube.com/watch?v=Ms8PQ5ou-Xo&t=95s |access-date=2 July 2023 |website=YouTube |language=fr}}</ref> born 6 October 1997) is a French professional [[Association football|footballer]] who plays primarily as a [[left-back]] for [[Saudi Pro League]] club [[Al Hilal SFC|Al Hilal]] and the  [[France national football team|France national team]].

@@ -1,4 +1,4 @@
-<!-- 2026–27 Real Madrid CF season | revision 2026-12-06T17:55:07Z -->
+<!-- 2026–27 Real Madrid CF season | revision 2026-12-07T09:51:07Z -->
 {{Infobox football club season
 |club               = [[Real Madrid CF|Real Madrid]]
 |season             = [[2026–27 in Spanish football|2026–27]]
@@ -414,7 +414,7 @@ On 9 July 2026, Real Madrid announced they would play against [[Deportivo de A C
 | label2=Result
 | res2=W/W/W/L/W/W/L/W/W/W/W/W/W/L/W/D//////////////////////
 | label3=Position
-| pos3=6/2/2/3/2/2/4/4/3/3/3/2/2/3/2///////////////////////
+| pos3=6/2/2/3/2/2/4/4/3/3/3/2/2/3/2/2//////////////////////
 | color_W=green2|text_W=Win
 | color_D=yellow2|text_D=Draw
 | color_L=red2|text_L=Loss
@@ -1263,7 +1263,7 @@ The league phase draw was held on 27 August 2026.<ref>{{cite web|url=https://www
 |stadium    = [[Emirates Stadium]]
 |location   = [[London]], England
 |attendance = 
-|referee    = 
+|referee    = [[Sven Jablonski]] ([[German Football Association|Germany]])
 |result     = 
 }}
 {{footballbox collapsible

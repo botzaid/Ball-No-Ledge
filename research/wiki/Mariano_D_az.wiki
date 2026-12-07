@@ -1,4 +1,4 @@
-<!-- Mariano Díaz | revision 2026-11-28T23:27:10Z -->
+<!-- Mariano Díaz | revision 2026-12-02T00:56:46Z -->
 {{Short description|Association football player (born 1993)}}
 {{other people}}
 {{Use dmy dates|date=February 2025}}
@@ -54,14 +54,14 @@
 | goals7 = 0
 | years8 = 2025–
 | clubs8 = [[Deportivo Alavés|Alavés]]
-| caps8 = 21
+| caps8 = 24
 | goals8 = 4
 | national_years1 = 2013–
 | national_team1 = [[Dominican Republic national football team|Dominican Republic]]
-| national_caps1 = 7
+| national_caps1 = 8
 | national_goals1 = 5
-| club_update = 4 November 2026
-| national_team_update = 1 October 2026
+| club_update = 17 November 2026
+| national_team_update = 1 December 2026
 }}
 
 '''Mariano Díaz''' '''Mejía''' (Spanish pronunciation: [[Help:IPA/Spanish|[maˈɾjano ˈði.aθ meˈxi.a]]]; born 1 August 1993), better known as '''Mariano''', is a professional [[Association football|footballer]] who plays as a [[Forward (association football)|forward]] for {{Spanish football updater|Alavés}} club [[Deportivo Alavés|Alavés]]. Born in Spain, he plays for the [[Dominican Republic national football team|Dominican Republic national team]].
@@ -102,7 +102,7 @@ Mariano is eligible for the [[Dominican Republic national football team|Dominica
 
 ==Career statistics==
 ===Club===
-{{updated|match played 19 September 2026}}<ref name="soccerway">{{Soccerway|new_id=diaz-mariano/OQ6UIbu1|id=206423}}</ref>
+{{updated|match played 1 December 2026}}<ref name="soccerway">{{Soccerway|new_id=diaz-mariano/OQ6UIbu1|id=206423}}</ref>
 
 {| class="wikitable" style="text-align:center"
 |+ Appearances and goals by club, season and competition
@@ -202,13 +202,13 @@ Mariano is eligible for the [[Dominican Republic national football team|Dominica
 |-
 |[[2026–27 Deportivo Alavés season|2026–27]]
 |La Liga
-|11||4||0||0||colspan="2"|—||colspan="2"|—||11||4
+|14||4||2||2||colspan="2"|—||colspan="2"|—||16||6
 |-
 !colspan="2"|Total
-!21!!4!!2!!3!!colspan="2"|—!!colspan="2"|—!!23!!7
+!24!!4!!4!!5!!colspan="2"|—!!colspan="2"|—!!28!!9
 |-
 !colspan="3"|Career total
-!220!!79!!15!!9!!24!!3!!6!!2!!265!!93
+!223!!79!!17!!11!!24!!3!!6!!2!!270!!95
 |}
 {{notelist}}
 
@@ -223,9 +223,9 @@ Mariano is eligible for the [[Dominican Republic national football team|Dominica
 |-
 |2025||1||1
 |-
-|2026||5||3
+|2026||6||3
 |-
-!colspan=2|Total!!7!!5
+!colspan=2|Total!!8!!5
 |}
 
 :''Scores and results list Dominican Republic's goal tally first, score column indicates score after each Mariano goal.''<ref name="NFT"/>
