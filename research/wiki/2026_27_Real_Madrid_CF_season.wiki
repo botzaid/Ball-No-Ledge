@@ -1,4 +1,4 @@
-<!-- 2026–27 Real Madrid CF season | revision 2026-12-09T23:16:44Z -->
+<!-- 2026–27 Real Madrid CF season | revision 2026-12-10T23:26:19Z -->
 {{Infobox football club season
 |club               = [[Real Madrid CF|Real Madrid]]
 |season             = [[2026–27 in Spanish football|2026–27]]
@@ -762,7 +762,7 @@ The league fixtures were announced on 30 June 2026.<ref>{{cite press release|tit
 {{footballbox collapsible
 |round      = 19
 |date       = 3 January 2027
-|time       = {{UTZ|--:--|1}}
+|time       = {{UTZ|16:15|1}}
 |team1      = Real Madrid
 |score      = 
 |report     = https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-ea-sports-real-madrid-getafe-cf-18
