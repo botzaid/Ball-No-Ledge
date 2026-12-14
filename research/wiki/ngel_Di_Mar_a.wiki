@@ -1,4 +1,4 @@
-<!-- Ángel Di María | revision 2026-12-06T11:53:56Z -->
+<!-- Ángel Di María | revision 2026-12-13T06:08:12Z -->
 {{Short description|Argentine footballer (born 1988)}}
 {{Use British English|date=December 2022}}
 {{Use dmy dates|date=November 2026}}
@@ -47,8 +47,8 @@
 | goals7 = 17
 | years8 = 2025–
 | clubs8 = [[Rosario Central]]
-| caps8 = 46
-| goals8 = 18
+| caps8 = 48
+| goals8 = 19
 | national_years1 = 2007
 | national_team1 = [[Argentina national under-20 football team|Argentina U20]]
 | national_caps1 = 11
@@ -78,7 +78,7 @@
 {{Medal|G|[[2008 Summer Olympics|2008 Beijing]]|[[Football at the 2008 Summer Olympics – Men's tournament|Team]]}}
 {{MedalCompetition|[[FIFA U-20 World Cup]]}}
 {{Medal|Winner|[[2007 FIFA World Youth Championship|2007 Canada]]|}}
-| club_update = 29 November 2026 (UTC)
+| club_update = 12 December 2026 (UTC)
 }}
 
 '''Ángel Fabián Di María''' ({{IPA|es|ˈaŋxel faˈβjan di maˈɾia}}; born 14 February 1988) is an Argentine professional [[Association football|footballer]] who plays as a [[winger (association football)|right winger]] or [[attacking midfielder]] for and [[captain (association football)|captain]]s [[Argentine Primera División]] club [[Rosario Central]]. Known for his dribbling and playmaking, he is regarded as one of the best wingers of his generation and one of Argentina's greatest ever players. He ranks as the all-time Argentine [[UEFA Champions League#Most assists|top assist provider]], and second overall, in the [[UEFA Champions League]] (41) and is [[Paris Saint-Germain F.C.|Paris Saint-Germain]]'s [[List of Paris Saint-Germain FC records and statistics#Assists leaders|all-time top assist provider]] (112).<ref>{{Cite web |last=UEFA.com |title=All-time Player {{!}} Most assists Stats {{!}} UEFA Champions League |url=https://www.uefa.com/uefachampionsleague/history/rankings/players/assists/ |access-date=1 August 2025 |website=UEFA.com |language=en |archive-url=https://web.archive.org/web/20200604102055/https://www.uefa.com/uefachampionsleague/history/rankings/players/assists/ |archive-date=4 June 2020 |url-status=live}}</ref> In addition, he is also one of a select number of players who have [[List of men's footballers with 1,000 or more official appearances|amassed over 1,000 career appearances]].
@@ -249,7 +249,7 @@ Di María is one of the 13 sports personalities named in the [[Pandora Papers]] 
 == Career statistics ==
 
 === Club ===
-{{updated|match played 29 November 2026}}<ref name=Soccerway>{{Soccerway|access-date=18 December 2022}}</ref>
+{{updated|match played 12 December 2026}}<ref name=Soccerway>{{Soccerway|access-date=18 December 2022}}</ref>
 
 {| class="wikitable" style="text-align:center"
 |+ Appearances and goals by club, season and competition
@@ -377,13 +377,13 @@ Di María is one of the 13 sports personalities named in the [[Pandora Papers]] 
 |-
 | [[2026 AFA Liga Profesional de Fútbol|2026]]
 |Argentine Primera División
-| 30 || 11 || 2 || 0 || colspan="2"|— || 7{{refn|name=COL|group=lower-alpha}} || 2 || 1{{efn|Appearance in [[Supercopa Internacional]]}} || 2 || 40 || 15
+| 32 || 12 || 2 || 0 || colspan="2"|— || 7{{refn|name=COL|group=lower-alpha}} || 2 || 1{{efn|Appearance in [[Supercopa Internacional]]}} || 2 || 42 || 16
 |-
 !colspan="2"|Total
-! 46 || 18 || 2 || 0 || colspan="2"|— || 7 || 2 || 1 || 2 || 56 || 22
+! 48 || 19 || 2 || 0 || colspan="2"|— || 7 || 2 || 1 || 2 || 58 || 23
 |-
 !colspan="3"|Career total
-! 575 || 133 || 72 || 20 || 34 || 15 || 164 || 40 || 14 || 10 || 869 || 219
+! 577 || 134 || 72 || 20 || 34 || 15 || 164 || 40 || 14 || 10 || 871 || 220
 |}
 {{notelist}}
 

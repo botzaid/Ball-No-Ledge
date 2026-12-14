@@ -1,4 +1,4 @@
-<!-- Vinícius Júnior | revision 2026-12-06T17:17:05Z -->
+<!-- Vinícius Júnior | revision 2026-12-13T21:57:47Z -->
 {{Short description|Brazilian footballer (born 2000)}}
 {{Portuguese name|Paixão|de Oliveira|Júnior}}
 {{pp-vandalism|small=yes}}
@@ -12,7 +12,7 @@
 | birth_date = {{birth date and age|2000|7|12|df=y}}<ref name="Real Madrid"/>
 | birth_place = [[São Gonçalo, Rio de Janeiro]], Brazil<ref name="Real Madrid">{{cite web|url=https://www.realmadrid.com/en-US/football/first-team/players/vinicius-paixao-de-oliveira-junior|title=Vinicius Jr.|publisher=Real Madrid CF|access-date=30 September 2018|archive-date=10 March 2026|archive-url=https://web.archive.org/web/20260310131522/https://www.realmadrid.com/en-US/football/first-team/players/vinicius-paixao-de-oliveira-junior|url-status=live}}</ref>
 | height = 1.76 m<ref name="Real Madrid"/>
-| position = [[Forward (association football)|Forward]], [[Winger (association football)|left winger]]
+| position = [[Forward (association football)#Winger|Left winger]]
 | current_club = [[Real Madrid CF|Real Madrid]]
 | club_number = 7
 | youth_years1 = 2006–2017
@@ -27,8 +27,8 @@
 | goals2 = 4
 | years3 = 2018–
 | clubs3 = [[Real Madrid CF|Real Madrid]]
-| caps3 = 254
-| goals3 = 79
+| caps3 = 255
+| goals3 = 80
 | national_years1 = 2015–2016
 | national_team1 = [[Brazil national under-15 football team|Brazil U15]]
 | national_caps1 = 10
@@ -59,10 +59,10 @@
   | signature_size = 150px
   | signature_alt = Vinícius José Paixão de Oliveira Júnior's Signature
   }}
-| club_update = 17:17, 6 December 2026 (UTC)
+| club_update = 21:57, 13 December 2026 (UTC)
 | national_team_update = 12:23, 17 November 2026 (UTC)
 }}
-'''Vinícius José Paixão de Oliveira Júnior''' ({{IPA|pt-BR|viˈnisjuz ʒoˈzɛ pajˈʃɐ̃w̃ dʒi oliˈvejɾɐ ˈʒunjoʁ|lang}}; born 12 July 2000), known [[Mononym|mononymously]] as '''Vinícius''', is a Brazilian professional [[Association football|footballer]] who plays as a [[Forward (association football)|forward]] for {{Spanish football updater|Real Madrid}} club [[Real Madrid CF|Real Madrid]] and the [[Brazil national football team|Brazil national team]].
+'''Vinícius José Paixão de Oliveira Júnior''' ({{IPA|pt-BR|viˈnisjuz ʒoˈzɛ pajˈʃɐ̃w̃ dʒi oliˈvejɾɐ ˈʒunjoʁ|lang}}; born 12 July 2000), known [[Mononym|mononymously]] as '''Vinícius''', is a Brazilian professional [[Association football|footballer]] who primarily plays as a [[Forward (association football)#Winger|left winger]] for {{Spanish football updater|Real Madrid}} club [[Real Madrid CF|Real Madrid]] and the [[Brazil national football team|Brazil national team]].
 
 Born in [[São Gonçalo, Rio de Janeiro|São Gonçalo]], Vinícius began his professional career at [[Clube de Regatas do Flamengo|Flamengo]], where he made his senior debut in 2017, at age 16. A few weeks later, Vinícius was the subject of a transfer to La Liga club Real Madrid, for whom he signed in a £38 million deal, which was a national record for a player under 18.<ref>{{cite news |title=Madrid present £38.7m teenager Vinicius |publisher=BBC Sport |url=https://www.bbc.com/sport/football/44904288 |date=20 July 2018 |access-date=27 May 2022 |archive-date=8 November 2022 |archive-url=https://web.archive.org/web/20221108213611/https://www.bbc.com/sport/football/44904288 |url-status=live }}</ref> The transfer was made effective after his 18th birthday, with Vinícius debuting for the club in [[2018–19 Real Madrid CF season|2018–19]]. Over the following seasons, Vinícius established himself as a prominent member in Real Madrid's squad, helping the club win two La Liga–[[UEFA Champions League|Champions League]] doubles, scoring the winning goal in the [[2022 UEFA Champions League final|2022 final]], as well as the second goal in the [[2024 UEFA Champions League final|2024 final]], being named [[UEFA Champions League#Awards|the tournament's Player of the Season]] in 2024.<ref>{{cite web |author1=Ed McCambridge Contributions from Mark White |date=18 March 2022 |title=Ranked! The 10 best wingers in the world right now |url=https://www.fourfourtwo.com/features/ranked-the-10-best-wingers-in-the-world-right-now |access-date=27 May 2022 |website=FourFourTwo |archive-url=https://web.archive.org/web/20230926055937/https://www.fourfourtwo.com/features/ranked-the-10-best-wingers-in-the-world-right-now |archive-date=26 September 2023}}</ref><ref>{{cite news |url=https://www.uefa.com/uefachampionsleague/news/0275-15415a62aaf0-36d3e17d7404-1000/ |title=Champions League final: Vinícius Júnior scores only goal as Real Madrid beat Liverpool to claim 14th title |publisher=UEFA |date=28 May 2022 |access-date=28 May 2022 |archive-url=https://web.archive.org/web/20240402222733/https://www.uefa.com/uefachampionsleague/news/0275-15415a62aaf0-36d3e17d7404-1000/ |archive-date=2 April 2024}}</ref><ref>{{cite web |title=Vinicius named Player of the Season as Real Madrid sweep Champions League awards |url=https://www.beinsports.com/en-us/soccer/uefa-champions-league/articles/vinicius-named-player-of-the-season-as-real-madrid-sweep-champions-league-awards-2024-06-03 |access-date=3 June 2024 |website=beIN SPORTS |archive-url=https://web.archive.org/web/20240603221645/https://www.beinsports.com/en-us/soccer/uefa-champions-league/articles/vinicius-named-player-of-the-season-as-real-madrid-sweep-champions-league-awards-2024-06-03 |archive-date=3 June 2024}}</ref> Vinícius was included in the [[FIFPRO World 11]] in 2023 and 2024, and was named [[The Best FIFA Men's Player]] in [[The Best FIFA Football Awards 2024|2024]].<ref>{{cite news |date=17 December 2024 |title=Vinicius Jr wins Fifa Best men's player of year award |url=https://www.bbc.com/sport/football/articles/cr56rq09v20o |access-date=17 December 2024 |website=BBC Sport |archive-date=23 July 2025 |archive-url=https://web.archive.org/web/20250723145022/https://www.bbc.com/sport/football/articles/cr56rq09v20o |url-status=live }}</ref> He also finished runner-up in the [[2024 Ballon d'Or]] voting.
 
@@ -185,7 +185,7 @@ Vinícius underwent a non-surgical cosmetic chin procedure at a clinic in [[Goi�
 
 ==Career statistics==
 ===Club===
-{{updated|match played 6 December 2026}}<ref>{{Soccerway|access-date=24 November 2026}}</ref>
+{{updated|match played 13 December 2026}}<ref>{{Soccerway|access-date=24 November 2026}}</ref>
 
 {| class="wikitable" style="text-align: center;"
 |+ Appearances and goals by club, season, and competition
@@ -252,13 +252,13 @@ Vinícius underwent a non-surgical cosmetic chin procedure at a clinic in [[Goi�
 |-
 |[[2026–27 Real Madrid CF season|2026–27]]
 |La Liga
-|12||2||0||0||5{{efn|name=UCL}}||1||0||0||17||3
+|13||3||0||0||5{{efn|name=UCL}}||1||0||0||18||4
 |-
 !colspan="2"|Total
-!254||79||27||7||87||35||24||10||393||131
+!255||80||27||7||87||35||24||10||394||132
 |-
 !colspan="3"|Career total
-!296!!90!!33!!7!!99!!38!!38!!14!!467!!149
+!297!!91!!33!!7!!99!!38!!38!!14!!468!!150
 |}
 
 {{notelist}}

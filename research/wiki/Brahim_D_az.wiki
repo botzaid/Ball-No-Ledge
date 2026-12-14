@@ -1,4 +1,4 @@
-<!-- Brahim Díaz | revision 2026-12-05T16:23:15Z -->
+<!-- Brahim Díaz | revision 2026-12-13T22:03:43Z -->
 {{Short description|Morocco international footballer (born 1999)}}
 {{family name hatnote|Abdelkader|Díaz|lang=Spanish}}
 {{Use British English|date=March 2025}}
@@ -24,7 +24,7 @@
 | goals1 = 0
 | years2 = 2019–
 | clubs2 = [[Real Madrid CF|Real Madrid]]
-| caps2 = 114
+| caps2 = 115
 | goals2 = 14
 | years3 = 2020–2023
 | clubs3 = → [[AC Milan]] (loan)
@@ -57,7 +57,7 @@
 {{medal|Country|{{fb|ESP}}}}
 {{Medal|Comp|[[UEFA European Under-17 Championship]]}}
 {{Medal|Runner-up|[[2016 UEFA European Under-17 Championship|2016 Azerbaijan]]|}}
-| club_update = 09:45, 29 November 2026 (UTC)
+| club_update = 22:03, 13 December 2026 (UTC)
 | national_team_update = 22:49, 17 November 2026 (UTC)
 }}
 '''Brahim Abdelkader Díaz{{Efn-lr|{{langx|ar|إبراهيم عبد القادر}}}}''' (born 3 August 1999), also known mononymously as '''Brahim''', is a professional [[association football|footballer]] who plays as an [[attacking midfielder]] or [[Winger (association football)|winger]] for [[La Liga]] club [[Real Madrid CF|Real Madrid]]. Born in Spain, he plays for the [[Morocco national football team|Morocco national team]]. 
@@ -130,7 +130,7 @@ Brahim is an ambidextrous and technically gifted [[attacking midfielder]], known
 
 ==Career statistics==
 ===Club===
-{{updated|match played 28 November 2026}}<ref name=Soccerway>{{cite web |url=https://www.soccerway.com/player/diaz-brahim/nm2Qvnyk/ |title=Brahim Díaz: Summary |website=Soccerway |publisher=Perform Group |access-date=9 January 2019 |archive-date=3 June 2022 |archive-url=https://web.archive.org/web/20220603220820/https://int.soccerway.com/players/brahim-diaz/426785/ |url-status=live }}</ref>
+{{updated|match played 13 December 2026}}<ref name=Soccerway>{{cite web |url=https://www.soccerway.com/player/diaz-brahim/nm2Qvnyk/ |title=Brahim Díaz: Summary |website=Soccerway |publisher=Perform Group |access-date=9 January 2019 |archive-date=3 June 2022 |archive-url=https://web.archive.org/web/20220603220820/https://int.soccerway.com/players/brahim-diaz/426785/ |url-status=live }}</ref>
 
 {| class=wikitable style=text-align:center
 |+ Appearances and goals by club, season and competition
@@ -184,10 +184,10 @@ Brahim is an ambidextrous and technically gifted [[attacking midfielder]], known
 |-
 |[[2026–27 Real Madrid CF season|2026–27]]
 |La Liga
-|7||0||0||0||colspan=2|—||4{{efn|name=UCL}}||0||0||0||11||0
+|8||0||0||0||colspan=2|—||4{{efn|name=UCL}}||0||0||0||12||0
 |-
 !colspan=2|Total
-!114||14||13||2||colspan=2|—||37||5||10||1||174||22
+!115||14||13||2||colspan=2|—||37||5||10||1||175||22
 |-
 |rowspan=4|[[AC Milan]] (loan)
 |[[2020–21 AC Milan season|2020–21]]
@@ -206,7 +206,7 @@ Brahim is an ambidextrous and technically gifted [[attacking midfielder]], known
 !91||13||7||0||colspan=2|—||25||5||1||0||124||18
 |-
 !colspan=3|Career total
-!210||27||21||2||5||2||65||10||12||1||313||42
+!211||27||21||2||5||2||65||10||12||1||314||42
 |}
 {{notelist}}
 

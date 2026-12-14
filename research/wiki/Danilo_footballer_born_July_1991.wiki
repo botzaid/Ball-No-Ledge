@@ -1,9 +1,9 @@
-<!-- Danilo (footballer, born July 1991) | revision 2026-12-03T02:52:32Z -->
+<!-- Danilo (footballer, born July 1991) | revision 2026-12-08T19:42:17Z -->
 {{Short description|Brazilian footballer}}
 {{Use dmy dates|date=November 2026}}
 {{Infobox football biography
 | name = Danilo
-| image = Danilo and Bilal El Khannouss at 2026 FIFA World Cup by YantsImages (cropped).jpg
+| image = Danilo at 2026 FIFA World Cup by YantsImages (cropped).jpg
 | caption = Danilo with [[Brazil national football team|Brazil]] in 2026
 | full_name = Danilo Luiz da Silva<ref>{{cite web|url=https://www.premierleague.com/news/465277|title=Squads for 2017/18 Premier League confirmed|publisher=Premier League|date=1 September 2017|access-date=9 September 2017}}</ref>
 | birth_date = {{birth date and age|1991|7|16|df=y}}<ref>{{cite web |url=https://www.fifadata.com/documents/FWC/2018/pdf/FWC_2018_SQUADLISTS.PDF |title=FIFA World Cup Russia 2018: List of Players: Brazil |publisher=FIFA |page=4 |date=15 July 2018 |archive-url=https://web.archive.org/web/20190611000407/https://www.fifadata.com/documents/FWC/2018/pdf/FWC_2018_SQUADLISTS.PDF |archive-date=11 June 2019}}</ref>
@@ -103,7 +103,7 @@ In the [[2020 Coppa Italia Final]] against Napoli on 17 June, following a 0–0 
 
 On 10 January 2021, in a Serie A game against [[U.S. Sassuolo Calcio|Sassuolo]], Danilo opened the scoring with a 25-meter goal; Juventus won 3–1.<ref>{{Cite web|title=Juventus-Sassuolo 3-1: gol di Danilo, Defrel, Ramsey e Ronaldo|url=https://www.gazzetta.it/Calcio/Serie-A/Juventus/10-01-2021/juventus-sassuolo-2-1-gol-danilo-defrel-ramsey-3902388955176.shtml|access-date=1 February 2021|date=10 January 2021|website=La Gazzetta dello Sport|language=it-IT}}</ref>
 
-Following the departure of [[Leonardo Bonucci]], Danilo was appointed Juventus's captain for the [[2023–24 Juventus FC season|2023–24 season]],<ref>{{cite web |url=https://www.footitalia.com/danilo-i-am-very-proud-to-be-juventus-captain/ |title=Danilo: "I am very proud to be Juventus captain" |publisher=FootItalia.com |date=16 February 2024 |access-date=5 March 2024 }}</ref> becoming the club's first non-Italian captain since [[Omar Sívori]] in 1965.<ref>{{cite news |url=https://www.gazzetta.it/Calcio/Serie-A/Juventus/storie/11-08-2023/da-sivori-a-danilo-ecco-tutti-i-capitani-della-juve/omar-sivori.shtml |title=Danilo capitano dopo Bonucci: è il primo straniero dopo 60 anni |work=La Gazzetta dello Sport |language=it-IT |date=5 September 2023 |access-date=5 March 2024 }}</ref>
+Following the departure of [[Leonardo Bonucci]], Danilo was appointed Juventus's captain for the [[2023–24 Juventus FC season|2023–24 season]],<ref>{{cite web |url=https://www.footitalia.com/danilo-i-am-very-proud-to-be-juventus-captain/ |archive-url=https://web.archive.org/web/20240216120052/https://www.footitalia.com/danilo-i-am-very-proud-to-be-juventus-captain/ |url-status=usurped |archive-date=2024-02-16 |title=Danilo: "I am very proud to be Juventus captain" |publisher=FootItalia.com |date=16 February 2024 |access-date=5 March 2024 }}</ref> becoming the club's first non-Italian captain since [[Omar Sívori]] in 1965.<ref>{{cite news |url=https://www.gazzetta.it/Calcio/Serie-A/Juventus/storie/11-08-2023/da-sivori-a-danilo-ecco-tutti-i-capitani-della-juve/omar-sivori.shtml |title=Danilo capitano dopo Bonucci: è il primo straniero dopo 60 anni |work=La Gazzetta dello Sport |language=it-IT |date=5 September 2023 |access-date=5 March 2024 }}</ref>
 
 On 27 January 2025, Danilo left Juventus by mutual consent.<ref>{{cite web|publisher=Juventus FC|url=https://www.juventus.com/en/news/articles/danilo-and-juventus-part-ways|title=Danilo and Juventus part ways|date=27 January 2025|access-date=27 January 2025}}</ref>
 

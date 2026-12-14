@@ -1,4 +1,4 @@
-<!-- List of Real Madrid CF managers | revision 2026-11-10T00:33:44Z -->
+<!-- List of Real Madrid CF managers | revision 2026-12-14T12:41:32Z -->
 {{Short description|none}} 
 {{Use dmy dates|date=December 2023}}
 [[File:Fenerbahce manager Jose Mourinho and Ali Koç, June 2024 (cropped).jpg|thumb|300x300px|[[José Mourinho]] is the current head coach of Real Madrid]]
@@ -11,7 +11,7 @@ The most successful coach with Real Madrid is [[Carlo Ancelotti]], as he has won
 ==List of managers==
 The complete list of Real Madrid managers is shown in the following table:<ref name="Coaches">{{cite web|title=Coaches|url=http://www.realmadrid.com/cs/Satellite/en/Club/1193041516841/Entrenadores/Coaches.htm|publisher=Real Madrid CF| access-date=4 May 2013}}</ref>{{Dead link|date=January 2026}}
 
-''Information correct as of the match played 9 November 2026. Only competitive matches are counted.''
+''Information correct as of the match played 13 December 2026. Only competitive matches are counted.''
 
 {| class="wikitable sortable" style="text-align: center;"
 |-
@@ -577,7 +577,7 @@ The complete list of Real Madrid managers is shown in the following table:<ref n
 |align=center|{{flagicon|POR}}
 |align=left|11 June 2026
 |align=left|''Present''
-{{WDL|16|14|0|2|for=44|against=17|align=right}}
+{{WDL|23|19|1|3|for=66|against=24|align=right}}
 |align=left|
 |
 |-

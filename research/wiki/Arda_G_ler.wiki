@@ -1,4 +1,4 @@
-<!-- Arda Güler | revision 2026-12-06T21:33:41Z -->
+<!-- Arda Güler | revision 2026-12-13T21:57:21Z -->
 {{Short description|Turkish footballer (born 2005)}}
 {{distinguish|Ara Güler}}
 {{Use dmy dates|date=July 2024}}
@@ -24,8 +24,8 @@
 | goals1 = 7
 | years2 = 2023–
 | clubs2 = [[Real Madrid CF|Real Madrid]]
-| caps2 = 87<!--Only league games-->
-| goals2 = 17
+| caps2 = 88<!--Only league games-->
+| goals2 = 18
 | national_years1 = 2021–2022
 | national_team1 = [[Turkey national under-17 football team|Turkey U17]]
 | national_caps1 = 10
@@ -34,10 +34,10 @@
 | national_team3 = [[Turkey national football team|Turkey]]
 | national_caps3 = 38
 | national_goals3 = 8
-| club_update = 17:16, 6 December 2026 (UTC)
+| club_update = 21:57, 13 December 2026 (UTC)
 | national_team_update = 15 November 2026 (UTC)
 }}
-'''Arda Güler''' ({{IPA|tr|aɾˈda ˈɟylæɾ|-|Arda Güler - Name.ogg}}; born 25 February 2005) is a Turkish professional footballer who plays as an [[attacking midfielder]] and [[Midfielder#winger|winger]] for {{Spanish football updater|Real Madrid}} club [[Real Madrid CF|Real Madrid]] and the [[Turkey national football team|Turkey national team]]. Known for his technical ability and skill, he is regarded as one of the best attacking midfielders in the world.<ref name="Website-1">{{Cite web |url=https://www.espn.com.in/football/story/_/id/49529114/2026-fc-100-szoboszlai-best-attacking-midfielders-men-soccer|access-date=2026-10-22|website=espn.in|title=2026 FC 100: Where does Szoboszlai rank among best attacking midfielders in men's soccer?|date=Aug 18, 2026|first=|last=ESPN}}</ref><ref>{{Cite web |title=The 15 best attacking midfielders in the world {{!}} NEWS.am Sport - All about sports |url=https://sport.news.am/eng/news/168401/the-15-best-attacking-midfielders-in-the-world.html |access-date=2026-10-28 |website=sport.news.am}}</ref><ref>{{Cite web |title=Ranked: Top 50 Best Center Midfielders in the world |url=https://www.footballcritic.com/top-players/defensive-midfielders |access-date=2026-10-28 |website=FootballCritic |language=en}}</ref><ref>{{Cite web |title=The 25 Best Attacking Midfielders in World Soccer—Ranked |url=https://www.fotmob.com/embed/news/01k06mp68sp6/25-best-attacking-midfielders-world-soccerranked |access-date=2026-10-28 |website=FotMob |language=en}}</ref>
+'''Arda Güler''' ({{IPA|tr|aɾˈda ˈɟylæɾ|-|Arda Güler - Name.ogg}}; born 25 February 2005) is a Turkish professional footballer who plays as an [[attacking midfielder]] and [[Midfielder#winger|winger]] for {{Spanish football updater|Real Madrid}} club [[Real Madrid CF|Real Madrid]] and the [[Turkey national football team|Turkey national team]]. Known for his technical ability and skill, he is regarded as one of the best attacking midfielders in the world.<ref name="Website-1">{{Cite web |url=https://www.espn.com.in/football/story/_/id/49529114/2026-fc-100-szoboszlai-best-attacking-midfielders-men-soccer|access-date=22 October 2026|website=espn.in|title=2026 FC 100: Where does Szoboszlai rank among best attacking midfielders in men's soccer?|date=18 August 2026|first=|last=ESPN}}</ref><ref>{{Cite web |title=The 15 best attacking midfielders in the world {{!}} NEWS.am Sport - All about sports |url=https://sport.news.am/eng/news/168401/the-15-best-attacking-midfielders-in-the-world.html |access-date=28 October 2026 |website=sport.news.am}}</ref><ref>{{Cite web |title=Ranked: Top 50 Best Center Midfielders in the world |url=https://www.footballcritic.com/top-players/defensive-midfielders |access-date=28 October 2026 |website=FootballCritic |language=en}}</ref><ref>{{Cite web |title=The 25 Best Attacking Midfielders in World Soccer—Ranked |url=https://www.fotmob.com/embed/news/01k06mp68sp6/25-best-attacking-midfielders-world-soccerranked |access-date=28 October 2026 |website=FotMob |language=en}}</ref>
 
 Güler began his senior career with the Turkish club [[Fenerbahçe S.K. (football)|Fenerbahçe]] in 2021, where he won the [[Turkish Cup]] in 2023. In the summer of the latter year, Güler signed with Spanish side Real Madrid. In his inaugural [[2023–24 Real Madrid CF season|season]] with the Spanish giants, he won [[2023–24 La Liga|La Liga]] and the [[2023–24 UEFA Champions League|UEFA Champions League]].
 
@@ -100,7 +100,7 @@ Güler is in a relationship with Turkish former basketball player Duru Nayman.<r
 
 ==Career statistics==
 ===Club===
-{{updated|match played 6 December 2026}}<ref name="Club Stats 1">{{cite news|title=Arda Güler @ Fenerbahçe SK|url=http://arsiv.mackolik.com/Player/Default.aspx?id=620781|publisher=mackolik.com|access-date=5 October 2022|language=Tr|archive-date=27 June 2023|archive-url=https://web.archive.org/web/20230627030442/http://arsiv.mackolik.com/Player/Default.aspx?id=620781|url-status=live}}</ref><ref name="Club Stats 2">{{cite web|title=Turkey – A.Guler – Profile|url=https://www.soccerbase.com/players/player.sd?player_id=136420&season_id=154|website=Soccerbase|access-date=23 September 2025|archive-date=19 October 2022|archive-url=https://web.archive.org/web/20221019074240/https://www.soccerbase.com/players/player.sd?player_id=136420&season_id=154|url-status=live}}</ref>
+{{updated|match played 13 December 2026}}<ref name="Club Stats 1">{{cite news|title=Arda Güler @ Fenerbahçe SK|url=http://arsiv.mackolik.com/Player/Default.aspx?id=620781|publisher=mackolik.com|access-date=5 October 2022|language=Tr|archive-date=27 June 2023|archive-url=https://web.archive.org/web/20230627030442/http://arsiv.mackolik.com/Player/Default.aspx?id=620781|url-status=live}}</ref><ref name="Club Stats 2">{{cite web|title=Turkey – A.Guler – Profile|url=https://www.soccerbase.com/players/player.sd?player_id=136420&season_id=154|website=Soccerbase|access-date=23 September 2025|archive-date=19 October 2022|archive-url=https://web.archive.org/web/20221019074240/https://www.soccerbase.com/players/player.sd?player_id=136420&season_id=154|url-status=live}}</ref>
 
 {| class="wikitable" style="text-align:center"
 |+ Appearances and goals by club, season and competition
@@ -141,13 +141,13 @@ Güler is in a relationship with Turkish former basketball player Duru Nayman.<r
 |-
 |[[2026–27 Real Madrid CF season|2026–27]]
 |La Liga
-|16||4||0||0||3{{efn|name=UCL}}||1||0||0||19||5
+|17||5||0||0||4{{efn|name=UCL}}||1||0||0||21||6
 |-
 !colspan="2"|Total
-!87!!17!!9!!2!!24!!3!!11!!1!!131!!23
+!88!!18!!9!!2!!24!!3!!11!!1!!132!!24
 |-
 !colspan="3"|Career total
-!119!!24!!14!!3!!38!!4!!11!!1!!182!!32
+!120!!25!!14!!3!!39!!4!!11!!1!!184!!33
 |}
 {{notelist}}
 

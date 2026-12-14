@@ -1,4 +1,4 @@
-<!-- Marcelo (footballer, born 1988) | revision 2026-11-23T11:56:40Z -->
+<!-- Marcelo (footballer, born 1988) | revision 2026-12-08T11:07:43Z -->
 {{Short description|Brazilian footballer (born 1988)}}
 {{protection padlock|small=yes}}
 {{Use dmy dates|date=September 2020}}
@@ -27,13 +27,13 @@
 | years3 = 2022–2023
 | clubs3 = [[Olympiacos F.C.|Olympiacos]]
 | caps3 = <!-- league games only -->5<!-- league games only -->
-| goals3 = <!-- league games only -->3<!-- league games only -->
+| goals3 = <!-- league games only -->0<!-- league games only -->
 | years4 = 2023–2024
 | clubs4 = [[Fluminense FC|Fluminense]]
 | caps4 = 43
-| goals4 = 3
+| goals4 = 2
 | total_caps = 464
-| total_goals = 36
+| total_goals = 32
 | national_years1 = 2005
 | national_team1 = [[Brazil national under-17 football team|Brazil U17]]
 | national_caps1 = 3

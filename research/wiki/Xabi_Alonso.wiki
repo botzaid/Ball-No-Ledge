@@ -1,4 +1,4 @@
-<!-- Xabi Alonso | revision 2026-12-07T07:32:42Z -->
+<!-- Xabi Alonso | revision 2026-12-12T19:33:23Z -->
 {{short description|Spanish football manager and player (born 1981)}}
 {{Use dmy dates|date=June 2025}}
 {{good article}}
@@ -455,7 +455,7 @@ Alonso is related to footballer [[Eliseo Mouriño]], who was a member of [[Argen
 |}
 
 ==Managerial statistics==
-{{updated|match played 5 December 2026}}
+{{updated|match played 12 December 2026}}
 
 {| class="wikitable" style="text-align: center;"
 |+ Managerial record by team and tenure
@@ -496,11 +496,11 @@ Alonso is related to footballer [[Eliseo Mouriño]], who was a member of [[Argen
 |align="left"|[[Chelsea F.C.|Chelsea]]
 |align="left"|1 July 2026
 |align="left"|Present
-{{WDL|17|9|2|6|for=36|against=28|diff=yes}}
+{{WDL|18|9|3|6|for=39|against=31|diff=yes}}
 |<ref name="Sofascore"/><ref name="Soccerbase"/><ref>{{Cite web|url=https://uk.soccerway.com/team/chelsea/4fGZN2oK/results/|title=Chelsea results|publisher=Soccerway|access-date=24 August 2026|archive-date=26 August 2026|archive-url=https://web.archive.org/web/20260826060146/https://uk.soccerway.com/team/chelsea/4fGZN2oK/results/|url-status=live}}</ref>
 |-
 !colspan="3"|Career Total
-{{WDLtot|289|161|62|66|for=554|against=335|diff=yes}}
+{{WDLtot|290|161|63|66|for=557|against=338|diff=yes}}
 ! 
 |}
 
@@ -547,9 +547,6 @@ Alonso is related to footballer [[Eliseo Mouriño]], who was a member of [[Argen
 *DFL-Supercup: [[2024 DFL-Supercup|2024]]<ref>{{cite news |date=17 August 2024 |title=Bayer Leverkusen battle back to beat VfB Stuttgart on penalties in Supercup |url=https://www.bundesliga.com/en/bundesliga/news/bayer-leverkusen-vfb-stuttgart-supercup-preview-live-blog-report-alonso-28479 |access-date=17 August 2024 |publisher=Bundesliga |archive-date=19 August 2024 |archive-url=https://web.archive.org/web/20240819112341/https://www.bundesliga.com/en/bundesliga/news/bayer-leverkusen-vfb-stuttgart-supercup-preview-live-blog-report-alonso-28479 |url-status=live }}</ref>
 *[[UEFA Europa League]] runner-up: [[2023–24 UEFA Europa League|2023–24]]<ref>{{cite news |date=22 May 2024 |title=Atalanta 3–0 Leverkusen: Lookman treble brings UEFA Europa League glory to Bergamo |url=https://www.uefa.com/uefaeuropaleague/news/028d-1af3bf5e7e68-7d9202792002-1000--atalanta-3-0-leverkusen-lookman-treble-brings-uefa-europ/ |publisher=UEFA |access-date=23 May 2024 |archive-date=22 May 2024 |archive-url=https://web.archive.org/web/20240522221609/https://www.uefa.com/uefaeuropaleague/news/028d-1af3bf5e7e68-7d9202792002-1000--atalanta-3-0-leverkusen-lookman-treble-brings-uefa-europ/ |url-status=live }}</ref>
 
-'''Real Madrid'''
-*[[Supercopa de España]] runner-up: [[2026 Supercopa de España|2026]]<ref name=super26>{{cite web|first=|last=|title=Barcelona vs Real Madrid Highlights, El Clasico Supercopa Final: Barcelona Beat Real Madrid 3-2 In Thriller, Clinch 1st Trophy Of Season|url=https://sports.ndtv.com/football/barcelona-vs-real-madrid-live-updates-supercopa-de-espana-final-live-score-super-cup-live-streaming-mbappe-vinicius-raphinha-lamine-yamal-10688288|access-date=12 January 2026|website=NDTV|archive-url=https://web.archive.org/web/20260113075805/https://sports.ndtv.com/football/barcelona-vs-real-madrid-live-updates-supercopa-de-espana-final-live-score-super-cup-live-streaming-mbappe-vinicius-raphinha-lamine-yamal-10688288|archive-date=13 January 2026|url-status=live}}</ref>
-
 '''Individual'''
 *[[Globe Soccer Awards#Best Coach of the Year Award|Globe Soccer Best Coach of the Year]]: 2024
 *[[Vereinigung der Vertragsfußballspieler#Coach of the Season (2010–present)|VDV Coach of the Season (Silver Bench)]]: [[2023–24 Bundesliga|2023–24]]<ref>{{cite news |date=27 May 2024 |title=Florian Wirtz ist VDV-Spieler der Saison |trans-title=Florian Wirtz is VDV Player of the Season. |url=https://www.spielergewerkschaft.de/de/vdv/news/244/Aktuelles-%7C-VDV-11-%7C-Wahlergebnisse.htm |access-date=27 May 2024 |publisher=VDV |language=de |archive-date=29 May 2024 |archive-url=https://web.archive.org/web/20240529012110/https://www.spielergewerkschaft.de/de/vdv/news/244/Aktuelles-%7C-VDV-11-%7C-Wahlergebnisse.htm |url-status=live }}</ref>
@@ -568,8 +565,10 @@ Alonso is related to footballer [[Eliseo Mouriño]], who was a member of [[Argen
 * [https://www.realmadrid.com/en-US/football/first-team/players/xabi-alonso Profile] at the Real Madrid CF website
 * [https://www.liverpoolfc.com/info/xabi-alonso Profile] at the Liverpool F.C. website
 * [https://rfef.es/es/selecciones/jugadores/xabi-alonso Profile] at the Royal Spanish Football Federation website {{in lang|es}}
-* {{FIFA player}}
-* {{UEFA player}}
+* {{Sofascore player|xabi-alonso/708|Xabi Alonso player profile}}
+* [https://www.sofascore.com/football/manager/xabi-alonso/795501 Xabi Alonso manager profile] at [[Sofascore]]
+* {{BeSoccer player|x-alonso-483|Xabi Alonso player profile}}
+* {{BeSoccer coach|xabi-alonso-19554}}
 
 {{Chelsea F.C. squad}}
 {{Premier League managers}}

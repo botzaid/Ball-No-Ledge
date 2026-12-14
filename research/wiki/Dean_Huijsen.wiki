@@ -1,4 +1,4 @@
-<!-- Dean Huijsen | revision 2026-12-06T17:13:59Z -->
+<!-- Dean Huijsen | revision 2026-12-13T22:01:56Z -->
 {{Short description|Footballer (born 2005)}}
 {{Redirect|Huijsen|the historian|Coos Huijsen}}
 {{family name hatnote|Huijsen|lang=Spanish|Wijsmuller}}
@@ -38,7 +38,7 @@
 | goals4 = 3
 | years5 = 2025–
 | clubs5 = [[Real Madrid CF|Real Madrid]]
-| caps5 = 42<!-- Only league matches -->
+| caps5 = 43<!-- Only league matches -->
 | goals5 = 3
 | national_years1 = 2021–2022
 | national_team1 = [[Netherlands national under-17 football team|Netherlands U17]]
@@ -68,7 +68,7 @@
 {{Medal|Country|{{fb|ESP}}}}
 {{Medal|Comp|[[UEFA Nations League]]}}
 {{Medal|RU|[[2025 UEFA Nations League Finals|2025 Germany]]|}}
-| club_update = 17:13, 6 December 2026 (UTC)
+| club_update = 22:01, 13 December 2026 (UTC)
 | national_team_update = 22:15, 15 November 2026 (UTC)
 }}
 '''Dean Donny Huijsen Wijsmuller''' ({{IPA|es|ˈdiŋ ˈxawsen|lang}},<ref>{{cite tweet|user=RMadridInfo|author=Real Madrid Info|number=1922791884058996970|title=Dean Huijsen about how he prefers his name to be pronounced|accessdate=16 May 2025|language=es}}</ref><ref>{{Cite web |date=10 April 2025 |title=LOS AMIGOS DE EDU {{!}} DEAN HUIJSEN {{!}} ENTREVISTA COMPLETA |trans-title=EDU'S FRIENDS {{!}} DEAN HUIJSEN {{!}} FULL INTERVIEW |url=https://www.youtube.com/watch?v=oEuiYYrJm8M&t=33s |access-date=21 September 2026 |website=[[YouTube]] |language=es|publisher=Chiringuito Inside}}</ref> {{IPA|nl|ˈdiːn ˈɦœy.sə(n)|lang}}; born 14 April 2005) is a professional [[association football|footballer]] who plays as a [[centre-back]] for {{Spanish football updater|Real Madrid}} club [[Real Madrid CF|Real Madrid]]. Born in the Netherlands, he plays for the [[Spain national football team|Spain national team]].
@@ -106,6 +106,8 @@ Huijsen made his debut for the club at the [[2025 FIFA Club World Cup]] in a [[2
 
 In February 2026, Huijsen faced allegations of racism after he reposted an image on Instagram containing derogatory comments mocking the eye shape of Asian people.<ref name=":9">{{Cite web |date=23 February 2026 |title=Real Madrid's Dean Huijsen apologises on Chinese app for offensive post |url=https://www.espn.com/soccer/story/_/id/48013184/real-madrid-dean-huijsen-apologises-weibo-chinese-friends |website=ESPN |access-date=24 February 2026}}</ref><ref name=":10">{{Cite web |date=23 February 2026 |title=Instagram repost lands Real Madrid defender in hot water in China |url=https://en.as.com/soccer/instagram-repost-lands-real-madrid-defender-in-hot-water-in-china-f202602-n/ |website=AS |language=en |access-date=24 February 2026 }}</ref> Real Madrid published an apology attributed to the player on the club's official [[Weibo]] account.<ref name=":9" /><ref name=":10" />
 
+At the start of [[2026–27 La Liga|2026–27 season]], following [[David Alaba]]'s departure, Huijsen, who previously wear no.24 shirt, inherited the club's iconic No. 4 jersey, which was once worn by [[Sergio Ramos]] and [[Fernando Hierro]].<ref>{{Cite web |date=11 August 2026 |title=Dean Huijsen shares delight over getting the number four shirt|url=https://www.managingmadrid.com/real-madrid-cf-players/111175/dean-huijsen-shares-delight-over-getting-the-number-four-shirt |publisher=Managing Madrid}}</ref>
+
 ==International career==
 ===Netherlands===
 Huijsen represented the Netherlands at various youth international levels, playing for the [[Netherlands national under-17 football team|under-17]] and [[Netherlands national under-19 football team|under-19]] national teams.<ref>{{Cite web |last=Rossi |first=Marco |date=16 March 2022 |title=Juventus, Huijsen è un gigante. E ha il vizio del gol |url=https://torino.corriere.it/calcio-giovanile/nazionali/22_marzo_16/juventus-huijsen-gigante-ha-vizio-gol-5450f1ee-a546-11ec-8f73-d81a6d7583fb.shtml |access-date=7 January 2023 |website=Corriere della Sera |language=it-IT}}</ref>
@@ -120,7 +122,7 @@ Huijsen is a physical 1.96 m-tall centre-back.<ref>{{Cite web |date=22 December 
 
 ==Career statistics==
 ===Club===
-{{updated|match played 6 December 2026}}<ref name=SW>{{Soccerway|new_id=huijsen-dean/2V3qUZAd|id=803116|access-date=14 March 2026}}</ref><ref>{{BeSoccer|id=dean-huijsen-3192199}}</ref>
+{{updated|match played 13 December 2026}}<ref name=SW>{{Soccerway|new_id=huijsen-dean/2V3qUZAd|id=803116|access-date=14 March 2026}}</ref><ref>{{BeSoccer|id=dean-huijsen-3192199}}</ref>
 
 {| class="wikitable" style="text-align:center"
 |+ Appearances and goals by club, season and competition
@@ -173,13 +175,13 @@ Huijsen is a physical 1.96 m-tall centre-back.<ref>{{Cite web |date=22 December 
 |-
 |[[2026–27 Real Madrid CF season|2026–27]]<ref>{{soccerbase season|171180|2026|access-date=9 August 2026}}</ref>
 |La Liga
-|14||1||0||0||colspan="2"|—||3{{efn|name=UCL}}||0||0||0||17||1
+|15||1||0||0||colspan="2"|—||4{{efn|name=UCL}}||0||0||0||19||1
 |-
 !colspan="2"|Total
-!42!!3!!2!!0!!colspan="2"|—!!12!!0!!6!!0!!62!!3
+!43!!3!!2!!0!!colspan="2"|—!!13!!0!!6!!0!!64!!3
 |-
 !colspan="3"|Career total
-!115!!9!!6!!0!!1!!0!!12!!0!!9!!2!!143!!11
+!116!!9!!6!!0!!1!!0!!13!!0!!9!!2!!145!!11
 |}
 {{notelist}}
 

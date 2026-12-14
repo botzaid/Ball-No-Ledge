@@ -1,4 +1,4 @@
-<!-- Marc Cucurella | revision 2026-12-06T17:15:37Z -->
+<!-- Marc Cucurella | revision 2026-12-10T09:50:43Z -->
 {{short description|Spanish footballer (born 1998)}}
 {{pp-blp|small=yes}}
 {{Distinguish|Mark Cucuzzella}}
@@ -152,7 +152,7 @@ Cucurella met his partner, Claudia Rodríguez, in 2018. The couple have three ch
 
 ==Career statistics==
 ===Club===
-{{updated|match played 6 December 2026}}<ref>{{cite web|url=https://int.soccerway.com/players/marc-cucurella-saseta/105483|title=Cucurella|website=Soccerway|publisher=Perform Group|access-date=1 May 2025}}{{dead link|date=November 2026|bot=medic}}{{cbignore|bot=medic}}</ref>
+{{updated|match played 9 December 2026}}<ref>{{cite web|url=https://int.soccerway.com/players/marc-cucurella-saseta/105483|title=Cucurella|website=Soccerway|publisher=Perform Group|access-date=1 May 2025}}{{dead link|date=November 2026|bot=medic}}{{cbignore|bot=medic}}</ref>
 
 {| class="wikitable" style="text-align: center;"
 |+ Appearances and goals by club, season and competition
@@ -234,10 +234,10 @@ Cucurella met his partner, Claudia Rodríguez, in 2018. The couple have three ch
 |[[Real Madrid CF|Real Madrid]]
 |[[2026–27 Real Madrid CF season|2026–27]]<ref name="sb2627">{{soccerbase season|105483|2026|access-date=15 June 2026}}</ref>
 |La Liga
-|16||0||0||0||colspan="2"|—||4{{efn|name=UCL}}||0||0||0||20||0
+|16||0||0||0||colspan="2"|—||5{{efn|name=UCL}}||0||0||0||21||0
 |-
 !colspan="3"|Career total
-!320!!13!!15!!2!!10!!0!!38!!2!!11!!0!!394!!17
+!320!!13!!15!!2!!10!!0!!39!!2!!11!!0!!395!!17
 |}
 {{notelist}}
 

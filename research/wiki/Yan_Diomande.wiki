@@ -1,4 +1,4 @@
-<!-- Yan Diomande | revision 2026-12-06T17:17:20Z -->
+<!-- Yan Diomande | revision 2026-12-13T18:17:57Z -->
 {{short description|Ivorian footballer (born 2006)}}
 {{pp|small=yes}} 
 {{Use dmy dates|date=August 2026}}
@@ -40,10 +40,10 @@
 | national_goals2 = 0
 | national_years3 = 2025–
 | national_team3 = [[Ivory Coast national football team|Ivory Coast]]
-| national_caps3 = 16
+| national_caps3 = 19
 | national_goals3 = 3
 | club_update = 17:17, 6 December 2026 (UTC)
-| national_team_update = 12:21, 14 November 2026 (UTC)
+| national_team_update = 23:59, 17 November 2026 (UTC)
 }}
 '''Yan Diomande''' (born 14 November 2006) is an Ivorian professional [[Association football|footballer]] who plays as a [[Midfielder#|winger]] for {{Spanish football updater|Real Madrid}} club [[Real Madrid CF|Real Madrid]] and the [[Ivory Coast national football team|Ivory Coast national team]].
 
@@ -71,7 +71,7 @@ On 7 March 2026, Diomande scored his tenth Bundesliga goal in a 2–1 victory ov
 ===Real Madrid===
 On 6 August 2026, Diomande returned to La Liga, signing for Real Madrid on a seven-year contract until 30 June 2033.<ref>{{cite news |date=6 August 2026 |title=Official Announcement: Diomande |url=https://www.realmadrid.com/en-US/news/club/announcements/comunicado-oficial-diomande-06-08-2026 |archive-url=https://web.archive.org/web/20260806140626/https://www.realmadrid.com/en-US/news/club/announcements/comunicado-oficial-diomande-06-08-2026 |archive-date=6 August 2026 |access-date=6 August 2026 |publisher=Real Madrid CF}}</ref> The transfer fee was reported at €125 million, with up to €15 million in potential add-ons.<ref>{{cite web|last1=Cortegana|first1=Mario|last2=Stafford-Bloor|first2=Sebastian|title=Real Madrid complete €140m Yan Diomande transfer from RB Leipzig on seven-year deal|url=https://www.nytimes.com/athletic/7483871/2026/08/05/yan-diomande-real-madrid-transfer-news/|publisher=The New York Times|issn=0362-4331|work=The Athletic|date=6 August 2026|access-date=6 August 2026|archive-date=6 August 2026|archive-url=https://web.archive.org/web/20260806162454/https://www.nytimes.com/athletic/7483871/2026/08/05/yan-diomande-real-madrid-transfer-news/|url-status=live}}</ref> The move made him Real Madrid's record signing, surpassing the fee paid for midfielder [[Jude Bellingham]], and the first Ivorian player to sign for ''Los Blancos''. It also broke compatriot [[Nicolas Pépé]]'s record as the [[List of most expensive association football transfers|most expensive African player in history]].<ref>{{cite web |last=Conway |first=Elizabeth |last2=Coates |first2=Charlotte |url=https://www.bbc.com/sport/football/articles/c4g3906pz65o |title=Real Madrid sign Diomande from RB Leipzig |publisher=BBC Sport |date=6 August 2026 |access-date=6 August 2026 |archive-date=7 August 2026 |archive-url=https://web.archive.org/web/20260807090026/https://www.bbc.com/sport/football/articles/c4g3906pz65o |url-status=live }}</ref> He made his debut on 22 August, coming in as a substitute for [[Arda Güler]] in a 2–1 win at [[RCD Espanyol|Espanyol]].<ref>{{cite web|last=Rindl|first=Joe|title=Debutant Espí gives Mourinho winning Real Madrid return|url=https://www.bbc.com/sport/football/live/cmwyjzndv4xnt|publisher=BBC|work=BBC Sport|date=22 August 2026|access-date=22 August 2026|archive-date=23 August 2026|archive-url=https://web.archive.org/web/20260823180042/https://www.bbc.com/sport/football/live/cmwyjzndv4xnt|url-status=live}}</ref> 
 
-On 10 October, Diomande scored his first goal for the club, which secured a 1–0 win over [[Villarreal CF|Villarreal]].<ref>{{cite web|title=Real Madrid 1–0 Villarreal: Vinícius Jr sent off for hair pull in win|url=https://www.bbc.com/sport/football/live/cx30eppd991et|publisher=BBC Sport|date=10 October 2026|access-date=11 October 2026|archive-date=11 October 2026|archive-url=https://web.archive.org/web/20261011113723/https://www.bbc.com/sport/football/live/cx30eppd991et|url-status=live}}</ref> A week later, he registered a goal and an assist in a 4–1 win against [[Sevilla FC|Sevilla]], becoming the youngest player to score and assist in the same La Liga match for the club in the 21st century, breaking a record previously held by Jude Bellingham.<ref>{{cite web |url=https://www.goal.com/en/lists/yan-diomande-breaks-jude-bellingham-record-real-madrid-sevilla/blt904fcd89286c1c61 |title=Better than Jude! Yan Diomande shatters Bellingham record as Real Madrid starlet makes history in Sevilla thrashing |publisher=Goal.com |date=19 October 2026 |access-date=20 October 2026}}</ref> Three days later, on 21 October, he scored his first [[UEFA Champions League]] goal and provided an assist for [[Kylian Mbappé]] in a 4–1 victory over former club Leipzig after coming on as a substitute for [[Vinícius Júnior]] in the 69th minute. This made him the youngest Real Madrid substitute to score and assist in a UEFA Champions League match, breaking [[Guti]]'s record set in 1999.<ref>{{cite web |url=https://sports.yahoo.com/articles/real-madrid-summer-signing-breaks-214000819.html |title=Real Madrid summer signing breaks Guti's record in win over RB Leipzig |publisher=Yahoo Sports |access-date=22 October 2026}}</ref>
+On 10 October, Diomande scored his first goal for the club, which secured a 1–0 win over [[Villarreal CF|Villarreal]].<ref>{{cite web|title=Real Madrid 1–0 Villarreal: Vinícius Jr sent off for hair pull in win|url=https://www.bbc.com/sport/football/live/cx30eppd991et|publisher=BBC Sport|date=10 October 2026|access-date=11 October 2026|archive-date=11 October 2026|archive-url=https://web.archive.org/web/20261011113723/https://www.bbc.com/sport/football/live/cx30eppd991et|url-status=live}}</ref> A week later, he registered a goal and an assist in a 4–1 win against [[Sevilla FC|Sevilla]], becoming the youngest player to score and assist in the same La Liga match for the club in the 21st century, breaking a record previously held by Jude Bellingham.<ref>{{cite web |url=https://www.goal.com/en/lists/yan-diomande-breaks-jude-bellingham-record-real-madrid-sevilla/blt904fcd89286c1c61 |title=Better than Jude! Yan Diomande shatters Bellingham record as Real Madrid starlet makes history in Sevilla thrashing |publisher=Goal.com |date=19 October 2026 |access-date=20 October 2026}}</ref> Three days later, on 21 October, he scored his first [[UEFA Champions League]] goal and provided an assist for [[Kylian Mbappé]] in a 4–1 victory over former club Leipzig after coming on as a substitute for [[Vinícius Júnior]] in the 69th minute. This made him the youngest Real Madrid substitute to score and assist in a UEFA Champions League match, breaking [[Guti]]'s record set in 1999.<ref>{{cite web |url=https://sports.yahoo.com/articles/real-madrid-summer-signing-breaks-214000819.html |title=Real Madrid summer signing breaks Guti's record in win over RB Leipzig |publisher=Yahoo Sports |access-date=22 October 2026}}</ref> With one goal in six appearances, Diomande was named the club's player of the month for November.<ref>{{cite web|title=Diomande, Mahou Five-Star Player of November|url=https://www.realmadrid.com/en-US/news/football/first-team/latest-news/diomande-jugador-cinco-estrellas-mahou-de-noviembre-11-12-2026|publisher=Real Madrid CF|date=11 December 2026|access-date=13 December 2026|archive-date=12 December 2026|archive-url=https://web.archive.org/web/20261212105304/https://www.realmadrid.com/en-US/news/football/first-team/latest-news/diomande-jugador-cinco-estrellas-mahou-de-noviembre-11-12-2026|url-status=live}}</ref>
 
 ==International career==
 [[File:Yan Diomande Cote D'Ivoire v Ecuador 14 June 2026-111.jpg|thumb|upright|Diomande playing for [[Ivory Coast national football team|Ivory Coast]] at the [[2026 FIFA World Cup]]]]
@@ -87,7 +87,7 @@ Diomande has been compared to [[Sadio Mané]] and [[Antonio Nusa]] for his direc
 
 ==Career statistics==
 ===Club===
-{{updated|match played 6 December 2026}}
+{{updated|match played 9 December 2026}}
 
 {| class=wikitable style=text-align:center
 |+ Appearances and goals by club, season and competition
@@ -119,15 +119,15 @@ Diomande has been compared to [[Sadio Mané]] and [[Antonio Nusa]] for his direc
 |[[Real Madrid CF|Real Madrid]]
 |[[2026–27 Real Madrid CF season|2026–27]]<ref>{{soccerbase season|204661|2026|access-date=21 October 2026}}</ref>
 |La Liga
-|16||3||0||0||5{{efn|name=UCL|Appearances in [[UEFA Champions League]]}}||1||0||0||21||4
+|16||3||0||0||6{{efn|name=UCL|Appearances in [[UEFA Champions League]]}}||2||0||0||22||5
 |-
 !colspan="3"|Career total
-!62!!17!!3!!1!!5!!1!!0!!0!!70!!19
+!62!!17!!3!!1!!6!!2!!0!!0!!71!!20
 |}
 {{notelist}}
 
 ===International===
-{{updated|match played 12 November 2026}}<ref name="NFT">{{NFT player|id=101347|title=Yan Diomandé}}</ref>
+{{updated|match played 17 November 2026}}<ref name="NFT">{{NFT player|id=101347|title=Yan Diomandé}}</ref>
 
 {| class="wikitable" style="text-align:center"
 |+ Appearances and goals by national team and year
@@ -136,9 +136,9 @@ Diomande has been compared to [[Sadio Mané]] and [[Antonio Nusa]] for his direc
 |rowspan="2"|[[Ivory Coast national football team|Ivory Coast]]
 |2025||7||2
 |-
-|2026||9||1
+|2026||12||1
 |-
-!colspan="2"|Total!!16!!3
+!colspan="2"|Total!!19!!3
 |}
 
 :''Scores and results list Ivory Coast's goal tally first, score column indicates score after each Diomande goal.''<ref name="NFT"/>
