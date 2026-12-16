@@ -1,4 +1,4 @@
-<!-- 2026–27 Real Madrid CF season | revision 2026-12-14T08:07:33Z -->
+<!-- 2026–27 Real Madrid CF season | revision 2026-12-16T15:53:32Z -->
 {{Infobox football club season
 |club               = [[Real Madrid CF|Real Madrid]]
 |season             = [[2026–27 in Spanish football|2026–27]]
@@ -782,8 +782,8 @@ The league fixtures were announced on 30 June 2026.<ref>{{cite press release|tit
 }}
 {{footballbox collapsible
 |round      = 20
-|date       = 10 January 2027
-|time       = {{UTZ|--:--|1}}
+|date       = 9 January 2027
+|time       = {{UTZ|21:00|1}}
 |team1      = Real Madrid
 |score      = 
 |report     = https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-ea-sports-real-madrid-levante-ud-19
@@ -1102,7 +1102,7 @@ Madrid will enter the tournament in the round of 32, as they qualified for the [
 |stadium    = [[Estadio Adolfo Suárez]]
 |location   = [[Ávila, Spain|Ávila]]
 |attendance = 
-|referee    = 
+|referee    = Manuel Jesús Orellana
 |result     = 
 }}
 
