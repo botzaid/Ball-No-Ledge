@@ -1,4 +1,4 @@
-<!-- 2026–27 Real Madrid CF season | revision 2026-12-16T15:53:32Z -->
+<!-- 2026–27 Real Madrid CF season | revision 2026-12-17T22:04:27Z -->
 {{Infobox football club season
 |club               = [[Real Madrid CF|Real Madrid]]
 |season             = [[2026–27 in Spanish football|2026–27]]
@@ -10,7 +10,7 @@
 |league             = [[La Liga]]
 |league_result      = ''[[2026–27 La Liga|2nd]]''
 |cup1               = [[Copa del Rey]]
-|cup1_result        = ''[[2026–27 Copa del Rey|Round of 32]]''
+|cup1_result        = ''[[2026–27 Copa del Rey|Round of 16]]''
 |cup2               = [[Supercopa de España]]
 |cup2_result        = ''[[2027 Supercopa de España|Semi-finals]]''
 |cup3               = {{nowrap|[[UEFA Champions League]]}}
@@ -54,7 +54,7 @@
 |socks3             = 
 |prev_season        = [[2025–26 Real Madrid CF season|2025–26]]
 |next_season        = 2027–28
-|updated            = 13 December 2026
+|updated            = 17 December 2026
 }}
 The '''2026–27 season''' is [[Real Madrid CF|Real Madrid Club de Fútbol]]'s [[List of Real Madrid CF seasons|123rd season in existence]] and the club's [[La Liga records and statistics#All-time table|96th consecutive season]] in the top flight of [[Football in Spain|Spanish football]]. In addition to the [[2026–27 La Liga|domestic league]], Real Madrid is participating in this season's editions of the [[2026–27 Copa del Rey|Copa del Rey]], the [[2027 Supercopa de España|Supercopa de España]] and the [[2026–27 UEFA Champions League|UEFA Champions League]].
 
@@ -388,10 +388,10 @@ On 9 July 2026, Real Madrid announced they would play against [[Deportivo de A C
 {{Fb overview2
 |c=3  
 |c1=[[2026–27 La Liga|La Liga]] |fm1=22 August 2026 |lm1=30 May 2027 |sr1=Matchday 1 |fp1= |w1=13|d1=1 |l1=3 |f1=44|a1=14
-|c2=[[2026–27 Copa del Rey|Copa del Rey]] |fm2=17 December 2026 |lm2= |sr2=Round of 32 |fp2= |w2=0 |d2=0 |l2=0 |f2=0 |a2=0
+|c2=[[2026–27 Copa del Rey|Copa del Rey]] |fm2=17 December 2026 |lm2= |sr2=Round of 32 |fp2= |w2=1 |d2=0 |l2=0 |f2=3 |a2=1
 |c3=[[2027 Supercopa de España|Supercopa de España]] |fm3=3 February 2027 |lm3=February 2027 |sr3=Semi-finals |fp3= |w3=0 |d3=0 |l3=0 |f3=0 |a3=0
 |c4=[[2026–27 UEFA Champions League|UEFA Champions League]] |fm4=8 September 2026|lm4= |sr4=League phase |fp4= |w4=6 |d4=0 |l4=0 |f4=22|a4=10
-|u=13 December 2026
+|u=17 December 2026
 |s=[https://www.soccerway.com/team/real-madrid/W8mj7MDD/ Soccerway]
 }}
 
@@ -1087,22 +1087,41 @@ The league fixtures were announced on 30 June 2026.<ref>{{cite press release|tit
 
 ===Copa del Rey===
 {{main|2026–27 Copa del Rey}}
-Madrid will enter the tournament in the round of 32, as they qualified for the [[2027 Supercopa de España]].
+Madrid entered the tournament in the round of 32, as they had qualified for the [[2027 Supercopa de España]].
 
 {{footballbox collapsible
 |round      = [[2026–27 Copa del Rey#Round of 32|Round of 32]]
 |date       = 17 December 2026
 |time       = {{UTZ|21:00|1}}
 |team1      = [[Real Ávila CF|Real Ávila]]
-|score      = 
+|score      = 1–3
 |report     = https://www.laliga.com/en-GB/match/temporada-2026-2027-copa-del-rey-real-avila-real-madrid-5
 |team2      = Real Madrid
-|goals1     =
-|goals2     = 
+|goals1     = [[Andriy Lunin|Lunin]] {{goal|90+1|o.g.}}
+|goals2     =
+*[[Denzel Dumfries|Dumfries]] {{goal|5}}
+*[[Carlos Espí|Espí]] {{goal|63}}
+*[[Vinícius Júnior|Vinícius]] {{goal|74}}
 |stadium    = [[Estadio Adolfo Suárez]]
 |location   = [[Ávila, Spain|Ávila]]
 |attendance = 
 |referee    = Manuel Jesús Orellana
+|result     = W
+}}
+{{footballbox collapsible
+|round      = [[2026–27 Copa del Rey#Round of 16|Round of 16]]
+|date       = 5–7 January 2027
+|time       = {{UTZ|--:--|1}}
+|team1      = TBD
+|score      = 
+|report     = 
+|team2      = TBD
+|goals1     = 
+|goals2     = 
+|stadium    = 
+|location   = 
+|attendance = 
+|referee    = 
 |result     = 
 }}
 
@@ -1314,34 +1333,36 @@ The league phase draw was held on 27 August 2026.<ref>{{cite web|url=https://www
 {{Efs start|[[2026–27 La Liga|La Liga]]|[[2026–27 Copa del Rey|Copa del Rey]]|[[2026–27 UEFA Champions League|Champions League]]|[[2027 Supercopa de España|Supercopa de España]]}}
 {{Efs player2|no=1 |pos=GK|nat=BEL|name=[[Thibaut Courtois]]                                  |16|0|0|0|6|0|0|0}}
 {{Efs player2|no=2 |pos=DF|nat=ESP|name=[[Raúl Asencio (footballer, born 2003)|Raúl Asencio]] |0|0|0|0|0|0|0|0}}
-{{Efs player2|no=3 |pos=DF|nat=BRA|name=[[Éder Militão]]                                      |2|0|0|0|2|0|0|0}}
+{{Efs player2|no=3 |pos=DF|nat=BRA|name=[[Éder Militão]]                                      |2|0|1|0|2|0|0|0}}
 {{Efs player2|no=4 |pos=DF|nat=ESP|name=[[Dean Huijsen]]                                      |15|1|0|0|4|0|0|0}}
 {{Efs player2|no=5 |pos=MF|nat=ENG|name=[[Jude Bellingham]]                                   |16|5|0|0|6|3|0|0}}
 {{Efs player2|no=6 |pos=MF|nat=FRA|name=[[Eduardo Camavinga]]                                 |15|1|0|0|4|0|0|0}}
-{{Efs player2|no=7 |pos=FW|nat=BRA|name=[[Vinícius Júnior]]                                   |13|3|0|0|5|1|0|0}}
+{{Efs player2|no=7 |pos=FW|nat=BRA|name=[[Vinícius Júnior]]                                   |13|3|1|1|5|1|0|0}}
 {{Efs player2|no=8 |pos=MF|nat=URU|name=[[Federico Valverde]]                                 |16|1|0|0|6|3|0|0}}
-{{Efs player2|no=9 |pos=FW|nat=BRA|name=[[Endrick]]                                           |6|0|0|0|3|1|0|0}}
+{{Efs player2|no=9 |pos=FW|nat=BRA|name=[[Endrick]]                                           |6|0|1|0|3|1|0|0}}
 {{Efs player2|no=10|pos=FW|nat=FRA|name=[[Kylian Mbappé]]                                     |17|15|0|0|6|8|0|0}}
 {{Efs player2|no=11|pos=FW|nat=BRA|name=[[Rodrygo]]                                           |0|0|0|0|0|0|0|0}}
-{{Efs player2|no=12|pos=DF|nat=ENG|name=[[Trent Alexander-Arnold]]                            |8|0|0|0|2|0|0|0}}
-{{Efs player2|no=13|pos=GK|nat=UKR|name=[[Andriy Lunin]]                                      |1|0|0|0|0|0|0|0}}
-{{Efs player2|no=14|pos=MF|nat=FRA|name=[[Aurélien Tchouaméni]]                               |11|0|0|0|4|0|0|0}}
+{{Efs player2|no=12|pos=DF|nat=ENG|name=[[Trent Alexander-Arnold]]                            |8|0|1|0|2|0|0|0}}
+{{Efs player2|no=13|pos=GK|nat=UKR|name=[[Andriy Lunin]]                                      |1|0|1|0|0|0|0|0}}
+{{Efs player2|no=14|pos=MF|nat=FRA|name=[[Aurélien Tchouaméni]]                               |11|0|1|0|4|0|0|0}}
 {{Efs player2|no=15|pos=MF|nat=TUR|name=[[Arda Güler]]                                        |17|5|0|0|4|1|0|0}}
 {{Efs player2|no=16|pos=DF|nat=FRA|name=[[Ibrahima Konaté]]                                   |13|0|0|0|4|0|0|0}}
 {{Efs player2|no=17|pos=DF|nat=ESP|name=[[Marc Cucurella]]                                    |16|0|0|0|6|0|0|0}}
-{{Efs player2|no=18|pos=DF|nat=ESP|name=[[Álvaro Carreras]]                                   |8|1|0|0|4|0|0|0}}
-{{Efs player2|no=19|pos=FW|nat=ESP|name=[[Carlos Espí]]                                       |12|4|0|0|4|1|0|0}}
-{{Efs player2|no=20|pos=MF|nat=POR|name=[[Bernardo Silva]]                                    |14|1|0|0|4|1|0|0}}
-{{Efs player2|no=21|pos=FW|nat=MAR|name=[[Brahim Díaz]]                                       |8|0|0|0|4|0|0|0}}
-{{Efs player2|no=22|pos=DF|nat=GER|name=[[Antonio Rüdiger]]                                   |7|2|0|0|4|1|0|0}}
-{{Efs player2|no=23|pos=DF|nat=FRA|name=[[Ferland Mendy]]                                     |1|0|0|0|0|0|0|0}}
-{{Efs player2|no=24|pos=DF|nat=NED|name=[[Denzel Dumfries]]                                   |10|0|0|0|4|0|0|0}}
+{{Efs player2|no=18|pos=DF|nat=ESP|name=[[Álvaro Carreras]]                                   |8|1|1|0|4|0|0|0}}
+{{Efs player2|no=19|pos=FW|nat=ESP|name=[[Carlos Espí]]                                       |12|4|1|1|4|1|0|0}}
+{{Efs player2|no=20|pos=MF|nat=POR|name=[[Bernardo Silva]]                                    |14|1|1|0|4|1|0|0}}
+{{Efs player2|no=21|pos=FW|nat=MAR|name=[[Brahim Díaz]]                                       |8|0|1|0|4|0|0|0}}
+{{Efs player2|no=22|pos=DF|nat=GER|name=[[Antonio Rüdiger]]                                   |7|2|1|0|4|1|0|0}}
+{{Efs player2|no=23|pos=DF|nat=FRA|name=[[Ferland Mendy]]                                     |1|0|1|0|0|0|0|0}}
+{{Efs player2|no=24|pos=DF|nat=NED|name=[[Denzel Dumfries]]                                   |10|0|1|1|4|0|0|0}}
 {{Efs player2|no=25|pos=FW|nat=CIV|name=[[Yan Diomande]]                                      |16|3|0|0|6|2|0|0}}
-{{Efs player2|no=27|pos=MF|nat=ESP|name=[[Thiago Pitarch]]                                    |2|0|0|0|0|0|0|0}}
-{{Fb cs footer|u=13 December 2026|s=[https://fbref.com/en/squads/53a2f082/2026-2027/all_comps/Real-Madrid-Stats-All-Competitions#all_stats_player_summary FBREF]|date=August 2025}}
+{{Efs player2|no=27|pos=MF|nat=ESP|name=[[Thiago Pitarch]]                                    |2|0|1|0|0|0|0|0}}
+{{Efs player2|no=40|pos=DF|nat=GHA|name=[[Oscar Naasei]]                                      |0|0|1|0|0|0|0|0}}
+{{Efs player2|no=41|pos=FW|nat=ESP|name=[[Ángel Carvajal (footballer)|Ángel Carvajal]]        |0|0|1|0|0|0|0|0}}
+{{Fb cs footer|u=17 December 2026|s=[https://fbref.com/en/squads/53a2f082/2026-2027/all_comps/Real-Madrid-Stats-All-Competitions#all_stats_player_summary FBREF]|date=August 2025}}
 
 ===Goals===
-{{Updated|13 December 2026}}
+{{Updated|17 December 2026}}
 
 {| class="wikitable" style="text-align:center;"
 |-
@@ -1359,18 +1380,18 @@ The league phase draw was held on 27 August 2026.<ref>{{cite web|url=https://www
 |2
 |align=left|{{flagicon|ENG}} [[Jude Bellingham]]||5||0||3||0||'''8'''
 |-
-|3
-|align=left|{{flagicon|TUR}} [[Arda Güler]]||5||0||1||0||'''6'''
+|rowspan=2|3
+|align=left|{{flagicon|ESP}} [[Carlos Espí]]||4||1||1||0||rowspan=2|'''6'''
 |-
-|rowspan=2|4
+|align=left|{{flagicon|TUR}} [[Arda Güler]]||5||0||1||0
+|-
+|rowspan=2|5
 |align=left|{{flagicon|CIV}} [[Yan Diomande]]||3||0||2||0||rowspan=2|'''5'''
 |-
-|align=left|{{flagicon|ESP}} [[Carlos Espí]]||4||0||1||0
+|align=left|{{flagicon|BRA}} [[Vinícius Júnior]]||3||1||1||0
 |-
-|rowspan=2|6
-|align=left|{{flagicon|URU}} [[Federico Valverde]]||1||0||3||0||rowspan=2|'''4'''
-|-
-|align=left|{{flagicon|BRA}} [[Vinícius Júnior]]||3||0||1||0
+|7
+|align=left|{{flagicon|URU}} [[Federico Valverde]]||1||0||3||0||'''4'''
 |-
 |8
 |align=left|{{flagicon|GER}} [[Antonio Rüdiger]]||2||0||1||0||'''3'''
@@ -1378,10 +1399,12 @@ The league phase draw was held on 27 August 2026.<ref>{{cite web|url=https://www
 |9
 |align=left|{{flagicon|POR}} [[Bernardo Silva]]||1||0||1||0||'''2'''
 |-
-|rowspan=4|10
-|align=left|{{flagicon|FRA}} [[Eduardo Camavinga]]||1||0||0||0||rowspan=4|'''1'''
+|rowspan=5|10
+|align=left|{{flagicon|FRA}} [[Eduardo Camavinga]]||1||0||0||0||rowspan=5|'''1'''
 |-
 |align=left|{{flagicon|ESP}} [[Álvaro Carreras]]||1||0||0||0
+|-
+|align=left|{{flagicon|NED}} [[Denzel Dumfries]]||0||1||0||0
 |-
 |align=left|{{flagicon|BRA}} [[Endrick]]||0||0||1||0
 |-
@@ -1390,7 +1413,7 @@ The league phase draw was held on 27 August 2026.<ref>{{cite web|url=https://www
 |align=center colspan=2|''Own goals''||2||0||0||0||'''2'''
 |-
 !colspan=2|Total
-!44||0||22||0||66
+!44||3||22||0||69
 |}
 {{small|Source: [https://fbref.com/en/squads/53a2f082/2026-2027/all_comps/Real-Madrid-Stats-All-Competitions#all_stats_player_summary FBREF]}}
 
@@ -1409,7 +1432,7 @@ The league phase draw was held on 27 August 2026.<ref>{{cite web|url=https://www
 |}
 
 ===Clean sheets===
-{{Updated|13 December 2026}}
+{{Updated|17 December 2026}}
 
 {| class="wikitable" style="text-align:center;"
 |-
@@ -1449,7 +1472,7 @@ The league phase draw was held on 27 August 2026.<ref>{{cite web|url=https://www
 {{Fb disc player 3|p=[[Andriy Lunin]]        |nb=UKR|n=13|pos=GK|yc1=1 |syc1=0 |rc1=0 |yc2=0 |syc2=0 |rc2=0 |yc3=0 |syc3=0 |rc3=0 |yc4=0 |syc4=0 |rc4=0}}
 {{Fb disc player 3|p=[[Arda Güler]]          |nb=TUR|n=15|pos=MF|yc1=1 |syc1=0 |rc1=0 |yc2=0 |syc2=0 |rc2=0 |yc3=0 |syc3=0 |rc3=0 |yc4=0 |syc4=0 |rc4=0}}
 {{Fb disc player 3|p=[[Carlos Espí]]         |nb=ESP|n=19|pos=FW|yc1=1 |syc1=0 |rc1=0 |yc2=0 |syc2=0 |rc2=0 |yc3=0 |syc3=0 |rc3=0 |yc4=0 |syc4=0 |rc4=0}}
-{{Fb disc footer 3|s=[https://fbref.com/en/squads/53a2f082/2026-2027/all_comps/Real-Madrid-Stats-All-Competitions#all_stats_standard FBREF]|u=13 December 2026|date=August 2025}}
+{{Fb disc footer 3|s=[https://fbref.com/en/squads/53a2f082/2026-2027/all_comps/Real-Madrid-Stats-All-Competitions#all_stats_standard FBREF]|u=17 December 2026|date=August 2025}}
 
 ==Awards==
 ===Monthly awards===
