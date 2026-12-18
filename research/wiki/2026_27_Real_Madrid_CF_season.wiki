@@ -1,4 +1,4 @@
-<!-- 2026–27 Real Madrid CF season | revision 2026-12-17T22:45:23Z -->
+<!-- 2026–27 Real Madrid CF season | revision 2026-12-18T12:27:06Z -->
 {{Infobox football club season
 |club               = [[Real Madrid CF|Real Madrid]]
 |season             = [[2026–27 in Spanish football|2026–27]]
@@ -21,7 +21,7 @@
 |lowest_attendance  = {{nowrap|68,106 vs [[CA Osasuna|Osasuna]]}}
 |average_attendance = {{Round|{{Average|72226|74799|71898|75242|73907|74241|69053|68106}}|0}}
 |biggest_win        = 5–0 vs Osasuna
-|biggest_defeat     = 0–1 vs [[Real Betis]]<br>{{Nowrap|1–2 vs [[Atlético Madrid]]}}<br>1–2 vs Alavés
+|biggest_defeat     = 0–1 vs [[Real Betis]]<br>{{Nowrap|1–2 vs [[Atlético Madrid]]}}<br>1–2 vs [[Deportivo Alavés|Alavés]]
 |pattern_la1        = _realmadrid2627h
 |pattern_b1         = _realmadrid2627h
 |pattern_ra1        = _realmadrid2627h  
@@ -1104,7 +1104,7 @@ Madrid entered the tournament in the round of 32, as they had qualified for the 
 *[[Vinícius Júnior|Vinícius]] {{goal|74}}
 |stadium    = [[Estadio Adolfo Suárez]]
 |location   = [[Ávila, Spain|Ávila]]
-|attendance = 
+|attendance = 9,000
 |referee    = Manuel Jesús Orellana
 |result     = W
 }}
@@ -1112,14 +1112,14 @@ Madrid entered the tournament in the round of 32, as they had qualified for the 
 |round      = [[2026–27 Copa del Rey#Round of 16|Round of 16]]
 |date       = 5–7 January 2027
 |time       = {{UTZ|--:--|1}}
-|team1      = TBD
+|team1      = [[CE Europa|Europa]]
 |score      = 
 |report     = 
-|team2      = TBD
+|team2      = Real Madrid
 |goals1     = 
 |goals2     = 
-|stadium    = 
-|location   = 
+|stadium    = [[Nou Sardenya]]
+|location   = [[Barcelona]]
 |attendance = 
 |referee    = 
 |result     = 
