@@ -1,4 +1,4 @@
-<!-- List of Real Madrid CF players | revision 2026-12-17T21:58:44Z -->
+<!-- List of Real Madrid CF players | revision 2026-12-18T00:51:48Z -->
 {{Short description|none}}
 [[File:Raul Gonzalez 10mar2007 (cropped).jpg|thumb|upright|[[Raúl González|Raúl]] is Real Madrid's all-time appearance record holder.]]
 [[File:Cristiano Ronaldo, 2012 2.JPG|thumb|upright|[[Cristiano Ronaldo]] is Real Madrid's all-time record goalscorer.]]
@@ -8,7 +8,7 @@
 
 Real Madrid has employed numerous famous players, with four [[FIFA World Player of the Year]], twelve [[Ballon d'Or]]/[[FIFA Ballon d'Or]], four [[European Golden Shoe]] and three [[FIFA Club World Cup]] [[List of FIFA Club World Cup awards#Golden Ball|Golden Ball]] winners among the previous and current club players.
 
-As of 22 August 2026, a total of 806 players have played at least one official match for Real Madrid throughout history. [[Raúl (footballer)|Raúl]] is the player with the most appearances, with 741 matches, while more than 100 players have played only one match. In terms of minutes played, [[Iker Casillas]] has the most with 64,920 minutes, while the player with the fewest minutes is [[Pedro Mosquera]], who played just one minute. Alongside Spain, players from 46 different nationalities have played for Real Madrid. Argentinians are the most represented with 34 players throughout history, followed by Brazilians with 28 players, and then the French with 22 players.
+As of 17 December 2026, a total of 808 players have played at least one official match for Real Madrid throughout history. [[Raúl (footballer)|Raúl]] is the player with the most appearances, with 741 matches, while more than 100 players have played only one match. In terms of minutes played, [[Iker Casillas]] has the most with 64,920 minutes, while the player with the fewest minutes is [[Pedro Mosquera]], who played just one minute. Alongside Spain, players from 46 different nationalities have played for Real Madrid. Argentinians are the most represented with 34 players throughout history, followed by Brazilians with 28 players, and then the French with 22 players.
 
 ==Key==
 ===General===
@@ -2568,6 +2568,9 @@ As of 22 August 2026, a total of 806 players have played at least one official m
 |-
 | align="left" | {{flagicon|ESP}} '''[[Manu Serrano]]'''
 | DF || style=background:#ffddff;" | 2025– || {{hs|0}}— || '''1''' || 0 || 0 || 
+|-
+| align="left" | {{flagicon|ESP}} '''[[Ángel Carvajal (footballer)|Ángel Carvajal]]'''
+| FW || style=background:#ffddff;" | 2026– || {{hs|0}}— || '''1''' || 0 || 0 || 
 |-
 | align="left" | {{flagicon|GHA}} '''[[Oscar Naasei]]'''
 | DF || style=background:#ffddff;" | 2026– || {{hs|0}}— || '''1''' || 0 || 0 || 
