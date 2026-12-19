@@ -1,4 +1,4 @@
-<!-- 2026–27 Real Madrid CF season | revision 2026-12-18T12:27:06Z -->
+<!-- 2026–27 Real Madrid CF season | revision 2026-12-18T17:11:33Z -->
 {{Infobox football club season
 |club               = [[Real Madrid CF|Real Madrid]]
 |season             = [[2026–27 in Spanish football|2026–27]]
@@ -1114,7 +1114,7 @@ Madrid entered the tournament in the round of 32, as they had qualified for the 
 |time       = {{UTZ|--:--|1}}
 |team1      = [[CE Europa|Europa]]
 |score      = 
-|report     = 
+|report     = https://www.laliga.com/en-GB/match/temporada-2026-2027-copa-del-rey-ce-europa-real-madrid-6
 |team2      = Real Madrid
 |goals1     = 
 |goals2     = 
