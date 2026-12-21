@@ -1,4 +1,4 @@
-<!-- List of Real Madrid CF players | revision 2026-12-19T12:04:17Z -->
+<!-- List of Real Madrid CF players | revision 2026-12-21T00:53:41Z -->
 {{Short description|none}}
 [[File:Raul Gonzalez 10mar2007 (cropped).jpg|thumb|upright|[[Raúl González|Raúl]] is Real Madrid's all-time appearance record holder.]]
 [[File:Cristiano Ronaldo, 2012 2.JPG|thumb|upright|[[Cristiano Ronaldo]] is Real Madrid's all-time record goalscorer.]]
@@ -63,7 +63,7 @@ As of 17 December 2026, a total of 808 players have played at least one official
 |}
 
 ==List of players==
-''Information correct as of the match played on 17 December 2026. '''Bold''' denotes an active player for the club.''
+''Information correct as of the match played on 20 December 2026. '''Bold''' denotes an active player for the club.''
 [[File:Raúl González footballer.jpg|thumb|upright|right|[[Raúl (footballer)|Raúl]] in 1995]]
 [[File:CasillasReal cropped.jpg|thumb|upright|right|[[Iker Casillas]] in 2010]]
 [[File:Cristiano Ronaldo 4609.jpg|thumb|upright|right|[[Cristiano Ronaldo]] in 2012]]
@@ -237,10 +237,10 @@ As of 17 December 2026, a total of 808 players have played at least one official
 | FW || 1953–1964 || {{hs|0}}— || '''396''' || 308 || 137 || {{ref label|ballon|<small>d'Or</small>|a}}{{ref label|Pichichi|<small>Pichichi</small>|c}}{{ref label|Di Stefano|E|}}{{ref label|Manager|<small>Manager</small>|j}}
 |-
 | align="left" | {{flagicon|URU}} '''[[Federico Valverde]]'''
-| MF || style=background:#ffddff;" | 2018– || {{hs|0}}— || '''394''' || 45 || 46 ||
+| MF || style=background:#ffddff;" | 2018– || {{hs|0}}— || '''395''' || 45 || 46 ||
 |-
 | align="left" | {{flagicon|BRA}} '''[[Vinícius Júnior]]'''
-| FW || style=background:#ffddff;" | 2018– || {{hs|0}}— || '''393''' || 133 || 88 || {{ref label|fifa|<small>FIFA</small>|g}}
+| FW || style=background:#ffddff;" | 2018– || {{hs|0}}— || '''394''' || 133 || 88 || {{ref label|fifa|<small>FIFA</small>|g}}
 |-
 | align="left" | {{flagicon|ESP|1977}} [[Ricardo Gallego]]
 | MF || style=background:#ffddff;" | 1980–1989 || {{hs|0}}— || '''372''' || 28 || 29 ||
@@ -258,7 +258,7 @@ As of 17 December 2026, a total of 808 players have played at least one official
 | DF || 2011–2021 || {{hs|0}}— || '''360''' || 17 || 7 ||
 |-
 | align="left" | {{flagicon|BEL}} '''[[Thibaut Courtois]]'''
-| GK || 2018– || {{hs|0}}— || '''355''' || 0 || 2 || {{ref label|Zamora|<small>Zamora</small>|l}}
+| GK || 2018– || {{hs|0}}— || '''356''' || 0 || 2 || {{ref label|Zamora|<small>Zamora</small>|l}}
 |-
 | align="left" | {{flagicon|ESP}} [[Isco]]
 | MF || 2013–2022 || {{hs|0}}— || '''353''' || 53 || 54 ||
@@ -330,7 +330,7 @@ As of 17 December 2026, a total of 808 players have played at least one official
 | MF || 2000–2005 || {{hs|0}}— || '''245''' || 58 || 84 || {{ref label|ballon|<small>d'Or</small>|c}}{{ref label|fifa|<small>FIFA</small>|a}}{{ref label|Figo|M|}}
 |-
 | align="left" | {{flagicon|FRA}} '''[[Eduardo Camavinga]]'''
-| MF || 2021– || {{hs|0}}— || '''242''' || 7 || 12 || 
+| MF || 2021– || {{hs|0}}— || '''243''' || 7 || 12 || 
 |-
 | align="left" | {{flagicon|ESP}} [[Álvaro Arbeloa]]
 | DF || style=background:#ffddff;" | 2004–2006<br />2009–2016 || {{hs|0}}— || '''238''' || 6 || 10 || {{ref label|Manager|<small>Manager</small>|t}}
@@ -381,7 +381,7 @@ As of 17 December 2026, a total of 808 players have played at least one official
 | DF || 2019– || {{hs|0}}— || '''212'' || 6 || 9 ||
 |-
 | align="left" | {{flagicon|FRA}} '''[[Aurélien Tchouaméni]]'''
-| MF || 2022– || {{hs|0}}— || '''211''' || 7 || 9 ||
+| MF || 2022– || {{hs|0}}— || '''212''' || 7 || 9 ||
 |-
 | align="left" | {{flagicon|ARG}} [[Santiago Solari]]
 | FW || 2000–2005 || {{hs|0}}— || '''209''' || 22 || 17 || {{ref label|Manager|<small>Manager</small>|r}}
@@ -393,7 +393,7 @@ As of 17 December 2026, a total of 808 players have played at least one official
 | DF || 2019– || {{hs|0}}— || '''199''' || 14 || 5 ||
 |-
 | align="left" | {{flagicon|GER}} '''[[Antonio Rüdiger]]'''
-| DF || 2022– || {{hs|0}}— || '''193''' || 11 || 2 ||
+| DF || 2022– || {{hs|0}}— || '''194''' || 11 || 2 ||
 |-
 | align="left" | {{flagicon|ARG}} [[Roberto Martínez (footballer, born 1946)|Roberto Martínez]]
 | FW || 1974–1980 || {{hs|0}}— || '''192''' || 61 || 14 ||
@@ -449,11 +449,11 @@ As of 17 December 2026, a total of 808 players have played at least one official
 | align="left" | {{flagicon|ESP}} [[Francisco Pavón]]
 | DF || style=background:#ffddff;" | 2000–2007 || {{hs|0}}— || '''167''' || 3 || 1 ||
 |-
+| align="left" | {{flagicon|ENG}} '''[[Jude Bellingham]]'''
+| MF || 2023– || {{hs|0}}— || '''163''' || 55 || 39 || 
+|-
 | align="left" | {{flagicon|Costa Rica}} [[Keylor Navas]]
 | GK || 2014–2019 || {{hs|0}}— || '''162''' || 0 || 0 ||
-|-
-| align="left" | {{flagicon|ENG}} '''[[Jude Bellingham]]'''
-| MF || 2023– || {{hs|0}}— || '''162''' || 54 || 39 || 
 |-
 | align="left" | {{flagicon|GER}} [[Sami Khedira]]
 | MF || 2010–2015 || {{hs|0}}— || '''161''' || 9 || 13 ||
@@ -533,11 +533,11 @@ As of 17 December 2026, a total of 808 players have played at least one official
 | align="left" | {{flagicon|ARG}} [[Juan Carlos Touriño]] †
 | DF || 1970–1976 || {{hs|0}}— || '''134''' || 0 || 4 ||
 |-
+| align="left" | {{flagicon|TUR}} '''[[Arda Güler]]'''
+| MF || 2023– || {{hs|0}}— || '''134''' || 24 || 36 ||
+|-
 | align="left" | {{flagicon|ESP}} [[Raúl Bravo]]
 | DF || style=background:#ffddff;" | 2001–2007 || {{hs|0}}— || '''133''' || 4 || 5 ||
-|-
-| align="left" | {{flagicon|TUR}} '''[[Arda Güler]]'''
-| MF || 2023– || {{hs|0}}— || '''133''' || 24 || 35 ||
 |-
 | align="left" | {{flagicon|AUT}} [[David Alaba]]
 | DF || 2021–2026 || {{hs|0}}— || '''131''' || 5 || 9 ||
@@ -546,7 +546,7 @@ As of 17 December 2026, a total of 808 players have played at least one official
 | MF || style=background:#ffddff;" | 1978–1983 || {{hs|0}}— || '''128''' || 37 || 13 ||
 |-
 | align="left" | {{flagicon|FRA}} '''[[Kylian Mbappé]]'''
-| FW || 2024– || {{hs|0}}— || '''126''' || 109 || 16 || {{ref label|Pichichi|<small>Pichichi</small>|p}}{{ref label|Golden Shoe|<small>Golden Shoe</small>|d}}
+| FW || 2024– || {{hs|0}}— || '''127''' || 111 || 17 || {{ref label|Pichichi|<small>Pichichi</small>|p}}{{ref label|Golden Shoe|<small>Golden Shoe</small>|d}}
 |-
 | align="left" | {{flagicon|ESP|1945}} [[Joaquín Oliva]] †
 | DF || 1950–1957 || {{hs|0}}— || '''125''' || 0 || ||
@@ -1004,14 +1004,14 @@ As of 17 December 2026, a total of 808 players have played at least one official
 | align="left" | {{flagicon|ESP}} [[Gonzalo García (footballer, born 2004)|Gonzalo García]]
 | FW || style=background:#ffddff;" | 2023–2026 || {{hs|0}}— || '''51''' || 13 || 5 ||
 |-
+| align="left" | {{flagicon|BRA}} '''[[Endrick (footballer, born 2006)|Endrick]]'''
+| FW || 2024– || {{hs|0}}— || '''51''' || 8 || 1 ||
+|-
 | align="left" | {{flagicon|ESP|1938}} [[:gl:Rafael Yunta|Rafael Yunta]] †
 | MF || 1944–1948 || {{hs|0}}— || '''50''' || 18 || ||
 |-
 | align="left" | {{flagicon|ESP|1945}} [[José Luis Pérez-Payá|Pérez Payá]] †
 | FW || 1953–1957 || {{hs|0}}— || '''50''' || 24 || ||
-|-
-| align="left" | {{flagicon|BRA}} '''[[Endrick (footballer, born 2006)|Endrick]]'''
-| FW || 2024– || {{hs|0}}— || '''50''' || 8 || 1 ||
 |-
 | align="left" | {{flagicon|DEN}} [[Thomas Gravesen]]
 | MF || 2004–2006 || {{hs|0}}— || '''49''' || 1 || 0 ||
@@ -1031,14 +1031,14 @@ As of 17 December 2026, a total of 808 players have played at least one official
 | align="left" | {{flagicon|FRA|1880}} [[Louis Hon]] †
 | DF || 1950–1953 || {{hs|0}}— || '''47''' || 0 || 1 ||
 |-
+| align="left" | {{flagicon|ENG}} '''[[Trent Alexander-Arnold]]'''
+| DF || 2025– || {{hs|0}}— || '''47''' || 0 || 7 ||
+|-
 | align="left" | {{flagicon|ESP|1945}} [[Felo (footballer, born 1936)|Felo]]
 | MF || 1959–1965 || {{hs|0}}— || '''46''' || 4 || 3 ||
 |-
 | align="left" | {{flagicon|ESP}} [[José Manuel Ochotorena|José Ochotorena]] †
 | GK || style=background:#ffddff;" | 1981–1988 || {{hs|0}}— || '''46''' || 0 || 0 ||
-|-
-| align="left" | {{flagicon|ENG}} '''[[Trent Alexander-Arnold]]'''
-| DF || 2025– || {{hs|0}}— || '''46''' || 0 || 7 ||
 |-
 | align="left" | {{flagicon|ESP|1874}} [[Rafael Morera]] †
 | MF || 1928–1931 || {{hs|0}}— || '''45''' || 16 || 6 ||
@@ -1274,6 +1274,12 @@ As of 17 December 2026, a total of 808 players have played at least one official
 | align="left" | {{flagicon|FRA}} [[Théo Hernandez]]
 | DF || 2017–2018 || {{hs|0}}— || '''23''' || 0 || 3 ||
 |-
+| align="left" | {{flagicon|ESP}} '''[[Marc Cucurella]]'''
+| DF || 2026– || {{hs|0}}— || '''23''' || 0 || 1 || 
+|-
+| align="left" | {{flagicon|CIV}} '''[[Yan Diomande]]'''
+| FW || 2026– || {{hs|0}}— || '''23''' || 5 || 6 || {{ref label|Diomande|R|}}
+|-
 | align="left" | {{flagicon|ESP|1945}} [[:es:José Mariscal|José Mariscal]] †
 | DF || 1948–1950 || {{hs|0}}— || '''22''' || 0 || ||
 |-
@@ -1291,12 +1297,6 @@ As of 17 December 2026, a total of 808 players have played at least one official
 |-
 | align="left" | {{flagicon|ESP}} [[Sergio Reguilón]]
 | DF || style=background:#ffddff;" | 2018–2019 || {{hs|0}}— || '''22''' || 0 || 3 ||
-|-
-| align="left" | {{flagicon|ESP}} '''[[Marc Cucurella]]'''
-| DF || 2026– || {{hs|0}}— || '''22''' || 0 || 1 || 
-|-
-| align="left" | {{flagicon|CIV}} '''[[Yan Diomande]]'''
-| FW || 2026– || {{hs|0}}— || '''22''' || 5 || 6 || {{ref label|Diomande|R|}}
 |-
 | align="left" | {{flagicon|ESP|1945}} [[:es:Antonio Ortiz Alonso|Antonio Ortiz Alonso]] †
 | MF || 1947–1948 || {{hs|0}}— || '''21''' || 0 || ||
@@ -1337,6 +1337,9 @@ As of 17 December 2026, a total of 808 players have played at least one official
 | align="left" | {{flagicon|ESP}} [[Kepa Arrizabalaga]]
 | GK || 2023–2024 || {{hs|0}}— || '''20''' || 0 || 0 ||
 |-
+| align="left" | {{flagicon|POR}} '''[[Bernardo Silva]]'''
+| MF || 2026– || {{hs|0}}— || '''20''' || 2 || 1 || 
+|-
 | align="left" | {{flagicon|BRA}} [[Didi (footballer, born 1928)|Didi]] †
 | MF || 1959–1960 || {{hs|0}}— || '''19''' || 6 || 6 ||
 |-
@@ -1355,9 +1358,6 @@ As of 17 December 2026, a total of 808 players have played at least one official
 | align="left" | {{flagicon|Bosnia and Herzegovina}} [[Elvir Baljić]]
 | FW || 1999–2002 || {{hs|0}}— || '''19''' || 1 || 1 ||
 |-
-| align="left" | {{flagicon|POR}} '''[[Bernardo Silva]]'''
-| MF || 2026– || {{hs|0}}— || '''19''' || 2 || 1 || 
-|-
 | align="left" | {{flagicon|ESP|1938}} [[Isidro Rovira]] †
 | MF || 1941–1943 || {{hs|0}}— || '''18''' || 1 || ||
 |-
@@ -1366,6 +1366,9 @@ As of 17 December 2026, a total of 808 players have played at least one official
 |-
 | align="left" | {{flagicon|ESP}} '''[[Thiago Pitarch]]'''
 | MF || style=background:#ffddff;" | 2025– || {{hs|0}}— || '''18''' || 0 || 2 ||
+|-
+| align="left" | {{flagicon|FRA}} '''[[Ibrahima Konaté]]'''
+| DF || 2026– || {{hs|0}}— || '''18''' || 0 || 0 || 
 |-
 | align="left" | {{flagicon|ESP|1874}} [[José Cabo]] †
 | GK || 1928–1929 || {{hs|0}}— || '''17''' || 0 || 0 ||
@@ -1391,9 +1394,6 @@ As of 17 December 2026, a total of 808 players have played at least one official
 | align="left" | {{flagicon|Morocco}} [[Achraf Hakimi]]
 | DF || style=background:#ffddff;" | 2017–2018 || {{hs|0}}— || '''17''' || 2 || 1 ||
 |-
-| align="left" | {{flagicon|FRA}} '''[[Ibrahima Konaté]]'''
-| DF || 2026– || {{hs|0}}— || '''17''' || 0 || 0 || 
-|-
 | align="left" | {{flagicon|ESP}} '''[[Carlos Espí]]'''
 | FW || 2026– || {{hs|0}}— || '''17''' || 6 || 0 ||
 |-
@@ -1402,6 +1402,9 @@ As of 17 December 2026, a total of 808 players have played at least one official
 |-
 | align="left" | {{flagicon|ESP}} [[Rubén González (footballer, born 1982)|Rubén González]]
 | DF || 2000–2004 || {{hs|0}}— || '''16''' || 0 || 1 ||
+|-
+| align="left" | {{flagicon|NED}} '''[[Denzel Dumfries]]'''
+| DF || 2026– || {{hs|0}}— || '''16''' || 1 || 1 || 
 |-
 | align="left" | {{flagicon|ARG}} [[Sotero Aranguren]] †
 | FW || 1912–1917 || {{hs|0}}— || '''15''' || 3 || 3 ||
@@ -1426,9 +1429,6 @@ As of 17 December 2026, a total of 808 players have played at least one official
 |-
 | align="left" | {{flagicon|ESP}} [[Sergio Canales]]
 | MF || 2010–2011 || {{hs|0}}— || '''15''' || 0 || 1 ||
-|-
-| align="left" | {{flagicon|NED}} '''[[Denzel Dumfries]]'''
-| DF || 2026– || {{hs|0}}— || '''15''' || 1 || 1 || 
 |-
 | align="left" | {{flagicon|FRA|1880}} [[Enrique Normand]] †
 | MF || 1902–1908<br />1909–1915 || {{hs|0}}— || '''14''' || 0 || ||
@@ -2557,6 +2557,7 @@ As of 17 December 2026, a total of 808 players have played at least one official
 |-
 | align="left" | {{flagicon|ESP}} [[Fran González (footballer, born 2005)|Fran González]]
 | GK || style=background:#ffddff;" | 2024–2026 || {{hs|0}}— || '''1''' || 0 || 0 || 
+|-
 | align="left" | {{flagicon|ESP}} [[Víctor Valdepeñas]]
 | DF || style=background:#ffddff;" | 2025–2026 || {{hs|0}}— || '''1''' || 0 || 0 || 
 |-
