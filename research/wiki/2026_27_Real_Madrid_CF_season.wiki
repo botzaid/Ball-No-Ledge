@@ -1,4 +1,4 @@
-<!-- 2026–27 Real Madrid CF season | revision 2026-12-20T22:10:02Z -->
+<!-- 2026–27 Real Madrid CF season | revision 2026-12-21T19:21:14Z -->
 {{Infobox football club season
 |club               = [[Real Madrid CF|Real Madrid]]
 |season             = [[2026–27 in Spanish football|2026–27]]
@@ -1112,8 +1112,8 @@ Madrid entered the tournament in the round of 32, as they had qualified for the 
 }}
 {{footballbox collapsible
 |round      = [[2026–27 Copa del Rey#Round of 16|Round of 16]]
-|date       = 5–7 January 2027
-|time       = {{UTZ|--:--|1}}
+|date       = 6 January 2027
+|time       = {{UTZ|21:00|1}}
 |team1      = [[CE Europa|Europa]]
 |score      = 
 |report     = https://www.laliga.com/en-GB/match/temporada-2026-2027-copa-del-rey-ce-europa-real-madrid-6
