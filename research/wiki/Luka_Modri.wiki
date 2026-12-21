@@ -1,4 +1,4 @@
-<!-- Luka Modrić | revision 2026-12-13T21:46:21Z -->
+<!-- Luka Modrić | revision 2026-12-19T19:03:18Z -->
 {{short description|Croatian footballer (born 1985)}}
 {{pp-pc}}
 {{Use British English|date=October 2026}}
@@ -40,7 +40,7 @@
 | goals5 = 30
 | years6 = 2025–
 | clubs6 = [[AC Milan]]
-| caps6 = 48
+| caps6 = 49
 | goals6 = 2
 | national_years1 = 2001
 | national_team1 = [[Croatia national under-15 football team|Croatia U15]]
@@ -66,7 +66,7 @@
 | national_team6 = [[Croatia national football team|Croatia]]
 | national_caps6 = [[List of men's footballers with 100 or more international caps|208]]
 | national_goals6 = 30
-| club_update = 22:14, 13 December 2026 (UTC)
+| club_update = 22:14, 19 December 2026 (UTC)
 | national_team_update = 15 November 2026 (UTC)
 | medal_templates = {{MedalSport|Men's [[Association football|football]]}}
 {{Medal|Country|{{fb|CRO}}}}
@@ -335,7 +335,7 @@ Modrić was called to testify in an [[embezzlement]] and [[tax evasion]] trial i
 
 ==Career statistics==
 ===Club===
-{{updated|match played 13 December 2026}}<ref name=SS/>
+{{updated|match played 19 December 2026}}<ref name=SS/>
 
 {| class="wikitable" style="text-align:center"
 |+ Appearances and goals by club, season and competition
@@ -467,13 +467,13 @@ Modrić was called to testify in an [[embezzlement]] and [[tax evasion]] trial i
 |-
 |[[2026–27 AC Milan season|2026–27]]
 |Serie A
-|14||0||0||0||colspan="2"|—||3{{efn|name=UEL}}||0||colspan="2"|—||17||0
+|15||0||0||0||colspan="2"|—||3{{efn|name=UEL}}||0||colspan="2"|—||18||0
 |-
 !colspan="2"|Total
-!48!!2!!2!!0!!colspan="2"|—!!3!!0!!1!!0!!54!!2
+!49!!2!!2!!0!!colspan="2"|—!!3!!0!!1!!0!!55!!2
 |-
 !colspan="3"|Career total
-!706!!83!!67!!5!!4!!0!!170!!14!!37!!4!!984!!106
+!707!!83!!67!!5!!4!!0!!170!!14!!37!!4!!985!!106
 |}
 {{notelist}}
 

@@ -1,4 +1,4 @@
-<!-- 2025–26 Real Madrid CF season | revision 2026-11-28T14:50:38Z -->
+<!-- 2025–26 Real Madrid CF season | revision 2026-12-17T22:00:32Z -->
 {{Infobox football club season
 |club               = [[Real Madrid CF|Real Madrid]]
 |season             = [[2025–26 in Spanish football|2025–26]]
@@ -1119,7 +1119,7 @@ Madrid entered the tournament in the round of 32, as they had qualified for the 
 }}
 {{footballbox collapsible
 |round      = [[2025–26 Copa del Rey#Round of 16|Round of 16]]
-|date       = 14 January 2026	
+|date       = 14 January 2026
 |time       = {{UTZ|21:00|1}}
 |team1      = [[Albacete Balompié|Albacete]]
 |score      = 3–2

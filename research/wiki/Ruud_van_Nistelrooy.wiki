@@ -1,6 +1,7 @@
-<!-- Ruud van Nistelrooy | revision 2026-12-10T08:34:44Z -->
+<!-- Ruud van Nistelrooy | revision 2026-12-20T22:26:17Z -->
 {{short description|Dutch professional footballer and manager}}
-{{family name hatnote|lang=Dutch|van Nistelrooy|wrong=Nistelrooy|Nistelrooy}}
+{{Dutch name capitalization|Van Nistelrooy}}
+{{family name hatnote|lang=Dutch|Van Nistelrooy|wrong=Nistelrooy|Nistelrooy}}
 {{Redirect2|van Nistelrooy|van Nistelrooij|the politician|Lambert van Nistelrooij}}
 {{Redirect|Nistelrooy|the Malaysian footballer|Gabriel Nistelrooy}}
 {{Use dmy dates|date=April 2025}}

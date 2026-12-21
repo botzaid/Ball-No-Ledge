@@ -1,13 +1,13 @@
-<!-- Júlio Baptista | revision 2026-12-09T09:39:50Z -->
+<!-- Júlio Baptista | revision 2026-12-18T17:43:58Z -->
 {{short description|Brazilian footballer}}
 {{Use dmy dates|date=November 2020}}
-{{Portuguese name|Clemente|Baptista}}
+{{Portuguese name|2=Baptista}}
 {{Infobox football biography
 | name = Júlio Baptista
 | image = Delta - Gol Copa America Centenario (26958100643).jpg
 | image_size = 230
 | caption = Baptista in 2016
-| full_name = Júlio César Clemente Pereira Baptista
+| full_name = Júlio César Baptista
 | birth_date = {{birth date and age|1981|10|1|df=y}}
 | birth_place = [[São Paulo]], Brazil
 | height = 1.86 m<ref>{{cite web |title=Júlio Baptista: Overview |url=https://www.premierleague.com/players/3050/Julio-Baptista/overview |publisher=Premier League |access-date=14 October 2022 |archive-url=https://web.archive.org/web/20221014145608/https://www.premierleague.com/players/3050/Julio-Baptista/overview |archive-date=14 October 2022 |url-status=live}}</ref>
@@ -76,7 +76,7 @@
 {{Medal|W|[[2004 Copa América|2004 Peru]]|}}
 {{Medal|W|[[2007 Copa America|2007 Venezuela]]|}}
 }}
-'''Júlio César Clemente Pereira Baptista''' (born 1 October 1981) is a Brazilian [[association football|football]] [[Manager (association football)|manager]] and former player who played as an [[attacking midfielder]] or a [[Forward (association football)|forward]]. He is nicknamed "'''The Beast'''" due to his size and physical presence on the football field.<ref>{{cite web|url=http://www.marca.com/en/football/international-football/2016/04/23/571b813bca47415d188b45f0.html|title=Julio Baptista reveals secrets of 'the beast'|first=Enda|last=Kenneally|work=marca.com|date=23 April 2016|access-date=25 June 2016|archive-url=https://web.archive.org/web/20160815045750/http://www.marca.com/en/football/international-football/2016/04/23/571b813bca47415d188b45f0.html|archive-date=15 August 2016|url-status=live}}</ref> 
+'''Júlio César Baptista''' (born 1 October 1981) is a Brazilian [[association football|football]] [[Manager (association football)|manager]] and former player who played as an [[attacking midfielder]] or a [[Forward (association football)|forward]]. He is nicknamed "'''The Beast'''" due to his size and physical presence on the football field.<ref>{{cite web|url=http://www.marca.com/en/football/international-football/2016/04/23/571b813bca47415d188b45f0.html|title=Julio Baptista reveals secrets of 'the beast'|first=Enda|last=Kenneally|work=marca.com|date=23 April 2016|access-date=25 June 2016|archive-url=https://web.archive.org/web/20160815045750/http://www.marca.com/en/football/international-football/2016/04/23/571b813bca47415d188b45f0.html|archive-date=15 August 2016|url-status=live}}</ref> 
 
 Baptista began his career as a defensive midfielder, and after a series of impressive performances for his hometown squad [[São Paulo FC|São Paulo]], Baptista signed for [[Sevilla FC|Sevilla]] in 2003. Upon signing for Sevilla, he was converted into a forward, and in his two seasons, he scored 50 goals, leading to his 2005 transfer to Spanish giants [[Real Madrid C.F.|Real Madrid]]. After two unsuccessful seasons at Real Madrid with a loan spell at [[Arsenal F.C.|Arsenal]] sandwiched in between, Baptista transferred to [[A.S. Roma|Roma]] in Italy. In January 2011 he returned to Spain by signing for [[Málaga CF|Málaga]], and two years later went back to Brazil with [[Cruzeiro Esporte Clube|Cruzeiro]].
 

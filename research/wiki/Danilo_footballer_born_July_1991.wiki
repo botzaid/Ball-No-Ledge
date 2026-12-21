@@ -1,9 +1,9 @@
-<!-- Danilo (footballer, born July 1991) | revision 2026-12-08T19:42:17Z -->
+<!-- Danilo (footballer, born July 1991) | revision 2026-12-17T08:38:15Z -->
 {{Short description|Brazilian footballer}}
 {{Use dmy dates|date=November 2026}}
 {{Infobox football biography
 | name = Danilo
-| image = Danilo at 2026 FIFA World Cup by YantsImages (cropped).jpg
+| image = Danilo and Bilal El Khannouss at 2026 FIFA World Cup by YantsImages (cropped).jpg
 | caption = Danilo with [[Brazil national football team|Brazil]] in 2026
 | full_name = Danilo Luiz da Silva<ref>{{cite web|url=https://www.premierleague.com/news/465277|title=Squads for 2017/18 Premier League confirmed|publisher=Premier League|date=1 September 2017|access-date=9 September 2017}}</ref>
 | birth_date = {{birth date and age|1991|7|16|df=y}}<ref>{{cite web |url=https://www.fifadata.com/documents/FWC/2018/pdf/FWC_2018_SQUADLISTS.PDF |title=FIFA World Cup Russia 2018: List of Players: Brazil |publisher=FIFA |page=4 |date=15 July 2018 |archive-url=https://web.archive.org/web/20190611000407/https://www.fifadata.com/documents/FWC/2018/pdf/FWC_2018_SQUADLISTS.PDF |archive-date=11 June 2019}}</ref>

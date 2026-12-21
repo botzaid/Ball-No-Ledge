@@ -1,4 +1,4 @@
-<!-- Clarence Seedorf | revision 2026-12-03T14:44:53Z -->
+<!-- Clarence Seedorf | revision 2026-12-15T05:09:37Z -->
 {{Short description|Dutch footballer (born 1976)}}
 {{Use dmy dates|date=June 2025}}
 {{Infobox football biography
@@ -383,7 +383,7 @@ Clarence's nephew, [[Collin Seedorf]], is also a professional footballer, and cu
 |}
 
 ==Managerial statistics==
-{{Updated|18 November 2026}}
+{{Updated|3 December 2026}}
 
 {| class="wikitable sortable" style="text-align:center"
 |-

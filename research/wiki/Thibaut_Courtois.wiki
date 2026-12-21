@@ -1,4 +1,4 @@
-<!-- Thibaut Courtois | revision 2026-12-14T08:15:02Z -->
+<!-- Thibaut Courtois | revision 2026-12-21T09:24:48Z -->
 {{short description|Belgian footballer (born 1992)}}
 {{Use dmy dates|date=July 2024}}
 {{Infobox football biography
@@ -30,7 +30,7 @@
 | goals3 = 0
 | years4 = 2018–
 | clubs4 = [[Real Madrid CF|Real Madrid]]
-| caps4 = 248
+| caps4 = 249
 | goals4 = 0
 | national_years1 = 2009–2010
 | national_team1 = [[Belgium national under-18 football team|Belgium U18]]
@@ -44,7 +44,7 @@
 {{Medal|Country|{{fb|BEL}}}}
 {{Medal|Comp|[[FIFA World Cup]]}}
 {{Medal|3rd|[[2018 FIFA World Cup|2018 Russia]]}}
-| club_update = 22:00, 13 December 2026 (UTC)
+| club_update = 22:23, 20 December 2026 (UTC)
 | national_team_update = 22:10, 10 July 2026 (UTC)
 }}
 '''Thibaut Nicolas Marc Courtois'''{{efn-ua|{{IPA|fr|tibo kuʁtwa}}<br>{{IPA|nl|ˈtiboː kurˈtʋaː}}}} (born 11 May 1992) is a Belgian professional [[Association football|footballer]] who plays as a [[Goalkeeper (association football)|goalkeeper]] for {{Spanish football updater|Real Madrid}} club [[Real Madrid CF|Real Madrid]] and the [[Belgium national football team|Belgium national team]]. He is regarded as one of the greatest goalkeepers of all time.<ref>{{cite news |date=24 January 2025 |title=Ranking the 15 greatest goalkeepers in football history |url=https://onefootball.com/en/news/ranking-the-15-greatest-goalkeepers-in-football-history-38974080 |access-date=24 January 2025 |website=OneFootball |archive-url=https://web.archive.org/web/20250218145151/https://onefootball.com/en/news/ranking-the-15-greatest-goalkeepers-in-football-history-38974080 |archive-date=18 February 2025 |url-status=live}}</ref><ref>{{cite web |last=Murray |first=Will |date=15 April 2020 |title=Ranking the 20 Greatest Goalkeepers in Football History |url=https://www.givemesport.com/football-soccer-best-goalkeepers-history/ |access-date=24 January 2025 |website=GiveMeSport |archive-url=https://web.archive.org/web/20250614172526/https://www.givemesport.com/football-soccer-best-goalkeepers-history/ |archive-date=14 June 2025 |url-status=live}}</ref><ref name="Best Soccer Goalkeepers">{{cite web |url=https://www.si.com/soccer/best-soccer-goalkeepers-of-all-time |title=Best Soccer Goalkeepers of All Time |publisher=Sports Illustrated |first=Amanda |last=Langell |date=19 November 2024 |access-date=24 January 2025 |archive-url=https://web.archive.org/web/20260312210957/https://www.si.com/soccer/best-soccer-goalkeepers-of-all-time |archive-date=12 March 2026 |url-status=live }}</ref>{{Additional citation needed|date=October 2026|reason=}}<!-- We need a source saying that he is regarded as X. Simply citing several rankings is synthesis (original research). Please see WP:SYNTH. -->
@@ -174,7 +174,7 @@ Courtois played in two of Belgium's [[UEFA Euro 2024 qualifying Group F|qualifyi
 
 On 22 August 2024, Courtois announced that he would not return to the national team for the time being, citing the conflict with Tedesco as the main reason.<ref>{{cite web |title=Thibaut Courtois: I won't play for Belgium under current coach |url=https://www.espn.com/soccer/story/_/id/40954430/thibaut-courtois-belgium-coach-domenico-tedesco-wont-play |website=[[ESPN]] |access-date=22 August 2024 |date=22 August 2024 |archive-url=https://web.archive.org/web/20240822194635/https://www.espn.com/soccer/story/_/id/40954430/thibaut-courtois-belgium-coach-domenico-tedesco-wont-play |archive-date=22 August 2024 |url-status=live }}</ref>
 
-===Return to the team===
+===Return to the team and 2026 World Cup===
 [[File:Thibaut Courtois Belgium v USA 6 July 2026-077.jpg|thumb|Courtois playing for [[Belgium national football team|Belgium]] during the [[2026 FIFA World Cup]]]]
 On 10 March 2025, Courtois returned to the national team under new manager [[Rudi Garcia]], following Tedesco's dismissal as manager in January.<ref>{{cite web |date=17 January 2025 |title=Belgium head coach Tedesco sacked after dismal run |url=https://www.bbc.com/sport/football/articles/cjdee1e35e2o |accessdate=17 January 2025 |website=[[BBC Sport]] |archive-url=https://web.archive.org/web/20250117142916/https://www.bbc.com/sport/football/articles/cjdee1e35e2o |archive-date=17 January 2025 |url-status=live}}</ref> Courtois's accepted return caused another one of Belgium's goalkeepers [[Koen Casteels]] to quit the national team in frustration.<ref>{{cite web |last=Garrett-Stanley |first=Fred |date=10 March 2025 |title='I am no longer available' – Belgium No.1 Koen Casteels QUITS national team in protest against 'red carpet' Thibaut Courtois return |url=https://www.goal.com/en-gb/lists/i-am-no-longer-available-belgium-no-1-koen-casteels-quits-national-team-protest-against-red-carpet-thibaut-courtois-return/blt2877bbe207734307 |accessdate=10 March 2025 |website=Goal |archive-url=https://web.archive.org/web/20250312123533/https://www.goal.com/en-gb/lists/i-am-no-longer-available-belgium-no-1-koen-casteels-quits-national-team-protest-against-red-carpet-thibaut-courtois-return/blt2877bbe207734307 |archive-date=12 March 2025 |url-status=live}}</ref> Courtois made his first appearance for Belgium in almost two years on 20 March in a [[UEFA Nations League]] match against [[Ukraine national football team|Ukraine]], where they lost 3–1.<ref>{{cite web |date=20 March 2025 |title=Ukraine 3–1 Belgium: Hosts come from behind to win first-leg tie |url=https://www.bbc.com/sport/football/live/c2ljw1n21lqt |accessdate=20 March 2025 |website=[[BBC Sport]] |archive-url=https://web.archive.org/web/20250321101819/https://www.bbc.com/sport/football/live/c2ljw1n21lqt |archive-date=21 March 2025 |url-status=live}}</ref>
 
@@ -210,7 +210,7 @@ In February 2026, Courtois invested in the Brazilian fund Outfield through his i
 
 ==Career statistics==
 ===Club===
-{{updated|match played 13 December 2026|<ref name=Soccerway>{{Soccerway|access-date=23 September 2025}}</ref><ref>{{cite news |title=Thibaut Courtois Premier League Player Profile |url=http://www.premierleague.com/en-gb/players/profile.overview.html/thibaut-courtois |publisher=Premier League |access-date=10 February 2015 |archive-date=12 April 2020 |archive-url=https://web.archive.org/web/20200412162842/https://www.premierleague.com/en-gb/players/profile.overview.html/thibaut-courtois |url-status=dead }}</ref>}}
+{{updated|match played 20 December 2026|<ref name=Soccerway>{{Soccerway|access-date=23 September 2025}}</ref><ref>{{cite news |title=Thibaut Courtois Premier League Player Profile |url=http://www.premierleague.com/en-gb/players/profile.overview.html/thibaut-courtois |publisher=Premier League |access-date=10 February 2015 |archive-date=12 April 2020 |archive-url=https://web.archive.org/web/20200412162842/https://www.premierleague.com/en-gb/players/profile.overview.html/thibaut-courtois |url-status=dead }}</ref>}}
 
 {| class="wikitable" style="text-align: center;"
 |+ Appearances and goals by club, season and competition
@@ -312,13 +312,13 @@ In February 2026, Courtois invested in the Brazilian fund Outfield through his i
 |-
 |[[2026–27 Real Madrid CF season|2026–27]]
 |La Liga
-|16||0||0||0||colspan="2"|—||6{{efn|name=UCL}}||0||0||0||22||0
+|17||0||0||0||colspan="2"|—||6{{efn|name=UCL}}||0||0||0||23||0
 |-
 !colspan="2"|Total
-!248!!0!!8!!0!!colspan="2"|—!!77!!0!!22!!0!!355!!0
+!249!!0!!8!!0!!colspan="2"|—!!77!!0!!22!!0!!356!!0
 |-
 !colspan="3"|Career total
-!526!!0!!29!!0!!3!!0!!123!!0!!27!!0!!711!!0
+!527!!0!!29!!0!!3!!0!!123!!0!!27!!0!!712!!0
 |}
 {{notelist}}
 

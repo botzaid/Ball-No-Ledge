@@ -1,4 +1,4 @@
-<!-- Théo Hernandez | revision 2026-12-12T20:14:50Z -->
+<!-- Théo Hernandez | revision 2026-12-17T19:03:01Z -->
 {{short description|French footballer (born 1997)}}
 {{Use dmy dates|date=December 2022}}
 {{Infobox football biography
@@ -38,7 +38,7 @@
 | goals5 = 31
 | years6 = 2025–
 | clubs6 = [[Al Hilal SFC|Al Hilal]]
-| caps6 = 41
+| caps6 = 42
 | goals6 = 6
 | national_years1 = 2015
 | national_team1 = [[France national under-18 football team|France U18]]
@@ -63,7 +63,7 @@
 {{Medal|Comp|[[UEFA Nations League]]}}
 {{Medal|W|[[2021 UEFA Nations League Finals|2021 Italy]]|}}
 {{Medal|3rd|[[2025 UEFA Nations League Finals|2025 Germany]]|}}
-| club_update = 18:12, 11 December 2026 (UTC)
+| club_update = 20:02, 17 December 2026 (UTC)
 | national_team_update = 23:15, 18 July 2026 (UTC)
 }}
 '''Théo Bernard François Hernandez''' ({{IPA|fr|teo ɛʁnɑ̃dɛz, - ɛʁnandɛs}};<ref>{{cite web |date=27 March 2022 |title=Le OUI-NON avec les FRÈRES Hernandez ! |trans-title=The YES-NO with the Hernandez BROTHERS ! |url=https://www.youtube.com/watch?v=Ms8PQ5ou-Xo&t=95s |access-date=2 July 2023 |website=YouTube |language=fr |archive-url=https://web.archive.org/web/20230701163248/https://www.youtube.com/watch?v=Ms8PQ5ou-Xo&t=95s |archive-date=1 July 2023 |url-status=live}}</ref> born 6 October 1997) is a French professional [[Association football|footballer]] who plays primarily as a [[left-back]] for [[Saudi Pro League]] club [[Al Hilal SFC|Al Hilal]] and the  [[France national football team|France national team]].
@@ -126,7 +126,7 @@ He has been dating Italian model Zoe Cristofoli since June 2020.<ref>{{cite web 
 
 ==Career statistics==
 ===Club===
-{{updated|match played 3 November 2026}}<ref name=Soccerway>{{cite web |url=https://www.soccerway.com/player/hernandez-theo/ATurLHr0/ |title=T. Hernández |website=Soccerway |publisher=Perform Group |access-date=22 May 2022 |archive-url=https://web.archive.org/web/20260623050147/https://www.soccerway.com/player/hernandez-theo/ATurLHr0/ |archive-date=23 June 2026 |url-status=live}}</ref><ref>{{LaPreferente|190750<!-- /theo-hernandez -->}}</ref>
+{{updated|match played 11 December 2026}}<ref name=Soccerway>{{cite web |url=https://www.soccerway.com/player/hernandez-theo/ATurLHr0/ |title=T. Hernández |website=Soccerway |publisher=Perform Group |access-date=22 May 2022 |archive-url=https://web.archive.org/web/20260623050147/https://www.soccerway.com/player/hernandez-theo/ATurLHr0/ |archive-date=23 June 2026 |url-status=live}}</ref><ref>{{LaPreferente|190750<!-- /theo-hernandez -->}}</ref>
 
 {| class="wikitable" style="text-align: center;"
 |+ Appearances and goals by club, season and competition
@@ -196,13 +196,13 @@ He has been dating Italian model Zoe Cristofoli since June 2020.<ref>{{cite web 
 |-
 |[[2026–27 Al Hilal SFC season|2026–27]]
 |Saudi Pro League
-|7||1||1||0||3{{efn|name=AFC}}||0||colspan="2"|—||11||1
+|10||1||1||0||5{{efn|name=AFC}}||0||colspan="2"|—||16||1
 |-
 !colspan="2"|Total
-!38!!6!!6!!2!!11!!2!!colspan="2"|—!!55!!10
+!41!!6!!6!!2!!13!!2!!colspan="2"|—!!60!!10
 |-
 !colspan="3"|Career total
-!311!!39!!38!!4!!62!!3!!5!!1!!416!!47
+!314!!39!!38!!4!!64!!3!!5!!1!!421!!47
 |}
 {{notelist}}
 

@@ -1,4 +1,4 @@
-<!-- Isco | revision 2026-12-13T01:32:41Z -->
+<!-- Isco | revision 2026-12-15T20:34:57Z -->
 {{short description|Spanish footballer (born 1992)}}
 {{Other uses|ISCO (disambiguation){{!}}ISCO}}
 {{family name hatnote|Alarcón|Suárez|lang=Spanish}}
@@ -167,7 +167,7 @@ Isco dated Victoria Calderon; the couple had a son.<ref>{{cite journal |title=Is
 
 ==Career statistics==
 ===Club===
-{{updated|match played 12 December 2026}}<ref>{{Soccerway|access-date=7 February 2014}}</ref><ref name= "Espn FC Profile" />
+{{updated|match played 15 December 2026}}<ref>{{Soccerway|access-date=7 February 2014}}</ref><ref name= "Espn FC Profile" />
 
 {| class="wikitable" style="text-align:center"
 |+ Appearances and goals by club, season and competition
@@ -270,13 +270,13 @@ Isco dated Victoria Calderon; the couple had a son.<ref>{{cite journal |title=Is
 |-
 |[[2026–27 Real Betis season|2026–27]]
 |La Liga
-|15||4||1||0||6{{efn|name=UCL}}||2||colspan="2"|—||22||6
+|15||4||2||0||6{{efn|name=UCL}}||2||colspan="2"|—||23||6
 |-
 !colspan="2"|Total
-!74!!22!!4!!1!!22!!5!!colspan="2"|—!!100!!28
+!74!!22!!5!!1!!22!!5!!colspan="2"|—!!101!!28
 |-
 !colspan="3"|Career total
-!457!!89!!40!!10!!102!!15!!16!!3!!615!!117
+!457!!89!!41!!10!!102!!15!!16!!3!!616!!117
 |}
 {{notelist}}
 

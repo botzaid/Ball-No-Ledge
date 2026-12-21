@@ -1,4 +1,4 @@
-<!-- Álvaro Morata | revision 2026-12-02T20:01:11Z -->
+<!-- Álvaro Morata | revision 2026-12-17T21:56:16Z -->
 {{Short description|Spanish footballer (born 1992)}}
 {{Family name hatnote|Morata|Martín|lang=Spanish}}
 {{Use dmy dates|date=June 2024}}
@@ -70,7 +70,7 @@
 | goals12 = 0
 | years13 = 2026–
 | clubs13 = → [[CD Leganés|Leganés]] (loan)
-| caps13 = 11
+| caps13 = 14
 | goals13 = 4
 | national_years1 = 2009
 | national_team1 = [[Spain national under-17 football team|Spain U17]]
@@ -106,7 +106,7 @@
 {{Medal|Winner|[[2011 UEFA European Under-19 Championship|2011 Romania]]|[[2011 UEFA European Under-19 Championship squads#Spain|Team]]}}
 {{MedalCompetition|[[FIFA U-17 World Cup]]}}
 {{Medal|3rd|[[2009 FIFA U-17 World Cup|2009 Nigeria]]|[[2009 FIFA U-17 World Cup squads#Spain|Team]]}}
-| club_update = 11:19, 20 November 2026 (UTC)
+| club_update = 23:56, 12 December 2026 (UTC)
 | national_team_update = 23:49, 16 October 2025 (UTC)
 }}
 
@@ -251,7 +251,7 @@ During Spain's celebrations of their [[UEFA Euro 2024 final|Euro 2024]] victory 
 
 ==Career statistics==
 ===Club===
-{{updated|match played 20 November 2026}}
+{{updated|match played 12 December 2026}}
 
 {| class="wikitable" style="text-align: center;"
 |+ Appearances and goals by club, season and competition
@@ -384,10 +384,10 @@ During Spain's celebrations of their [[UEFA Euro 2024 final|Euro 2024]] victory 
 |[[CD Leganés|Leganés]] (loan)
 |[[2026–27 Segunda División|2026–27]]<ref>{{Soccerbase season|id=58023|season=2026|access-date=28 August 2026}}</ref>
 |Segunda División
-|11||4||1||0||colspan="2"|—||colspan="2"|—||colspan="2"|—||12||4
+|14||4||2||1||colspan="2"|—||colspan="2"|—||colspan="2"|—||16||5
 |-
 !colspan="3"|Career total
-!499||177||55||19||5||1||94||31||19||6||672||235
+!502||177||56||20||5||1||94||31||19||6||676||236
 |}
 {{notelist}}
 

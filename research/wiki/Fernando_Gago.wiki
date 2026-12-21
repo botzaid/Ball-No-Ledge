@@ -1,4 +1,4 @@
-<!-- Fernando Gago | revision 2026-12-14T06:35:08Z -->
+<!-- Fernando Gago | revision 2026-12-17T14:41:55Z -->
 {{short description|Argentine footballer and manager}}
 {{Use dmy dates|date=October 2026}}
 {{Infobox football biography
@@ -440,6 +440,7 @@ On 19 June 2026, Gago was rushed to [[Clínica Alemana de Santiago]] with a [[my
 | list1 = 
 {{2005 South American Team of the Year}}
 {{2006 South American Team of the Year}}
+{{Copa Chile winning managers}}
 }}
 {{Navboxes
 | title = Argentina squads
