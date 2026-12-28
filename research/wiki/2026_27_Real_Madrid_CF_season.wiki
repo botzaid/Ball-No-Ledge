@@ -1,4 +1,4 @@
-<!-- 2026–27 Real Madrid CF season | revision 2026-12-21T19:21:14Z -->
+<!-- 2026–27 Real Madrid CF season | revision 2026-12-23T10:57:26Z -->
 {{Infobox football club season
 |club               = [[Real Madrid CF|Real Madrid]]
 |season             = [[2026–27 in Spanish football|2026–27]]
@@ -1106,7 +1106,7 @@ Madrid entered the tournament in the round of 32, as they had qualified for the 
 *[[Vinícius Júnior|Vinícius]] {{goal|74}}
 |stadium    = [[Estadio Adolfo Suárez]]
 |location   = [[Ávila, Spain|Ávila]]
-|attendance = 9,000
+|attendance = 8,300
 |referee    = Manuel Jesús Orellana
 |result     = W
 }}

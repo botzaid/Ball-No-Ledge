@@ -1,4 +1,4 @@
-<!-- Thibaut Courtois | revision 2026-12-21T09:24:48Z -->
+<!-- Thibaut Courtois | revision 2026-12-24T17:04:06Z -->
 {{short description|Belgian footballer (born 1992)}}
 {{Use dmy dates|date=July 2024}}
 {{Infobox football biography
@@ -318,7 +318,7 @@ In February 2026, Courtois invested in the Brazilian fund Outfield through his i
 !249!!0!!8!!0!!colspan="2"|—!!77!!0!!22!!0!!356!!0
 |-
 !colspan="3"|Career total
-!527!!0!!29!!0!!3!!0!!123!!0!!27!!0!!712!!0
+!527!!0!!29!!0!!3!!0!!123!!0!!27!!0!!709!!0
 |}
 {{notelist}}
 

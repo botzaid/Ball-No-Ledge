@@ -1,4 +1,4 @@
-<!-- Mateo Kovačić | revision 2026-12-14T23:59:51Z -->
+<!-- Mateo Kovačić | revision 2026-12-24T23:59:02Z -->
 {{Short description|Croatian footballer (born 1994)}}
 {{Use British English|date=June 2025}}
 {{Use dmy dates|date=June 2025}}
@@ -72,7 +72,7 @@
 {{Medal|3rd|[[2022 FIFA World Cup|2022 Qatar]]|}}
 {{Medal|Competition|[[UEFA Nations League]]}}
 {{Medal|RU|[[2023 UEFA Nations League Finals|2023 Netherlands]]|}}
-| club_update = 13 december 2026
+| club_update = 23:58, 5 December 2026 (UTC)
 | national_team_update = 23:30, 15 November 2026 (UTC)
 }}
 '''Mateo Kovačić''' ({{IPA|hr|matěo kǒʋatʃitɕ}};<ref>{{cite web|url=http://hjp.znanje.hr/index.php?show=search_by_id&id=e1tnXBk%3D&keyword=Sv.|title=Màtej|quote=Matèo|website=Hrvatski jezični portal|access-date=17 March 2018|language=sh|archive-date=1 March 2020|archive-url=https://web.archive.org/web/20200301183838/http://hjp.znanje.hr/index.php?show=search_by_id&id=e1tnXBk%3D&keyword=Sv.|url-status=live}}</ref><ref>{{cite web|url=http://hjp.znanje.hr/index.php?show=search_by_id&id=ellgUBQ%3D|title=kòvati|quote=Kòvačič|website=Hrvatski jezični portal|access-date=17 March 2018|language=sh|archive-date=17 December 2019|archive-url=https://web.archive.org/web/20191217035538/http://hjp.znanje.hr/index.php?show=search_by_id&id=ellgUBQ=|url-status=live}}</ref> born 6 May 1994) is a <!-- Do not add Austrian born or Croatian! Per MOS:BLPLEAD, MOS:CONTEXTBIO, WP:MOSETHNICITY, and WP:FOOTY, unless ethnicity contributes to notability, it should not be mentioned in the lede. It should be left ambiguous, as he was born in a nation different than that which he represents internationally. --> professional [[Association football|footballer]] who plays as a [[central midfielder]] for {{English football updater|ManchesC}} club [[Manchester City F.C.|Manchester City]] and the [[Croatia national football team|Croatia national team]].
@@ -176,7 +176,7 @@ In 2017, Kovačić married his longtime girlfriend Izabel Andrijanić.<ref>{{cit
 
 ==Career statistics==
 ===Club===
-{{updated|match played 28 October 2026}}
+{{updated|match played 5 December 2026}}
 
 {| class="wikitable" style="text-align: center;"
 |+ Appearances and goals by club, season and competition
@@ -328,7 +328,7 @@ In 2017, Kovačić married his longtime girlfriend Izabel Andrijanić.<ref>{{cit
 !colspan="2"|Total||123||5
 |}
 
-{{updated|match played 2 July 2026}}
+{{updated|match played 15 November 2026}}
 :''Scores and results list Croatia's goal tally first, score column indicates score after each Kovačić goal''<ref name="wfnat"/>
 
 {| class="wikitable sortable"

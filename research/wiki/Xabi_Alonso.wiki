@@ -1,4 +1,4 @@
-<!-- Xabi Alonso | revision 2026-12-12T19:33:23Z -->
+<!-- Xabi Alonso | revision 2026-12-27T15:52:11Z -->
 {{short description|Spanish football manager and player (born 1981)}}
 {{Use dmy dates|date=June 2025}}
 {{good article}}
@@ -455,7 +455,7 @@ Alonso is related to footballer [[Eliseo Mouriño]], who was a member of [[Argen
 |}
 
 ==Managerial statistics==
-{{updated|match played 12 December 2026}}
+{{updated|match played 27 December 2026}}
 
 {| class="wikitable" style="text-align: center;"
 |+ Managerial record by team and tenure
@@ -496,11 +496,11 @@ Alonso is related to footballer [[Eliseo Mouriño]], who was a member of [[Argen
 |align="left"|[[Chelsea F.C.|Chelsea]]
 |align="left"|1 July 2026
 |align="left"|Present
-{{WDL|18|9|3|6|for=39|against=31|diff=yes}}
+{{WDL|20|10|3|7|for=42|against=34|diff=yes}}
 |<ref name="Sofascore"/><ref name="Soccerbase"/><ref>{{Cite web|url=https://uk.soccerway.com/team/chelsea/4fGZN2oK/results/|title=Chelsea results|publisher=Soccerway|access-date=24 August 2026|archive-date=26 August 2026|archive-url=https://web.archive.org/web/20260826060146/https://uk.soccerway.com/team/chelsea/4fGZN2oK/results/|url-status=live}}</ref>
 |-
 !colspan="3"|Career Total
-{{WDLtot|290|161|63|66|for=557|against=338|diff=yes}}
+{{WDLtot|292|162|63|67|for=560|against=341|diff=yes}}
 ! 
 |}
 

@@ -1,4 +1,4 @@
-<!-- Jesé | revision 2026-12-05T06:08:07Z -->
+<!-- Jesé | revision 2026-12-27T19:22:42Z -->
 {{Short description|Spanish footballer (born 1993)}}
 {{good article}}
 {{Use dmy dates|date=February 2022}}
@@ -71,8 +71,8 @@
 | goals12 = 2
 | years13 = 2025–
 | clubs13 = [[UD Las Palmas|Las Palmas]]
-| caps13 = 33
-| goals13 = 10
+| caps13 = 49
+| goals13 = 14
 | national_years1 = 2009
 | national_team1 = [[Spain national under-16 football team|Spain U16]]
 | national_caps1 = 3
@@ -103,7 +103,7 @@
 {{Medal|W|[[2012 UEFA European Under-19 Championship|2012 Estonia]]|}}
 {{MedalCompetition|[[UEFA European Under-17 Championship|European Under-17 Championship]]}}
 {{Medal|RU|[[2010 UEFA European Under-17 Championship|2010 Liechtenstein]]|}}
-| club_update = 3 June 2026
+| club_update = 19:20, 27 December 2026 (UTC)
 }}
 
 '''Jesé Rodríguez Ruiz''' ({{IPA|es|xeˈse roˈðɾiɣeθ ˈrwiθ}}; born 26 February 1993) is a Spanish professional [[Association football|footballer]] who plays as [[Winger (football)|winger]] or [[Forward (association football)|forward]] for [[Segunda División]] club [[UD Las Palmas|Las Palmas]].

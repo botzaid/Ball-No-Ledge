@@ -1,4 +1,4 @@
-<!-- Ruud van Nistelrooy | revision 2026-12-20T22:26:17Z -->
+<!-- Ruud van Nistelrooy | revision 2026-12-23T20:38:24Z -->
 {{short description|Dutch professional footballer and manager}}
 {{Dutch name capitalization|Van Nistelrooy}}
 {{family name hatnote|lang=Dutch|Van Nistelrooy|wrong=Nistelrooy|Nistelrooy}}
@@ -653,7 +653,7 @@ During the 2014 World Cup, Van Nistelrooy worked as a [[Sports analyst|studio an
 }}
 {{Authority control}}
 
-{{DEFAULTSORT:Nistelrooy, Ruud Van}}
+{{DEFAULTSORT:Nistelrooy, Ruud van}}
 [[Category:1976 births]]
 [[Category:Living people]]
 [[Category:Footballers from Oss]]
