@@ -1,4 +1,4 @@
-<!-- 2026–27 Real Madrid CF season | revision 2026-12-29T12:24:03Z -->
+<!-- 2026–27 Real Madrid CF season | revision 2026-12-29T16:48:31Z -->
 {{Infobox football club season
 |club               = [[Real Madrid CF|Real Madrid]]
 |season             = [[2026–27 in Spanish football|2026–27]]
@@ -801,9 +801,9 @@ The league fixtures were announced on 30 June 2026.<ref>{{cite press release|tit
 |result     = 
 }}
 {{footballbox collapsible
-|round      = 21
+|round      = 16 
 |date       = 17 January 2027
-|time       = {{UTZ|--:--|1}}
+|time       = {{UTZ|21:00|1}}
 |team1      = [[Málaga CF|Málaga]]
 |score      = 
 |report     = https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-ea-sports-malaga-cf-real-madrid-20
